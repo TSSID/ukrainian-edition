@@ -1,0 +1,3762 @@
+M Vitals	M Vitals
+Redline	Оберти двигуна
+Virtual Dyno	Диностенд
+Brake Test	Тест гальм
+Drag Timer	Замір розгону
+G-Force	Перевантаження
+Warm-Up	Прогрів
+Fault Scanner	Діагностика
+eDrive	eDrive
+Service	Сервіс
+Doom	Doom
+Settings	Налаштування
+Version	Версія
+Next page	Наступна сторінка
+Previous page	Попередня сторінка
+Next item	Наступний пункт
+Details	Докладніше
+Read now	Зчитати зараз
+Scan now	Сканувати
+Scan again	Сканувати знову
+Clear all	Очистити все
+Reset max	Скинути максимум
+Reset run	Скинути замір
+Cancel run	Скасувати замір
+Yes, clear	Так, очистити
+Clear log	Очистити журнал
+Delete all	Видалити все
+Reset best	Скинути рекорд
+Current	Поточні
+Incl. history	З історією
+Start page	Початкова сторінка
+Engine	Двигун
+Engine torque	Крутний момент двигуна
+Chassis	Шасі
+Thermals	Температури
+Fuel & ignition	Пальне й запалювання
+Colour theme	Колірна тема
+M Red	Червоний M
+M Tricolour	Триколор M
+Ice White	Крижаний білий
+Night Amber	Нічний бурштин
+Demo data	Демодані
+Auto	Авто
+Always	Завжди
+Never	Ніколи
+On	Увімкнено
+Off	Вимкнено
+Yes	Так
+No	Ні
+Show	Показати
+Hide	Приховати
+Auto (first that works)	Авто (перше доступне)
+Auto (learned)	Авто (вивчене)
+Hide (RWD)	Приховати (задній привід)
+No (12 V only)	Ні (лише 12 В)
+Speed unit	Одиниці швидкості
+Speed display rate	Частота оновлення швидкості
+Speed	Швидкість
+Power unit	Одиниці потужності
+Torque unit	Одиниці моменту
+Temperature unit	Одиниці температури
+Pressure unit	Одиниці тиску
+Distance unit	Одиниці відстані
+Temperature	Температура
+Celsius	Цельсій
+Fahrenheit	Фаренгейт
+Units	Одиниці вимірювання
+metres	метри
+feet	фути
+miles	милі
+1/4 mile	1/4 милі
+1/8 mile	1/8 милі
+Renderer	Рендерер
+GPU 60 fps (default)	GPU 60 кадр/с (типово)
+Software	Програмний
+Screen layout	Макет екрана
+Full screen	На весь екран
+Standard	Стандартний
+Peak hold	Утримання піків
+Peak hold (0 = until reset)	Утримання піків (0 = до скидання)
+Show peak markers	Позначки піків
+Max power (100% on sport display)	Макс. потужність (100% на спортіндикаторі)
+Power from	Джерело потужності
+Sport display	Спортивні прилади
+Torque x rpm	Момент × оберти
+Oil temp warning	Попередження про температуру оливи
+Boost	Наддув
+Boost from	Джерело тиску наддуву
+Engine unit (OBD)	Блок двигуна (OBD)
+Gearbox oil temperature	Температура оливи КПП
+Gearbox temperature (EGS)	Температура КПП (EGS)
+Tyre card	Панель шин
+Tyre temperatures	Температури шин
+xDrive card	Панель xDrive
+Intake air temperature	Температура повітря на впуску
+High pressure fuel	Високий тиск пального
+Low pressure fuel	Низький тиск пального
+Ignition timing	Кут випередження запалювання
+Misfire counter	Лічильник пропусків запалювання
+Cold rev limit	Межа обертів холодного двигуна
+Rev scale up to	Верхня межа тахометра
+Cold-engine rev guard	Захист холодного двигуна
+Oil warm at	Олива прогріта за
+Shift point before redline	Запас обертів до червоної зони
+Blink and flash at shift point	Спалах під час перемикання
+Shift light style	Індикатор перемикання
+M (green-yellow-red)	M (зелений, жовтий, червоний)
+Race (green-red-blue)	Перегони (зелений, червоний, синій)
+Theme colour	Колір теми
+Weight with driver + fuel	Маса з водієм і пальним
+Body shape (air drag)	Кузов (опір повітря)
+Coupe / sedan	Купе / седан
+Touring / hatch	Універсал / хетчбек
+SUV	Позашляховик
+Drivetrain loss	Втрати в трансмісії
+Graph up to	Межа графіка
+Overlay ECU torque	Показати момент за даними ЕБУ
+Baseline	Базовий замір
+Tests	Тести
+Distance split	Проміжна дистанція
+One-foot rollout	Старт після першого фута
+Circle size	Розмір кола
+G-force display rate	Частота оновлення перевантаження
+Trail length	Довжина сліду
+Swap left / right	Поміняти лівий і правий боки
+Counts as hard braking above	Поріг різкого гальмування
+Oil is warm at	Поріг прогріву оливи
+Coolant is warm at	Поріг прогріву охолоджувальної рідини
+Rev limit when cold	Межа обертів до прогріву
+Turbo cool-down after hard driving	Охолодження турбіни після навантаження
+Hybrid system	Гібридна система
+Battery size when new (gross)	Повна ємність нової батареї
+Electric range when full, 20 °C	Запас ходу за 100% заряду, 20 °C
+Engine starts at	Поріг запуску двигуна
+Electricity price	Тариф на електроенергію
+Read charge every	Інтервал зчитування заряду
+Read battery health every	Інтервал перевірки стану батареї
+Diagnostics page	Сторінка діагностики
+Diagnostics page (UDS replies)	Діагностика (відповіді UDS)
+Scan when opened	Сканувати під час відкриття
+Faults to read	Які помилки зчитувати
+Also read info memory	Читати також інформаційну пам’ять
+Play	Грати
+Continue	Продовжити
+New game	Нова гра
+Back up	Назад
+Turn left	Повернути ліворуч
+Turn right	Повернути праворуч
+Walk left	Крок ліворуч
+Walk right	Крок праворуч
+Walk	Іти
+Stand	Стояти
+Weapon	Зброя
+Move speed	Швидкість руху
+Slow walk (easiest to steer)	Повільна хода (легше керувати)
+Run	Біг
+Aim speed (controller turn)	Швидкість прицілювання (обертання)
+Slow	Повільно
+Normal	Звичайно
+Fast	Швидко
+Aim direction	Напрямок прицілювання
+Reversed	Зворотний
+Difficulty (new game)	Складність (нова гра)
+I'm too young to die	Я ще замолодий, щоб помирати
+Too young to die	Замолодий для смерті
+Hey, not too rough	Гей, тільки не надто жорстко
+Not too rough	Не надто жорстко
+Hurt me plenty	Покажи, на що здатен
+Ultra-Violence	Ультранасильство
+Nightmare!	Кошмар!
+Episode (new game)	Епізод (нова гра)
+1: Outpost Outbreak	1: Спалах на форпості
+2: Military Labs	2: Військові лабораторії
+3: Event Horizon	3: Горизонт подій
+4: Double Impact	4: Подвійний удар
+Render resolution	Роздільна здатність
+Full: 1920 x 504, every screen pixel	Повна: 1920 × 504, кожен піксель
+Medium: 1440 x 378	Середня: 1440 × 378
+Low: 960 x 252	Низька: 960 × 252
+DEMO	ДЕМО
+EST.	ОЦІНКА
+OK	OK
+READY	ГОТОВО
+Ready	Готово
+Oil	Олива
+OIL	ОЛИВА
+Coolant	Охол. рідина
+COOLANT	ОХОЛ. РІДИНА
+WATER	ВОДА
+RPM	ОБ/ХВ
+SPEED	ШВИДКІСТЬ
+POWER	ПОТУЖНІСТЬ
+TORQUE	МОМЕНТ
+PEAK	ПІК
+PEAK POWER	ПІК ПОТУЖНОСТІ
+PEAK TORQUE	ПІК МОМЕНТУ
+PEAK DECEL	МАКС. СПОВІЛЬНЕННЯ
+DECEL g	СПОВІЛЬНЕННЯ, g
+FROM	ВІД
+WHEN	КОЛИ
+DATE	ДАТА
+STATUS	СТАН
+VALUE	ЗНАЧЕННЯ
+READ	ЗЧИТАНО
+REPLY	ВІДПОВІДЬ
+DECODED	РОЗШИФРОВАНО
+TEMP	ТЕМП.
+ADDED	ДОДАНО
+COST	ВАРТІСТЬ
+LEARNED	ВИВЧЕНО
+FULL	ПОВНИЙ ЗАРЯД
+RANGE	ЗАПАС ХОДУ
+ENERGY	ЕНЕРГІЯ
+ALL TIME	ЗА ВЕСЬ ЧАС
+THIS MONTH	ЦЬОГО МІСЯЦЯ
+FROM - TO	ВІД - ДО
+WITH ENGINE	З ДВИГУНОМ
+LAST CHARGE	ОСТАННЄ ЗАРЯДЖАННЯ
+IN THE BATTERY NOW	ЗАРАЗ У БАТАРЕЇ
+HV BATTERY	ВИСОКОВОЛЬТНА БАТАРЕЯ
+OUTSIDE	ЗОВНІ
+CHARGING	ЗАРЯДЖАННЯ
+CLIMATE ON	КЛІМАТ УВІМК.
+CLIMATE & ON-BOARD	КЛІМАТ І БОРТОВА МЕРЕЖА
+CLIMATE OFF · ON-BOARD	КЛІМАТ ВИМК. · БОРТМЕРЕЖА
+CLIMATE OFF  ·  ON-BOARD	КЛІМАТ ВИМК. · БОРТМЕРЕЖА
+ENGINE ON  ·  battery	ДВИГУН ПРАЦЮЄ · батарея
+CHARGING  (engine / DC-DC running)	ЗАРЯДЖАННЯ (двигун / DC-DC)
+KWH PER DAY, 14 DAYS	кВт·год ЗА ДОБУ, 14 ДНІВ
+Engine oil	Моторна олива
+Engine speed	Оберти двигуна
+Gearbox oil	Олива КПП
+Gearbox (EGS)	Коробка передач (EGS)
+Ambient	Зовні
+Intake air (IAT)	Повітря на впуску (IAT)
+Intake air above outside	Різниця між впуском і довкіллям
+Ignition timing (before TDC)	Випередження запалювання (до ВМТ)
+Misfires	Пропуски запалювання
+Tyres	Шини
+Power	Потужність
+Torque	Крутний момент
+G-force	Перевантаження
+Front	Передня вісь
+FRONT	ПЕРЕДНЯ ВІСЬ
+Rear	Задня вісь
+FL	ПЛ
+FR	ПП
+RL	ЗЛ
+RR	ЗП
+2WD	2WD
+4WD	4WD
+2WD mode	Режим 2WD
+4WD Sport	4WD Sport
+Sand	Пісок
+DERATED / OFF	ОБМЕЖЕНО / ВИМК.
+Power (torque x rpm)	Потужність (момент × оберти)
+last 5 min	останні 5 хв
+this drive	ця поїздка
+engine temperatures	температури двигуна
+heat soak	накопичення тепла
+needs IAT + outside temperature	потрібні IAT і зовнішня температура
+not available on this car	недоступно для цього авто
+no data	немає даних
+no data from the car	немає даних від авто
+no target	немає цілі
+no diagnostic link	немає зв’язку з діагностикою
+no reading from the engine unit	немає даних від блока двигуна
+No data from the engine unit yet	Блок двигуна ще не надіслав даних
+Values show up here once the car answers. Settings: set one to Show to keep it on screen.	Показники з’являться після відповіді авто. Щоб залишити показник на екрані, виберіть «Показати».
+diagnostic link down	діагностичний зв’язок втрачено
+reading...	зчитування...
+engine unit: reading...	блок двигуна: зчитування...
+not changing	без змін
+no boost from the sport display	немає даних про наддув зі спортприладів
+all-wheel drive detected	виявлено повний привід
+car sends no torque split	авто не передає розподіл моменту
+transfer case	роздавальна коробка
+transfer case, estimated	роздавальна коробка, оцінка
+transfer case: clutch open	роздавальна коробка: муфта розімкнена
+(transfer case)	(роздавальна коробка)
+target	ціль
+max	макс.
+min	мін.
+engine off	двигун вимкнено
+Cyl	Цил.
+cylinders (counted)	циліндри (підраховано)
+cylinders (engine unit list)	циліндри (список блока двигуна)
+car sends	авто передає
+sport display sends	спортприлади передають
+stuck at	значення не змінюється
+from	від
+raw	вихідні дані
+front	передня вісь
+Tach	Тахометр
+Shift accuracy	Точність перемикання
+Shift log	Журнал перемикань
+Recent upshifts	Останні підвищення передачі
+LAST SHIFT	ОСТАННЄ ПЕРЕМИКАННЯ
+Nothing to clear	Немає помилок для видалення
+Scan first, then clear	Спочатку проскануйте, потім очистьте
+Clearing	Очищення
+Cleared	Очищено
+Engine Config	Двигун
+Transmission Config	Налаштування КПП
+Live Data	Поточні показники
+fault|faults	помилка|помилки|помилок
+charge|charges	заряджання|заряджання|заряджань
+messages|messages	повідомлення|повідомлення|повідомлень
+items|items	пункт|пункти|пунктів
+month|months	місяць|місяці|місяців
+shifts|shifts	перемикання|перемикання|перемикань
+cells|cells	комірка|комірки|комірок
+records|records	запис|записи|записів
+control unit(s) - press again within 5 s|control unit(s) - press again within 5 s	блок — натисніть ще раз упродовж 5 с|блоки — натисніть ще раз упродовж 5 с|блоків — натисніть ще раз упродовж 5 с
+control unit(s) - scanning again|control unit(s) - scanning again	блок — повторне сканування|блоки — повторне сканування|блоків — повторне сканування
+control units answered|control units answered	блок відповів|блоки відповіли|блоків відповіли
+answered|answered	відповів|відповіли|відповіли
+identifiers known for this car|identifiers known for this car	відомий ідентифікатор|відомі ідентифікатори|відомих ідентифікаторів
+possible texts (depends on unit type)|possible texts (depends on unit type)	можливий опис (залежить від блока)|можливі описи (залежать від блока)|можливих описів (залежать від блока)
+Ambient config	Ambient Light
+Clear	Очистити
+Cleared; back at once (still present):	Після очищення одразу з’явилися знову:
+Car type	Тип авто
+Petrol or diesel	Бензин або дизель
+Plug-in hybrid	Плагін-гібрид
+Look by driving mode	Вигляд за режимом руху
+Welcome sweep at start	Привітальна анімація під час запуску
+Sport pulse	Пульсація Sport
+Decor lights (dash, under the door trim) with	Декоративне світло панелі й дверей разом із
+Upper lights	Верхнім світлом
+Lower lights (like BMW)	Нижнім світлом (як у BMW)
+Dimmer at night	Менша яскравість уночі
+Off by day (on when the car switches to night)	Вдень вимкнено (увімкнення в нічному режимі)
+My colour back at each start	Відновлювати мій колір після запуску
+Redline shift flash	Спалах Redline під час перемикання
+Turn signal glow	Підсвічування поворотників
+Open door red	Червоне світло відкритих дверей
+Open door: the car's own warning (G20 / G26)	Відкриті двері: штатне попередження (G20 / G26)
+Footwell lights white with a door open (the car's own entry light)	Біле світло в ногах при відчинених дверях
+Footwell lights always the car's (keeps the white reading light)	Штатне світло в ногах (з білим світлом для читання)
+Turn glow and door red on both strips of a door line (G26: slower blink)	Повороти й відкриті двері на обох смугах (G26: повільніше)
+Hazard red	Червоне світло аварійної сигналізації
+High beam strobe and light show (only for use on private property)	Стробоскоп і світлове шоу (лише на приватній території)
+Stealth: headlights dark while parked (only for use on private property)	Stealth: вимкнути фари на стоянці (лише на приватній території)
+Stealth minutes	Тривалість Stealth, хв
+1 min	1 хв
+5 min	5 хв
+10 min	10 хв
+Lever start of the strobe also while driving (only for use on private property)	Запуск стробоскопа важелем у русі (лише на приватній території)
+Strobe lights	Лампи стробоскопа
+All lights	Усі лампи
+High beam	Дальнє світло
+Strobe: flashes a second (Max: about 5)	Спалахів за секунду (макс. близько 5)
+Max	Макс.
+4	4
+3	3
+2	2
+1	1
+Police: flashes on one side before the other	Поліція: спалахів до зміни боку
+Strobe: how long each flash is lit	Тривалість кожного спалаху
+50 ms	50 мс
+60 ms	60 мс
+80 ms	80 мс
+100 ms	100 мс
+150 ms	150 мс
+Police order	Поліція: порядок спалахів
+Left, both, right	Ліворуч, обидва, праворуч
+Left, right, both	Ліворуч, праворуч, обидва
+Left, right	Ліворуч, праворуч
+Strobe pattern	Режим спалахів
+Police	Поліція
+Strobe	Стробоскоп
+In turn	Почергово
+Start the strobe with the flasher lever	Запуск важелем дальнього світла
+Quick flasher pulls that start the strobe	Кількість швидких натискань для запуску
+5	5
+How long the flasher stalk is held to stop the strobe	Утримання важеля для зупинки
+0.5 s	0,5 с
+1 s	1 с
+2 s	2 с
+Strobe speed	Частота спалахів
+Light show speed	Швидкість світлового шоу
+Steering wheel	Кермо
+Left	Ліворуч
+Right	Праворуч
+100-0 / 200-0 km/h	100-0 / 200-0 км/год
+60-0 / 100-0 mph	60-0 / 100-0 миль/год
+Stops corrected to a flat road	Поправка на нахил дороги
+Fuel mix page: E85 blend calculator	Суміш пального: калькулятор E85
+Fuel tank size	Об’єм бака
+Ethanol in the station's E85	Етанол в E85 на АЗС
+Ethanol in the pump fuel	Етанол у бензині на АЗС
+None (E0)	Без етанолу (E0)
+E5	E5
+E10	E10
+E15	E15
+Ethanol in the tank now	Етанол у баку зараз
+Target ethanol	Цільова частка етанолу
+bar	бар
+psi	psi
+kPa	кПа
+Boost gauge max	Межа шкали наддуву
+2.0 bar / 30 psi	2,0 бар / 30 psi
+2.5 bar / 36 psi	2,5 бар / 36 psi
+3.0 bar / 44 psi	3,0 бар / 44 psi
+3.5 bar / 50 psi	3,5 бар / 50 psi
+Cold engine: rpm bar faded yellow from the cold limit to the redline	Холодний двигун: жовта смуга від обмеження до червоної зони
+km/h	км/год
+mph	миль/год
+Auto (from the car)	Авто (за даними авто)
+Diesel	Дизель
+Petrol	Бензин
+Torque gauge max	Межа шкали моменту
+kW	кВт
+hp	к. с.
+PS	PS
+Nm	Н·м
+lb-ft	фунт-фут
+kgm	кгс·м
+G-force circle: swap accel / brake (brake on top)	Коло перевантажень: гальмування вгорі
+M-Track (or similar) module: S while S / M flickers	Модуль M-Track: показувати S при мерехтінні S / M
+Boost target vs actual	Наддув: ціль і факт
+Air charge req. vs actual	Наповнення повітрям: запит і факт
+Tyre sensor details (ID, battery, state)	Датчики шин (ID, батарея, стан)
+Advanced settings	Додаткові налаштування
+Parked only (pauses while driving)	Лише на стоянці (пауза в русі)
+Longest distance	Найдовша дистанція
+1000 m	1000 м
+1/2 mile	1/2 милі
+Downhill limit for best times	Граничний ухил для рекордів
+1 %	1 %
+2 %	2 %
+Times corrected to a flat road	Час із поправкою на ухил
+Outside air with each run	Зовнішні умови для кожного заїзду
+Show (pressure from the engine unit)	Показати (тиск із блока двигуна)
+Show, times corrected to standard air (SAE J1349)	Показати час за стандартних умов (SAE J1349)
+Off (no engine unit requests)	Вимкнено (без запитів до блока двигуна)
+250-300 km/h window (160-190 mph)	Діапазон 250-300 км/год (160-190 миль/год)
+Custom speed window	Власний діапазон швидкості
+Custom window from (km/h or mph)	Початок (км/год або миль/год)
+Custom window to (km/h or mph)	Кінець (км/год або миль/год)
+Fault details	Подробиці помилки
+Plausibility checks	Перевірка достовірності
+Calculation	Розрахунок
+As before 1.7 (the acceleration sensor alone)	Як до 1.7 (лише акселерометр)
+1.7 model, being tried on cars: spinning parts, road slope, the sensor anchored to the wheel speed	Модель 1.7, тестова: обертові маси, ухил і корекція за швидкістю коліс
+Correct to standard air	Звести до стандартних умов
+SAE J1349 (pressure from the engine unit)	SAE J1349 (тиск із блока двигуна)
+DIN 70020	DIN 70020
+0 %	0 %
+4 %	4 %
+5 %	5 %
+6 %	6 %
+7 %	7 %
+8 %	8 %
+9 %	9 %
+10 %	10 %
+12 %	12 %
+15 %	15 %
+Drive system	Тип привода
+Fully electric (BEV)	Електромобіль (BEV)
+48 V mild hybrid	М’який гібрид 48 В
+None (12 V only)	Немає (лише 12 В)
+Fully electric: usable battery when new	Електромобіль: корисна ємність нової батареї
+Fully electric: range counts down to	Електромобіль: розрахунок запасу ходу до
+0 % (empty)	0 % (розряджена)
+20 %	20 %
+km	км
+Diagnostics pages (UDS replies, scan, raw signals)	Діагностика (UDS, сканування, сигнали)
+Battery Control at every start (plug-in hybrid)	Battery Control під час запуску (плагін-гібрид)
+Sport at a low charge (plug-in hybrid)	Sport за низького заряду (плагін-гібрид)
+Sport	Sport
+Sport Individual	Sport Individual
+Sport Plus	Sport Plus
+Low charge: switch at	Низький заряд: поріг переходу
+Low charge: switch from	Низький заряд: початковий режим
+Electric and Hybrid	Electric і Hybrid
+Electric only	Лише Electric
+Hybrid only	Лише Hybrid
+Home-screen widget: redraw per second	Оновлень віджета за секунду
+Read cells, temperatures, limits every	Інтервал зчитування комірок, температур і меж
+Scan page: control unit	Сканування: блок керування
+Battery (SME 0x07)	Батарея (SME 0x07)
+Climate, heater, A/C (IHKA 0x78)	Клімат, обігрів, кондиціонер (IHKA 0x78)
+Battery power	Потужність батареї
+Fast (the car's eDRIVE needle)	Швидко (стрілка eDRIVE)
+Battery readings only	Лише показники батареї
+Power gauge up to	Верхня межа потужності
+Home-screen widget: picture	Віджет: розмір зображення
+Small, clear of the edges	Малий, із відступами
+Medium	Середній
+Fill the widget	Заповнити віджет
+Play / Pause	Відтворити / Пауза
+Replay speed	Швидкість відтворення
+Back to start	На початок
+Swap accel / brake (brake on top)	Поміняти розгін і гальмування (гальмування вгорі)
+Save the last minute	Зберегти останню хвилину
+Save on a hard stop	Зберігати різке гальмування
+Hard stop from	Поріг різкого гальмування
+Save at full power	Зберігати за повної потужності
+Record every Sport stretch	Записувати кожен відрізок у Sport
+Recordings kept	Кількість збережених записів
+Most power seen	Найбільша потужність
+Open	Відкрити
+Close	Закрити
+OEM	Штатний режим
+Drive mode	Режим руху
+Exhaust Flap	Вихлопна заслінка
+Disarmed · simulated (safe)	Неактивно · симуляція (безпечно)
+Armed · actuates the real valve	Активно · керує реальною заслінкою
+Hold Open / Close	Утримувати відкритою / закритою
+On · sent again every 15 s	Увімкнено · повтор кожні 15 с
+Off · the car takes over after ~20 s	Вимкнено · керування повернеться авто за ~20 с
+Close: hand back above	Закрито: повернути керування вище
+2,500 rpm	2500 об/хв
+3,000 rpm	3000 об/хв
+3,500 rpm	3500 об/хв
+4,000 rpm	4000 об/хв
+4,500 rpm	4500 об/хв
+5,000 rpm	5000 об/хв
+5,500 rpm	5500 об/хв
+Never (not recommended)	Ніколи (не рекомендовано)
+Tuning software	Програма тюнінгу
+Off · nothing is sent to the car (safe)	Вимкнено · без команд автомобілю (безпечно)
+BM3 · engine map, burbles, ASD	BM3 · карта двигуна, простріли, ASD
+MHD · engine map, Max Cooling	MHD · карта двигуна, макс. охолодження
+PIN for Engine Map and Burbles	PIN для карти двигуна й прострілів
+Engine Map and Burbles PIN	PIN карти двигуна й прострілів
+xDrive (experimental)	xDrive (експериментально)
+Off · nothing is sent (safe)	Вимкнено · без команд (безпечно)
+On · xDrive tab, xDrive off until ignition off	Увімкнено · вкладка xDrive, вимкнення привода до вимкнення запалювання
+xDrive: Cancel hold 4 s	xDrive: утримувати Cancel 4 с
+Off · the steering wheel is not read	Вимкнено · без зчитування кнопок керма
+Learn · hold Cancel 3 s, release	Навчання · тримайте Cancel 3 с і відпустіть
+On · hold Cancel 4 s: xDrive off / on	Увімкнено · Cancel 4 с: вимк. / увімк. xDrive
+Layout	Макет
+Browse	Огляд
+Unit pages show	На сторінках блоків
+What the unit may have	Можливі параметри блока
+Only what answered	Лише отримані відповіді
+Everything it lists	Усе зі списку блока
+Scan units when opened	Сканувати блоки при відкритті
+Home-screen widget shows	Вміст віджета
+Gauges 1	Прилади 1
+Gauges 2	Прилади 2
+Gauges 3	Прилади 3
+Gauges 4	Прилади 4
+Gauges 5	Прилади 5
+Gauges 6	Прилади 6
+Trip computer (counts every drive)	Бортовий комп’ютер (усі поїздки)
+Currency	Валюта
+EUR	EUR
+USD	USD
+CAD	CAD
+GBP	GBP
+CHF	CHF
+PLN	PLN
+CZK	CZK
+SEK	SEK
+NOK	NOK
+DKK	DKK
+HUF	HUF
+UAH	UAH
+AUD	AUD
+NZD	NZD
+JPY	JPY
+CNY	CNY
+TRY	TRY
+RON	RON
+BGN	BGN
+ZAR	ZAR
+MXN	MXN
+BRL	BRL
+INR	INR
+Pressure unit (boost, oil, fuel, tyres)	Тиск (наддув, олива, пальне, шини)
+Distance and speed	Відстань і швидкість
+km, km/h	км, км/год
+miles, mph	милі, миль/год
+Fuel volume (with miles: consumption in mpg)	Об’єм пального (для миль витрата в mpg)
+litres	літри
+US gallons	галони США
+UK gallons	британські галони
+Lambda shown as	Відображення лямбди
+lambda	лямбда
+AFR (air-fuel ratio)	AFR (повітря / пальне)
+Show sources and unverified values	Джерела й неперевірені значення
+Signal Hunter tab (developer)	Пошук сигналів (для розробників)
+Signal Hunter: label	Пошук сигналів: мітка
+Door	Двері
+Window	Вікно
+Climate	Клімат
+Wiper	Склоочисник
+Light	Світло
+Button	Кнопка
+Mode	Режим
+Other	Інше
+Signal Hunter: window length	Пошук сигналів: тривалість
+Signal Hunter: play speed	Пошук сигналів: швидкість
+Signal Hunter: show noisy values	Показувати нестабільні значення
+Reset learned	Скинути вивчені дані
+Show on HUD (experimental)	На проєкції (експериментально)
+Test pattern	Тестове зображення
+HUD layout	Макет проєкції
+Minimal (lights and gear)	Мінімум (індикатори й передача)
+Split wings	Розділені крила
+80s digital dash	Цифрова панель 80-х
+VFD glow (teal)	Світіння VFD (бірюзове)
+Vector arcade (outlines)	Векторні контури
+Arc (after the F80 / F82 M3 and M4)	Дуга (як у F80 / F82 M3 і M4)
+Ramp (after the G80 / G82 M3 and M4)	Схил (як у G80 / G82 M3 і M4)
+Dial (after the E60 M5)	Циферблат (як у E60 M5)
+Pill (a sim-racing telemetry look)	Капсула (телеметрія симулятора)
+In Comfort / Eco Pro	У Comfort / Eco Pro
+Same HUD as Sport	Як у Sport
+Its own HUD (set up on HUD looks)	Окрема проєкція (у меню вигляду)
+Don't show (BMW's own HUD)	Не показувати (штатна проєкція BMW)
+Comfort HUD setup	Проєкція Comfort
+In Hybrid / Electric	У Hybrid / Electric
+HUD setup on this hybrid	Проєкція гібрида
+Auto (Hybrid / Electric's while the engine is off)	Авто (Hybrid / Electric, коли двигун вимкнено)
+Engine (the driving mode's)	Двигун (за режимом руху)
+Electric (Hybrid / Electric's)	Електричний (Hybrid / Electric)
+With Cluster functions' map on the HUD	Коли на проєкції карта Cluster functions
+Redline's HUD shows	Показувати Redline
+The map shows while a route runs	Карта під час навігації
+The map shows	Показувати карту
+Hybrid HUD setup	Гібридна проєкція
+Directions on the HUD (experimental)	Навігація на проєкції (експериментально)
+While a route runs	Під час навігації
+Near turns (under 1 km, and lanes)	Перед поворотами (до 1 км) і смуги
+Directions left / right	Навігація ліворуч / праворуч
+Directions up / down	Навігація вгору / вниз
+All HUD options here (else on the HUD looks page)	Усі параметри проєкції тут (інакше в меню вигляду)
+Shift point	Момент перемикання
+Per gear, learned (experimental)	Окремо для передач (навчання, тест)
+Redline minus the setting below	Червона зона мінус значення нижче
+Minimum shift point	Найнижчі оберти перемикання
+Yellow shift band on the rev bar (warm engine)	Жовта смуга перемикання (прогрітий двигун)
+Shift lights early by (reaction time, experimental)	Випередження сигналу на час реакції (тест)
+Light colours	Кольори індикаторів
+Shift lights	Індикатори перемикання
+Rev bar	Шкала обертів
+From	Від
+Downshift arrows (experimental)	Стрілки зниження передачі (тест)
+While slowing down	Під час сповільнення
+Arrows show	Показувати стрілками
+Every gear you can drop	Усі доступні нижчі передачі
+Best gear (into the power band)	Оптимальна передача (діапазон потужності)
+Shift times: under load from	Час перемикання: поріг навантаження
+Learn from driving (redline, shift points, reaction time)	Навчання під час руху (оберти, перемикання, реакція)
+Learn redline from the limiter	Визначати червону зону за обмежувачем
+°C	°C
+°F	°F
+Boost unit	Одиниці наддуву
+Fuel use unit	Одиниці витрати пального
+l/100 km	л/100 км
+mpg (UK)	mpg (Британія)
+mpg (US)	mpg (США)
+km/l	км/л
+Tyre pressure unit	Одиниці тиску в шинах
+Time on the HUD	Час на проєкції
+24 h	24 год
+12 h	12 год
+HUD colours	Кольори проєкції
+Colour	Колір
+Night amber	Нічний бурштин
+Ice white	Крижаний білий
+Gear font	Шрифт передачі
+Auto (Barlow on Arc and Dial, squared on Ramp)	Авто (Barlow для дуги й циферблата, кутовий для схилу)
+Ubuntu	Ubuntu
+Barlow	Barlow
+Readout labels	Підписи показників
+Clearer (bigger, brighter)	Чіткіше (більше та яскравіше)
+RPM shows as	Формат обертів
+Exact (to 10 rpm)	Точно (до 10 об/хв)
+Steady (to 50 rpm)	Стабільно (до 50 об/хв)
+Thousands (4.5)	Тисячі (4,5)
+Unlit segments	Неактивні сегменти
+Dim	Приглушені
+Hidden	Приховані
+Light fill	Заповнення світлом
+GT3 (outside in, flash)	GT3 (від країв до центру, спалах)
+Left to right	Зліва направо
+Gear	Передача
+Gearbox mode (D / S / M)	Режим КПП (D / S / M)
+Indicators under the tach (turn signals, Auto Hold)	Індикатори під тахометром (повороти, Auto Hold)
+Indicators: between the arrows	Між стрілками
+Auto Hold	Auto Hold
+Time	Час
+Snowflake at 3 °C or colder	Сніжинка за 3 °C і нижче
+Nothing	Нічого
+Indicators: colour of the time	Індикатори: колір часу
+White	Білий
+Grey	Сірий
+As the arrows	Як у стрілок
+Indicators: blink earlier by (to match the cluster)	Випередження блимання (синхронізація з панеллю)
+Indicators: colour	Індикатори: колір
+Green	Зелений
+Amber	Бурштиновий
+Blue	Синій
+Indicators: the other arrow while one blinks	Друга стрілка під час блимання
+Indicators: gap between the arrows	Відстань між стрілками
+Wide	Широко
+Indicators: size	Індикатори: розмір
+Indicators: left / right	Індикатори ліворуч / праворуч
+Indicators: up / down	Індикатори вгору / вниз
+Speed (km/h or mph, as Speed unit; on Ramp under the gear)	Швидкість (км/год або миль/год, на схилі під передачею)
+Power (from torque and rpm)	Потужність за моментом та обертами
+G-force (sideways and braking / accelerating together)	Сумарне поздовжнє й бокове перевантаження
+Knock retard (degrees, only while it retards)	Корекція запалювання через детонацію, °
+Fuel use (from the engine unit, experimental)	Витрата пального з блока двигуна (тест)
+Water	Охол. рідина
+Gearbox	КПП
+Outside (blue at 3 °C / 37 °F and below)	Зовні (синім за 3 °C / 37 °F і нижче)
+Tyres (the four pressures, coloured against their targets)	Шини (чотири значення тиску відносно норми)
+Cold-engine shift limit	Межа перемикання холодного двигуна
+Temperatures shown	Коли показувати температури
+Only when cold or hot	Лише холодні або гарячі
+12 V battery charge (%)	Заряд АКБ 12 В (%)
+12 V battery voltage	Напруга АКБ 12 В
+Hybrid battery charge (%)	Заряд гібридної батареї (%)
+Hybrid battery power (kW, + drive, - regen)	Потужність батареї (кВт, + тяга, - рекуперація)
+Recovery / power bar (regen left, drive right)	Шкала: рекуперація ліворуч, тяга праворуч
+Hybrid battery temperature	Температура гібридної батареї
+Hybrid battery voltage	Напруга гібридної батареї
+This car has a hybrid battery (found by the app)	Виявлено гібридну батарею
+Shift grade after each upshift	Оцінка кожного підвищення передачі
+Burst (pops, ring)	Спалах із кільцем
+Simple	Простий
+Knock warning (KNOCK when the engine pulls timing, experimental)	Попередження про детонацію (KNOCK за корекції, тест)
+Launch time (0-100 km/h or 0-60 mph after a standing start, against your best)	Час старту до 100 км/год або 60 миль/год проти рекорду
+Peak marker	Позначка піка
+Shake on the limiter	Тремтіння на обмежувачі
+Tyre widget (in the directions' corner; the directions come first)	Віджет шин у куті навігації (навігація має пріоритет)
+When a tyre is low	За низького тиску
+Low or warming up	Низький тиск або прогрів
+Tyre widget: the car	Віджет шин: автомобіль
+Tyre widget: each tyre's target	Віджет шин: норма для кожної шини
+Tyre widget: tyre temperatures	Віджет шин: температура
+This car sends tyre pressures (found by the app)	Виявлено дані тиску в шинах
+Size	Розмір
+Position left / right	Положення ліворуч / праворуч
+Position up / down	Положення вгору / вниз
+HUD frame rate	Частота кадрів проєкції
+HUD readouts refresh (faster: more work for the head unit)	Оновлення показників (частіше — більше навантаження)
+Hybrid power reads (faster: more requests to the battery unit)	Потужність гібрида (частіше — більше запитів до батареї)
+Give the HUD back to Cluster functions at switch-off	Повертати проєкцію Cluster functions після вимкнення
+Reset service	Скинути сервісний інтервал
+Service reset (brake fluid, vehicle check)	Скидання ТО (гальмівна рідина, огляд авто)
+Engine page refresh	Оновлення сторінки двигуна
+Engine oil every	Інтервал заміни моторної оливи
+Spark plugs every	Інтервал заміни свічок
+Gearbox oil every	Інтервал заміни оливи КПП
+Brake pads front every	Інтервал заміни передніх колодок
+Brake pads rear every	Інтервал заміни задніх колодок
+Air filter every	Інтервал заміни повітряного фільтра
+Cabin filter every	Інтервал заміни салонного фільтра
+Brake fluid every	Інтервал заміни гальмівної рідини
+Wheel sets	Комплекти коліс
+Summer and winter	Літні й зимові
+Summer, winter and all-season	Літні, зимові й всесезонні
+Summer tyres tread	Протектор літніх шин
+Winter tyres tread	Протектор зимових шин
+All-season tyres tread	Протектор всесезонних шин
+Fuel station (next refuel)	АЗС (наступна заправка)
+Not noted	Не вказано
+My usual station	Звична АЗС
+Another station	Інша АЗС
+Octane (next refuel)	Октанове число (наступна заправка)
+Noted in Garage (a part or care)	Запис у гаражі (деталь або догляд)
+Oil and filter	Олива й фільтр
+Spark plugs	Свічки запалювання
+Brake pads	Гальмівні колодки
+Brake discs	Гальмівні диски
+Battery	Акумулятор
+Air filter	Повітряний фільтр
+Cabin filter	Салонний фільтр
+Intake	Впуск
+Exhaust	Випуск
+Suspension	Підвіска
+Tune / map	Тюнінг / карта
+Wheels	Колеса
+Care (wash, wax, ...)	Догляд (миття, віск тощо)
+Battery: read the 12 V voltage	Акумулятор: зчитувати напругу 12 В
+Previous	Назад
+Next	Далі
+Drives view	Перегляд поїздок
+Mark a change	Позначити зміну
+Gearbox oil is warm at	Олива КПП прогріта за
+Record a CSV of each drive	Запис CSV кожної поїздки
+Compare a drive with	Порівняти поїздку з
+The drive before	Попередньою поїздкою
+The average of the 10 before it	Середнім за 10 попередніх
+Change to mark	Тип зміни
+New part	Нова деталь
+Setting change	Зміна налаштування
+Fuel brand	Марка пального
+Before / After compares	Порівняння до / після
+All drives	Усі поїздки
+Drives of a similar length	Поїздки подібної довжини
+Drives of a similar average speed	Поїздки з подібною середньою швидкістю
+View / refresh	Вигляд / оновлення
+EGS variant	Варіант EGS
+Verified only (0F25D0)	Лише перевірений (0F25D0)
+Try any (unverified)	Спробувати будь-який (не перевірено)
+Refresh while visible	Оновлювати на екрані
+Live refresh interval	Інтервал оновлення
+Shift map family	Сімейство карт перемикання
+KF1	KF1
+KF2	KF2
+Cold KF1	Холодна KF1
+Cold KF2	Холодна KF2
+Shift table	Таблиця перемикань
+Upshifts	Підвищення передач
+Downshifts	Зниження передач
+Skip downshifts	Зниження з пропуском передач
+GPU 60 fps	GPU 60 кадр/с
+SHIFT AT	ПЕРЕМИКАТИ НА
+SHIFT	ПЕРЕМИКАЙТЕ
+EARLY	ЗАРАНО
+LATE	ЗАПІЗНО
+SPOT ON	ТОЧНО
+LIMITER	ОБМЕЖУВАЧ
+COLD	ХОЛОДНИЙ
+COLD REV	ОБЕРТИ ДО ПРОГРІВУ
+COLD  ·  LIMIT	ХОЛОДНИЙ · МЕЖА
+OIL COLD  ·  GO EASY	ОЛИВА ХОЛОДНА · БЕЗ НАВАНТАЖЕННЯ
+AVG	СЕР.
+No shifts yet - go and use the rev range.	Перемикань ще не було. Дані з’являться після розгону.
+rpm vs shift point	оберти відносно точки перемикання
+Dyno sheet	Графік потужності
+Saved runs	Збережені заїзди
+No pull yet	Ще немає заміру
+No runs yet.	Заїздів ще немає.
+Next run	Наступний заїзд
+Recording	Запис
+NEW RUN RECORDED	НОВИЙ ЗАЇЗД ЗАПИСАНО
+BASELINE	БАЗОВИЙ ЗАМІР
+ECU TORQUE	МОМЕНТ ЕБУ
+POWER NOW	ПОТОЧНА ПОТУЖНІСТЬ
+SETUP	ПАРАМЕТРИ
+SPEED RANGE	ДІАПАЗОН ШВИДКОСТІ
+Peak	Пік
+estimate at the crank	оцінка на колінвалі
+waiting for a pull	очікування розгону
+keep it pinned...	тримайте газ натиснутим...
+pull too short	закороткий розгін
+Full throttle in 3rd gear from ~2000 rpm to the limiter, on a flat road	На рівній дорозі: повний газ на 3-й передачі від ~2000 об/хв до обмежувача
+Brake test	Тест гальм
+All stops	Усі гальмування
+Brake fade	Втрата ефективності гальм
+History	Історія
+Last stop	Останнє гальмування
+Deceleration	Сповільнення
+Stopping	Гальмування
+STOPPING	ГАЛЬМУВАННЯ
+STOPPED	ЗУПИНКА
+BRAKE HARD	ГАЛЬМУЙТЕ ІНТЕНСИВНО
+GET ABOVE	ПЕРЕВИЩТЕ
+BEST	НАЙКРАЩИЙ
+NEW BEST	НОВИЙ РЕКОРД
+CONSISTENT	СТАБІЛЬНО
+FADING  +	ЕФЕКТИВНІСТЬ ПАДАЄ +
+WARM  +	НАГРІВ +
+No stops yet.	Гальмувань ще немає.
+no stops yet	ще немає гальмувань
+need 3 stops	потрібні 3 гальмування
+Brake hard from above	Різко загальмуйте зі швидкості понад
+Brake released - stop not counted	Гальмо відпущено — замір не зараховано
+stop	зупинка
+vs best	проти рекорду
+Drag timer	Замір розгону
+Speed trace	Графік швидкості
+Splits	Проміжні результати
+Best times	Найкращий час
+Recent runs	Останні заїзди
+Come to a stop to arm	Зупиніться для підготовки
+Launch when ready	Стартуйте, коли будете готові
+STOP TO ARM	ЗУПИНІТЬСЯ ДЛЯ ПІДГОТОВКИ
+READY - LAUNCH	ГОТОВО — СТАРТ
+FINISHED	ФІНІШ
+TIMING	ЗАМІР ЧАСУ
+ROLLOUT 1 FT	ВІДЛІК ПІСЛЯ 1 ФУТА
+No runs yet - stop, launch, and they show up here.	Заїздів ще немає. Зупиніться й рушайте, щоб побачити результати.
+no best yet	рекорду ще немає
+live speed	поточна швидкість
+best	найкращий
+error	помилка
+All-time records	Рекорди за весь час
+Records	Рекорди
+Now	Зараз
+Session peaks	Піки за сеанс
+Hardest launch	Найрізкіший старт
+Hardest stop	Найрізкіше гальмування
+Left-hander	Лівий поворот
+Right-hander	Правий поворот
+Top speed	Максимальна швидкість
+Combined	Сумарне
+COMBINED	СУМАРНЕ
+LATERAL	ПОПЕРЕЧНЕ
+LONGITUDINAL	ПОЗДОВЖНЄ
+LEFT	ЛІВОРУЧ
+RIGHT	ПРАВОРУЧ
+ACCEL	РОЗГІН
+BRAKE	ГАЛЬМУВАННЯ
+ACC	РОЗГ.
+BRK	ГАЛЬМ.
+TOP	МАКС.
+MIN	МІН.
+Warm-up	Прогрів
+ENGINE OFF	ДВИГУН ВИМКНЕНО
+NOT WARMING	НЕ ПРОГРІВАЄТЬСЯ
+electric driving	рух на електротязі
+drive to warm up	для прогріву почніть рух
+NO OIL TEMP	НЕМАЄ ТЕМП. ОЛИВИ
+OIL HOT - EASE OFF	ОЛИВА ГАРЯЧА — ЗНИЗЬТЕ НАВАНТАЖЕННЯ
+COOLED - OK TO SWITCH OFF	ОХОЛОНУВ — МОЖНА ВИМКНУТИ
+TURBO COOL-DOWN	ОХОЛОДЖЕННЯ ТУРБІНИ
+WARMING UP	ПРОГРІВ
+SAFE REV LIMIT	БЕЗПЕЧНА МЕЖА ОБЕРТІВ
+COOL-DOWN LEFT	ДО ОХОЛОДЖЕННЯ
+OIL READY IN	ОЛИВА ПРОГРІЄТЬСЯ ЗА
+COOLANT READY IN	ОХОЛ. РІДИНА ПРОГРІЄТЬСЯ ЗА
+Oil ready in ~	Олива прогріється за ~
+Engine off - oil not warming	Двигун вимкнено — олива не прогрівається
+Oil not warming	Олива не прогрівається
+Oil warm	Олива прогріта
+keep it gentle	уникайте навантаження
+paused - stay under	пауза — не перевищуйте
+Real electric range	Реальний запас ходу на електротязі
+Range	Запас ходу
+Energy	Енергія
+Charge log	Журнал заряджань
+Diagnostics	Діагностика
+Signals	Сигнали
+Car signals	Сигнали авто
+Battery diagnostics	Діагностика батареї
+Battery health	Стан батареї
+12 V battery	АКБ 12 В
+Driving	Рух
+Driving by speed	Рух за швидкістю
+Climate (heating / A/C)	Клімат (обігрів / кондиціонер)
+On-board electrics	Бортова електроніка
+Seat heating	Підігрів сидінь
+Outside	Зовні
+HV energy	Енергія ВВБ
+HV voltage	Напруга ВВБ
+Charge	Заряд
+Charges	Заряджання
+Totals	Підсумки
+Where the power goes now	Поточний розподіл потужності
+Raw values as the car sends them - for checking the scalings (config.scaling in app.json).	Вихідні дані авто для перевірки коефіцієнтів (config.scaling у app.json).
+A value n/a or wrong? Adjust config.battery in apps/edrive/app.json and rebuild.	Немає значення або воно хибне? Змініть config.battery в apps/edrive/app.json і повторіть збірку.
+No hybrid system	Немає гібридної системи
+Hybrid car? Settings > Hybrid system > Yes	Гібрид? Налаштування > Гібридна система > Так
+No high-voltage battery answered, so	Високовольтна батарея не відповіла, тому
+eDrive shows the 12 V battery only.	eDrive показує лише АКБ 12 В.
+No charges logged yet.	Заряджань ще не записано.
+Every charge of	Кожне заряджання на
+% or more shows up here,	% і більше відображається тут,
+also overnight charges.	зокрема й нічне.
+Holds	Вміщує
+Full:	Повна ємність:
+no charge reading yet	заряд ще не зчитано
+no reading yet	показників ще немає
+no reply	немає відповіді
+not read yet	ще не зчитано
+not read	не зчитано
+not started	не розпочато
+not yet	ще ні
+none yet	ще немає
+now	зараз
+today	сьогодні
+days ago	дн. тому
+h ago	год тому
+min ago	хв тому
+s ago	с тому
+learns as you drive electric	уточнюється під час руху на електротязі
+learns as you drive	уточнюється під час руху
+estimate - learns as you drive electric	оцінка — уточнюється на електротязі
+typical	типове
+measured	виміряно
+(est.)	(оцінка)
+(typical)	(типове)
+your pace now	поточний темп
+your pace	ваш темп
+typical pace	типовий темп
+engine starts at	двигун запускається за
+last hour  ·  healthy at rest: 12.4-12.8 V	остання година · норма в спокої: 12,4-12,8 В
+GOOD  (about 75 %)	ДОБРЕ (близько 75 %)
+HALF  (about 50 %) - drive or charge soon	ПОЛОВИНА (близько 50 %) — час поїздки або заряджання
+LOW - charge the battery	НИЗЬКИЙ ЗАРЯД — зарядіть АКБ
+Main page: demo data until the link answers	Головний екран: демодані до отримання відповіді
+CAR SHOWS  (no power distribution from the car yet)	ПОКАЗУЄ АВТО (розподілу потужності ще немає)
+CAR SHOWS  drive	ПОКАЗУЄ АВТО: рух
+with engine: + = charging the battery, - = still using it	з двигуном: + заряджання, - витрата заряду
+screens, units, pumps	екрани, блоки, насоси
+battery temp	темп. батареї
+battery temperature	температура батареї
+climate control	клімат-контроль
+seat heating	підігрів сидінь
+steering wheel	кермо
+rear L	ззаду ліворуч
+rear R	ззаду праворуч
+pass.	пасажир
+driver	водій
+link down	зв’язок втрачено
+link up	зв’язок установлено
+no hybrid battery unit: 12 V only	немає блока гібридної батареї: лише 12 В
+available	доступно
+n/a	н/д
+Control units	Блоки керування
+Faults	Помилки
+Check Control	Check Control
+CHECK CONTROL	CHECK CONTROL
+Check Control messages	Повідомлення Check Control
+Control units that answered	Блоки, що відповіли
+Active now	Активні зараз
+INFO MEMORY	ІНФОРМАЦІЙНА ПАМ’ЯТЬ
+INFO:	ІНФО:
+No faults stored	Збережених помилок немає
+No active Check Control messages	Активних повідомлень Check Control немає
+No control unit answered	Жоден блок не відповів
+No control unit answered - ignition on?	Жоден блок не відповів. Запалювання ввімкнено?
+No answer	Немає відповіді
+no answer	немає відповіді
+answering...	відповідає...
+No faults	Помилок немає
+Scan first	Спочатку проскануйте
+Press "Scan now" (ignition on)	Увімкніть запалювання й натисніть «Сканувати»
+Scanning...	Сканування...
+Asking every control unit...	Опитування всіх блоків...
+Identifying control units...	Визначення блоків...
+Reading info memory...	Зчитування інформаційної пам’яті...
+Info memory not read this time (unit busy) - scan again for it	Блок зайнятий. Для зчитування інформаційної пам’яті повторіть сканування
+Last scan	Останнє сканування
+Scan failed:	Помилка сканування:
+Clears	Очищає
+control units,	блоків керування,
+faults	помилок
+fault	помилка
+info	інфо
+more	ще
+possible texts (depends on unit type)	можливі описи (залежать від типу блока)
+present right now	наявна зараз
+stored	збережено
+scanning again	повторне сканування
+Message	Повідомлення
+Head unit	Головний пристрій
+DME engine	DME двигун
+DME 2	DME 2
+EGS gearbox	EGS коробка передач
+BDC body	BDC кузов
+BDC gateway	BDC шлюз
+ATM telematics	ATM телематика
+KOMBI cluster	KOMBI панель приладів
+ACSM airbag	ACSM подушки безпеки
+DSC brakes	DSC гальма
+DSC brake booster	DSC підсилювач гальм
+EPS steering	EPS кермове керування
+EME e-motor	EME електродвигун
+SME HV battery	SME високовольтна батарея
+OBC charger	OBC зарядний пристрій
+IHKA climate	IHKA клімат
+RAM audio	RAM аудіо
+ZBE controller	ZBE контролер
+GWS gear selector	GWS селектор КПП
+VTG xDrive	VTG xDrive
+KAFAS camera	KAFAS камера
+ICAM cameras	ICAM камери
+PDC parking	PDC паркування
+USS park sensors	USS датчики паркування
+SAS assist sensors	SAS датчики асистентів
+FRR front radar	FRR передній радар
+SRR corner radar	SRR кутовий радар
+DCS driver camera	DCS камера водія
+FZD roof	FZD дах
+FLM headlight	FLM фара
+HKFM tailgate	HKFM кришка багажника
+SM seat module	SM модуль сидіння
+TFM fuel tank	TFM паливний бак
+VDP dampers	VDP амортизатори
+Telematics: Mobile network connection limited	Телематика: обмежений зв’язок із мобільною мережею
+Assist sensors: Unexpected Ethernet communication/link	Датчики асистентів: неочікуваний зв’язок Ethernet
+Service requirements	Потреби в обслуговуванні
+Next service	Наступне ТО
+Service due	Час обслуговування
+Front brakes	Передні гальма
+Rear brakes	Задні гальма
+Brake fluid	Гальмівна рідина
+Vehicle check	Огляд автомобіля
+Statutory vehicle inspection	Обов’язковий техогляд
+DUE NOW	ЧАС ТО
+DUE SOON	НЕЗАБАРОМ ТО
+Due now	Час ТО
+Due soon	Незабаром ТО
+Diagnostics - what the instrument cluster sends	Діагностика — дані панелі приладів
+No details for this item	Немає подробиць для цього пункту
+Details not available (	Подробиці недоступні (
+Waiting for the service data from the instrument cluster (ignition on)...	Очікування даних ТО з панелі приладів (увімкніть запалювання)...
+Asking the car...	Запит до авто...
+waiting for the car	очікування авто
+instrument cluster not reachable	панель приладів недоступна
+connecting...	підключення...
+not available yet	поки недоступно
+nothing received	нічого не отримано
+item(s)	пунктів
+items	пунктів
+(demo)	(демо)
+Loading...	Завантаження...
+Doom stopped	Doom зупинено
+Doom stopped:	Doom зупинено:
+In the game, BACK returns here and saves	У грі BACK зберігає прогрес і повертає сюди
+Saved game:	Збережена гра:
+Game:	Гра:
+health	здоров’я
+(default)	(типово)
+Apply	Застосувати
+BM3 ROM not identified	ПЗП BM3 не розпізнано
+BM3 flap control is not armed	Керування заслінкою BM3 не активовано
+BM3 — exhaust flap	BM3 — вихлопна заслінка
+Bosch MG1 — electric flap	Bosch MG1 — електрозаслінка
+Burbles	Простріли
+CLOSED	ЗАКРИТО
+DME (unvalidated)	DME (не перевірено)
+DME accepted	DME прийняв
+DME detected but not supported	DME виявлено, але не підтримується
+DME took it	DME прийняв команду
+DME took it (read back)	DME прийняв (перевірено зчитуванням)
+ERROR	ПОМИЛКА
+Engine Map	Карта двигуна
+Engine off — needs over	Двигун вимкнено — потрібно понад
+Engine running —	Двигун працює —
+Engine speed unknown	Оберти невідомі
+MAP	КАРТА
+MAP –	КАРТА –
+MG1 flap control is confirmed but not armed (needs bench validation + authorisation)	Керування заслінкою MG1 підтверджено, але не активовано (потрібні стендова перевірка й дозвіл)
+MHD flap control is not armed	Керування заслінкою MHD не активовано
+MHD — exhaust flap	MHD — вихлопна заслінка
+Map	Карта
+Max Cooling	Максимальне охолодження
+NONE	НЕМАЄ
+No answer from the DME	DME не відповідає
+Not available for this tune	Недоступно для цього тюнінгу
+Not available on this car	Недоступно в цьому авто
+Now on the DME:	Зараз у DME:
+OFF	ВИМК.
+OPEN	ВІДКРИТО
+Pick a map	Виберіть карту
+SIM	СИМ.
+Selected map — accepted by the DME	Вибрана карта — DME прийняв
+Sending	Надсилання
+Simulated	Симуляція
+Start the engine first — Max Cooling needs over	Спочатку запустіть двигун — для макс. охолодження потрібно понад
+The engine light may flash while the map changes — that is normal	Під час зміни карти індикатор двигуна може блимати — це нормально
+UNKNOWN	НЕВІДОМО
+Unavailable	Недоступно
+Waiting for the diagnostic link	Очікування діагностичного зв’язку
+burbles off	простріли вимкнено
+custom value	власне значення
+exhaust control not available on this car	керування вихлопом недоступне для цього авто
+no BM3 flash	немає прошивки BM3
+no DME detected	DME не виявлено
+no MHD flash	немає прошивки MHD
+no MHD or BM3 flash	немає прошивки MHD або BM3
+no read	не зчитано
+no read-back on BM3	BM3 не підтримує контрольне зчитування
+no read-back on MHD	MHD не підтримує контрольне зчитування
+no state read for this DME	стан цього DME не зчитано
+not sent:	не надіслано:
+real control blocked:	реальне керування заблоковано:
+real flap control is not validated/authorised on this build	реальне керування заслінкою в цій збірці не перевірено або не дозволено
+selected — press Apply to send	вибрано — натисніть «Застосувати» для надсилання
+simulated (safe) mode	режим симуляції (безпечно)
+unexpected reply	неочікувана відповідь
+accepted by the DME	DME прийняв
+confirmed by the DME	DME підтвердив
+- control blocked (not armed)	- керування заблоковано (не активовано)
+8HP hybrid	Гібридна 8HP
+A / B: brakes. C / D / E: clutches.	A / B: гальма. C / D / E: муфти.
+Actual gear	Фактична передача
+Adapt. count	К-сть адапт.
+Adaptation count	Кількість адаптацій
+Additional measured data	Додаткові вимірювання
+Age	Давність
+All available diagnostic records	Усі доступні діагностичні записи
+Cell indices do not reveal RPM/torque limits.	Індекси комірок не вказують меж обертів чи моменту.
+Clutch fill adaptation / A - E	Адаптація наповнення муфт / A - E
+Clutches	Муфти
+Cold / warm	Холодна / прогріта
+Cold KF	Холодна KF
+Cold correction (raw units)	Корекція на холодну (вихідні одиниці)
+Cold evaluations	Оцінки на холодну
+Cold maps contain single upshifts only	Холодні карти містять лише послідовні перемикання вгору
+Cold shift counter	Перемикання на холодну
+Controller on this car:	Блок керування цього авто:
+Converter / learning / service data	Гідротрансформатор / навчання / ТО
+Converter clutch	Муфта блокування гідротрансформатора
+Counts belong to adaptation learning. Map statistics are learned pressure offsets; they are not shift durations.	Лічильники стосуються навчання адаптацій. Статистика карт показує вивчені поправки тиску, а не тривалість перемикання.
+Data source: BMW/ZF GSZFBCE rev. 15.000.	Джерело даних: BMW/ZF GSZFBCE ред. 15.000.
+EGS chip 1	Мікросхема EGS 1
+EGS chip 2	Мікросхема EGS 2
+EGS electronics	Електроніка EGS
+EGS fault memory	Пам’ять помилок EGS
+EGS identification	Ідентифікація EGS
+EGS oil-service RPM window	Оберти при заміні оливи EGS
+EGS oil-service temperature window	Температура при заміні оливи EGS
+EGS operating time (without standby)	Час роботи EGS (без очікування)
+EXPERIMENTAL	ЕКСПЕРИМЕНТАЛЬНО
+Engagement evaluations	Оцінки ввімкнення
+Engagement offset D1 / D2 / R	Поправка ввімкнення D1 / D2 / R
+Expected applied elements / reference	Очікувані активні елементи / довідка
+Fast fill ms	Швидке наповнення, мс
+Fill pressure and time: learned corrections.	Тиск і час наповнення: вивчені поправки.
+IDENTIFYING	ІДЕНТИФІКАЦІЯ
+KF1 / KF2 keep separate adaptation maps.	KF1 і KF2 мають окремі карти адаптацій.
+LINK STALE	ДАНІ ЗАСТАРІЛИ
+LIVE	НАЖИВО
+LIVE — UNVERIFIED	НАЖИВО — НЕ ПЕРЕВІРЕНО
+LOCKED HIGH	БЛОКУВАННЯ, ВИС.
+LOCKED LOW	БЛОКУВАННЯ, НИЗ.
+Learned offsets	Вивчені поправки
+Learned pressure offset / mbar	Вивчена поправка тиску / мбар
+Live	Наживо
+Max mbar	Макс., мбар
+Maximum	Максимум
+Mean	Середнє
+Mean mbar	Середнє, мбар
+Measured at the transmission	Виміряно на коробці передач
+Mechatronics / converter	Мехатронік / гідротрансформатор
+Min mbar	Мін., мбар
+Minimum	Мінімум
+NO LINK	НЕМАЄ ЗВ’ЯЗКУ
+Next item: change plotted temperature.	Наступний пункт: змінити температуру на графіку.
+Next item: next details view	Наступний пункт: інший детальний вигляд
+Next item: next records / View: return to summary	Наступний пункт: інші записи / Огляд: до підсумку
+Next item: oil / electronics. Historical time counters read from EGS; these are not recommended temperature limits.	Наступний пункт: олива / електроніка. Лічильники часу EGS не задають рекомендованих меж температури.
+Next item: shift   /   View: map family	Наступний пункт: перемикання / Огляд: сімейство карт
+No matching positive response	Немає відповідної позитивної відповіді
+No pending or confirmed EGS faults returned	EGS не повідомив про непідтверджені чи підтверджені помилки
+No response	Немає відповіді
+Not an allowed read identifier	Ідентифікатор не дозволено зчитувати
+Not on this EGS (	Цей EGS не підтримує (
+Not read yet	Ще не зчитано
+OPENING	ВІДКРИТТЯ
+OTHER EGS	ІНШИЙ EGS
+Output shaft	Вихідний вал
+Pack	Пакет
+Pending and confirmed faults / read only	Непідтверджені й підтверджені помилки / лише читання
+Per-shift map summary /	Зведення карт перемикання /
+Positive / negative offsets are both possible.	Поправки можуть бути додатними й від’ємними.
+Pressure and fast-fill time are corrections to base calibration. Next item: select pack.	Тиск і час швидкого наповнення — поправки до базового калібрування. Наступний пункт: вибір пакета.
+Pressure eval.	Оцінка тиску
+Pressure mbar	Тиск, мбар
+REGULATED HIGH	РЕГУЛЮВАННЯ, ВИС.
+REGULATED LOW	РЕГУЛЮВАННЯ, НИЗ.
+Raw-only records are saved without a guessed decoder. Snapshot keeps raw payloads and decoded values.	Нерозшифровані записи збережено без припущень. Знімок містить вихідні та розшифровані дані.
+ReadDTCByStatusMask 0x0C / no erase command.	ReadDTCByStatusMask 0x0C / без команди стирання.
+Record	Запис
+Reference	Довідка
+Reference matrix: ZF external transmission training, 8HP power flow. Applied-element diagram, not a pressure measurement.	Матриця за навчальними матеріалами ZF щодо потоку потужності 8HP. Показано залучені елементи, тиск не вимірюється.
+Refresh requested	Запитано оновлення
+Release evaluations	Оцінки розмикання
+Release offset D1 / D2 / R	Поправка розмикання D1 / D2 / R
+Reported oil-service window	Заявлений діапазон для заміни оливи
+Rows and columns are storage-cell indices. Physical RPM/torque breakpoints are not supplied by this record.	Рядки й стовпці — індекси комірок пам’яті. Запис не містить фізичних значень обертів і моменту.
+Rows: turbine-speed support-point index. Columns: torque support-point index; physical breakpoints not supplied.	Рядки: індекс обертів турбіни. Стовпці: індекс моменту. Фізичних значень немає.
+Settings: EGS variant, Try any (unverified) reads it anyway; values that don't fit show as errors	У налаштуваннях EGS виберіть «Спробувати будь-який» для неперевіреного зчитування. Невідповідні дані буде позначено як помилки.
+Shift	Перемикання
+Shift adaptation /	Адаптація перемикання /
+Shifts	Перемикання
+Snapshot saved in the app data folder	Знімок збережено в папці даних програми
+Start evaluations	Оцінки старту
+Stationary adaptation counter	Лічильник адаптацій на місці
+TCC base-point adaptation	Адаптація базової точки TCC
+TCC base-point evaluation counter	Лічильник оцінок базової точки TCC
+TCC fast-fill correction	Поправка швидкого наповнення TCC
+TCC fast-fill evaluation counter	Лічильник оцінок швидкого наповнення TCC
+TO LOCKED HIGH	ДО БЛОКУВАННЯ, ВИС.
+TO LOCKED LOW	ДО БЛОКУВАННЯ, НИЗ.
+TO REGULATED HIGH	ДО РЕГУЛЮВАННЯ, ВИС.
+TO REGULATED LOW	ДО РЕГУЛЮВАННЯ, НИЗ.
+Temperature bands	Діапазони температур
+Temperature tables show accumulated time.	Таблиці температур показують накопичений час.
+Thermal	Температури
+This EGS variant is not supported by the verified decoder	Перевірений декодер не підтримує цей варіант EGS
+This map family has no selected shift group	У цьому сімействі карт немає вибраної групи перемикань
+This map family has no such shift	У цьому сімействі карт немає такого перемикання
+Three elements transmit each forward ratio.	Кожну передню передачу забезпечують три елементи.
+Time eval.	Оцінка часу
+Total recorded	Усього записано
+Transmission oil	Трансмісійна олива
+Turbine / input	Турбіна / вхід
+Understanding the data	Як читати дані
+Unexpected length:	Неочікувана довжина:
+Unsupported EGS variant:	Непідтримуваний варіант EGS:
+Updated	Оновлено
+Upper temperature bands	Верхні температурні діапазони
+View / refresh: open selected map	Вигляд / оновлення: відкрити вибрану карту
+View / refresh: save snapshot.	Вигляд / оновлення: зберегти знімок.
+Waiting for an EGS fault-memory response	Очікування відповіді пам’яті помилок EGS
+Waiting for fresh temperature samples	Очікування нових температурних даних
+Waiting for the selected map	Очікування вибраної карти
+ZF 8HP / shift-element reference	ZF 8HP / довідка про елементи перемикання
+bytes / raw	байтів / вихідні дані
+last good	останнє коректне
+min recorded	мін. записано
+not identified yet	ще не визначено
+read error	помилка зчитування
+status 0x	стан 0x
+synthetic demo	штучні демодані
+waiting for EGS	очікування EGS
+saved	збережено
+current session	поточний сеанс
+cold adaptation	адаптація на холодну
+map summary	зведення карт
+lifetime temperature distribution	розподіл температур за весь час
+Map 1	Карта 1
+Map 2	Карта 2
+Map 3	Карта 3
+Map 4	Карта 4
+Active Sound Design · the last setting the DME accepted	Active Sound Design · останнє прийняте DME значення
+Active map · read from the DME	Активна карта · зчитано з DME
+BM3 · exhaust flap	BM3 · вихлопна заслінка
+Bosch MG1 · electric flap	Bosch MG1 · електрозаслінка
+Engine off · needs over	Двигун вимкнено · потрібно понад
+MHD · exhaust flap	MHD · вихлопна заслінка
+Selected map · accepted by the DME	Вибрана карта · DME прийняв
+Start the engine first · Max Cooling needs over	Спочатку запустіть двигун · для макс. охолодження потрібно понад
+The engine light may flash while the map changes · that is normal	Індикатор двигуна може блимати при зміні карти · це нормально
+selected · press Apply to send	вибрано · натисніть «Застосувати» для надсилання
+LIVE · UNVERIFIED	НАЖИВО · НЕ ПЕРЕВІРЕНО
+24 cells	24 комірки
+64 cells	64 комірки
+down	вниз
+skip	пропуск
+ago	тому
+Max Cooling ON	Макс. охолодження УВІМК.
+Max Cooling OFF	Макс. охолодження ВИМК.
+up	вгору
+m ago	хв тому
+Language	Мова
+The car standing still (light show)	Авто стоїть (світлове шоу)
+Per-shift map summary	Зведення за перемиканнями
+Next item: next pack	Наступний пункт: інший пакет
+Next item: next temperature	Наступний пункт: інша температура
+Next item: oil / electronics	Наступний пункт: олива / електроніка
+Gear engagement / release	Вмикання / вимикання передачі
+EGS / oil service	EGS / заміна оливи
+Fast-fill correction	Поправка швидкого наповнення
+Fast-fill evaluations	Оцінки швидкого наповнення
+Base-point adaptation	Адаптація базової точки
+Base-point evaluations	Оцінки базової точки
+Engage, mbar	Вмикання, мбар
+Engage evaluations	Оцінки вмикання
+Release, mbar	Розмикання, мбар
+Operating time (no standby)	Час роботи без очікування
+Stationary adaptations	Адаптації на місці
+Oil-service temperature	Температура заміни оливи
+Oil-service speed	Оберти для заміни оливи
+Up	Вгору
+Down	Вниз
+Skip	Пропуск
+Summary	Зведення
+Read again	Зчитати знову
+Electronics	Електроніка
+DUE BY	СТРОК ДО
+TIME LEFT	ЗАЛИШОК ЧАСУ
+DISTANCE LEFT	ЗАЛИШОК ВІДСТАНІ
+month	місяць
+months	місяців
+January	Січень
+February	Лютий
+March	Березень
+April	Квітень
+May	Травень
+June	Червень
+July	Липень
+August	Серпень
+September	Вересень
+October	Жовтень
+November	Листопад
+December	Грудень
+RWD REQUESTED	ЗАПИТАНО ЗАДНІЙ ПРИВІД
+xDrive active · read from the DSC	xDrive активний · зчитано з DSC
+xDrive off · read from the DSC · back after an ignition cycle	xDrive вимкнено · дані DSC · відновиться після циклу запалювання
+Start the engine without switching the ignition off	Запустіть двигун, не вимикаючи запалювання
+This DSC does not offer LMV_FUNKTION	Цей DSC не підтримує LMV_FUNKTION
+The DSC reports the mode with the engine running	DSC повідомляє режим під час роботи двигуна
+Live car data	Поточні дані авто
+Stationary	Авто нерухоме
+Selector in P	Селектор у P
+Parking brake on	Стоянкове гальмо ввімкнено
+tested variant	перевірений варіант
+untested variant	неперевірений варіант
+DSC variant unknown	варіант DSC невідомий
+Experimental	Експериментально
+xDrive returns when the ignition is switched off	xDrive відновиться після вимкнення запалювання
+Front axle torque · the transfer case does not report it	Момент передньої осі · роздавальна коробка не передає дані
+Front axle	Передня вісь
+actual	фактичний
+peak requested while moving	піковий запит під час руху
+Front axle torque shows with the engine running	Момент передньої осі видно, коли двигун працює
+Confirm xDrive off	Підтвердьте вимкнення xDrive
+xDrive off	xDrive вимкнено
+Switch on xDrive (experimental) in Settings	Увімкніть експериментальну функцію xDrive у налаштуваннях
+Busy	Зайнято
+DSC not answering yet	DSC ще не відповідає
+No live car data	Немає поточних даних авто
+Press again to switch xDrive off until the ignition is switched off	Натисніть ще раз, щоб вимкнути xDrive до вимкнення запалювання
+Sending to the DSC…	Надсилання до DSC…
+Accepted by the DSC · start the engine without switching the ignition off	DSC прийняв · запустіть двигун, не вимикаючи запалювання
+No answer from the DSC	Немає відповіді від DSC
+conditions not met · ignition on, engine off, P, parking brake on, car stationary	Умови не виконано · потрібні запалювання, вимкнений двигун, P, стоянкове гальмо та нерухоме авто
+not supported by this DSC	цей DSC не підтримує
+refused (security access) · switch drive readiness off: engine off, not READY (ignition on only)	відмова в доступі · вимкніть готовність до руху: двигун вимкнено, без READY, лише запалювання
+not allowed even in the extended diagnostic session	заборонено навіть у розширеному діагностичному сеансі
+Light show: the body controller refused (	Світлове шоу: блок кузова відхилив запит (
+Light show stopped	Світлове шоу зупинено
+Light show done	Світлове шоу завершено
+Learn stopped	Навчання зупинено
+Switched on in the settings	Увімкнено в налаштуваннях
+Someone in the car	У салоні є людина
+The car standing still (sequence)	Авто нерухоме (послідовність)
+Stealth switched on in the settings	Stealth увімкнено в налаштуваннях
+The car standing still (Stealth)	Авто нерухоме (Stealth)
+Effect	Ефект
+Effect:	Ефект:
+Wig-Wag	Почергове блимання
+Dual Flash	Подвійний спалах
+Chase	Погоня
+Knight Rider	Біжучий вогонь
+Front-Rear Wave	Хвиля спереду назад
+All Flash	Усі одночасно
+Alternating	Почергово
+Heartbeat	Серцебиття
+Sparkle	Мерехтіння
+Mark before	Позначити початок
+Save window	Зберегти інтервал
+Next window	Наступний інтервал
+Label it	Додати мітку
+Pause	Пауза
+Before and now	Було й стало
+Changed since the app started	Зміни від запуску програми
+Waiting for the car to send something.	Очікування даних автомобіля.
+Moving right now	Змінюється зараз
+All quiet. Do something in the car.	Усе спокійно. Виконайте дію в авто.
+No changes in the last 30 s	За 30 с змін не було
+Changes a second	Змін за секунду
+Found so far (	Уже знайдено (
+Your labels	Ваші мітки
+Nothing labelled yet.	Міток ще немає.
+Saved windows (	Збережені інтервали (
+None yet.	Ще немає.
+Press Save window right after	Натисніть «Зберегти інтервал» відразу після
+Next window picks another	«Наступний інтервал» вибирає інший
+Playback	Відтворення
+This window could not be read.	Не вдалося зчитати інтервал.
+How the Signal Hunter tab works	Як працює вкладка пошуку сигналів
+Mark before, do one thing, read what changed.	Позначте початок, виконайте одну дію та перегляньте зміни.
+Noise is learned and hidden.	Шум розпізнається та приховується.
+Widget redraws	Оновлення віджета
+Widget picture	Зображення віджета
+Bank 1: ...	Ряд 1: ...
+Bank 2: ...	Ряд 2: ...
+Not identified	Не розпізнано
+Unsupported layout	Макет не підтримується
+Scan units first	Спершу проскануйте блоки
+Not set	Не задано
+All units	Усі блоки
+Nothing to show (Settings: Unit pages show)	Немає даних (Налаштування > На сторінках блоків)
+No battery or converter values are available	Дані батареї та перетворювача недоступні
+Nothing has come from the car yet	Авто ще не передало даних
+Today	Сьогодні
+Hunter	Пошук сигналів
+Make a screen in the app	Створіть екран у програмі
+Make a screen in the app first	Спочатку створіть екран у програмі
+Nothing to show	Нічого показати
+Press again to remove this screen	Натисніть знову для видалення екрана
+Remove this screen	Видалити цей екран
+Dial + 4 numbers	Шкала + 4 числа
+Sport plus	Sport Plus
+Comfort plus	Comfort Plus
+Eco pro plus	Eco Pro Plus
+Tyre pressure	Тиск у шині
+Tyre temperature	Температура шини
+Tyre pressure target	Цільовий тиск у шині
+Wheel speed	Швидкість колеса
+Coolant temperature	Температура охолоджувальної рідини
+Engine oil temperature	Температура моторної оливи
+Torque (actual)	Фактичний момент
+Reference torque	Опорний момент
+Calibration ID	ID калібрування
+Calibration verification number	Контрольний номер калібрування
+Engine unit name	Назва блока двигуна
+Fuel quality	Якість пального
+Rough running	Нерівномірність роботи
+Injector correction	Корекція форсунки
+Fuel and exhaust	Пальне й вихлоп
+Highest cell temperature	Найвища температура комірки
+State of charge (SOC)	Рівень заряду (SOC)
+Pack voltage	Напруга батареї
+Nominal capacity	Номінальна ємність
+Current capacity	Поточна ємність
+State of health (SOH)	Стан батареї (SOH)
+Capacity SOH (separate estimate)	SOH за ємністю (окрема оцінка)
+Energy flow (converter mode)	Потік енергії (режим перетворювача)
+Passive standby	Пасивне очікування
+Active standby	Активне очікування
+Diagnostic boost	Діагностичне підвищення напруги
+Diagnostic buck	Діагностичне зниження напруги
+Invalid	Недійсне
+Files	Файли
+On your left: 32...	Ліворуч від вас: 32...
+Play on HUD	Відтворити на проєкції
+Directions	Навігація
+Readouts refresh	Оновлення показників
+Learn redline	Вивчити межу обертів
+Gear on HUD	Передача на проєкції
+Temperatures on HUD	Температури на проєкції
+Shows	Показує
+Shift lights on HUD	Індикатори перемикання на проєкції
+Best gear	Оптимальна передача
+Every gear	Кожна передача
+Minimal	Мінімум
+Vector arcade	Векторні контури
+Arc (F80 M3/M4)	Дуга (F80 M3/M4)
+Ramp (G80 M3/M4)	Схил (G80 M3/M4)
+Dial (E60 M5)	Циферблат (E60 M5)
+Hybrid / Electric	Hybrid / Electric
+Comfort / Eco Pro	Comfort / Eco Pro
+Your tyres now	Шини зараз
+Comfort / Eco	Comfort / Eco
+Same as Sport	Як у Sport
+Its own	Окремий
+Show on HUD is off (Settings)	Показ на проєкції вимкнено в налаштуваннях
+Playing on the HUD...	Відтворення на проєкції...
+Stop the car to play it on the HUD	Зупиніть авто для відтворення на проєкції
+Partly outside the windshield (	Частково за межами лобового скла (
+Clearer	Чіткіше
+Exact	Точно
+Steady	Стабільно
+Thousands	Тисячі
+One colour	Один колір
+Gear mode	Режим передач
+Voltage	Напруга
+Power bar	Шкала потужності
+Knock	Детонація
+Cold limit	Межа до прогріву
+Burst	Спалах
+When braking	Під час гальмування
+Knock warning	Попередження про детонацію
+Launch time	Час розгону
+Shake	Тремтіння
+When low	За низького тиску
+Warming up	Прогрів
+Target	Ціль
+Smaller	Менше
+Bigger	Більше
+Petrol car	Бензинове авто
+Diesel hybrid	Дизельний гібрид
+Torque curve (full load)	Крива моменту (повне навантаження)
+Shift points	Точки перемикання
+Reset all	Скинути все
+Tyre sensors	Датчики шин
+No tyre sensors	Немає датчиків шин
+Press Reset learned again to forget it all	Повторно натисніть «Скинути вивчені дані» для очищення
+Learning off: values kept	Навчання вимкнено: дані збережено
+Cluster renderer	Модуль відображення панелі приладів
+Refresh	Оновити
+What Redline and the HUD did lately	Останні дії Redline та проєкції
+Learned	Вивчені дані
+Near turns	Біля поворотів
+Calculating Route	Розрахунок маршруту
+How long each gear change takes	Тривалість кожного перемикання
+No shifts measured yet: pull through the gears.	Ще немає замірів перемикання. Дані з’являться під час розгону.
+Last shifts (	Останні перемикання (
+None yet	Поки немає
+How hard the car pulls in each gear	Прискорення на кожній передачі
+Strongest pull	Найсильніший розгін
+Most g	Найбільше g
+Mode not sent	Режим не передано
+How fast it kicks down when you floor it	Швидкість переходу на нижчу передачу при повному газі
+No kickdown seen yet.	Кікдаунів ще не було.
+Floor it from part throttle above 15 km/h:	Повний газ після часткового за швидкості понад 15 км/год:
+Every kickdown so far kept its gear.	Поки що жоден кікдаун не змінив передачу.
+Last kickdowns (	Останні кікдауни (
+Gears	Передачі
+Revs up	Ріст обертів
+New gear	Нова передача
+Upshift time against the gearbox oil temperature	Час підвищення передачі залежно від температури оливи КПП
+No shift with a gearbox oil temperature yet	Немає перемикань із даними температури оливи КПП
+Per temperature band	За діапазонами температур
+Needs shifts in more than one band to compare.	Для порівняння потрібні перемикання в різних діапазонах.
+The car has not sent a gearbox oil temperature.	Авто не передало температуру оливи КПП.
+Shift times	Час перемикань
+Kickdown	Кікдаун
+Cold vs hot	До й після прогріву
+Car control	Керування авто
+Choose a 4-digit PIN	Оберіть PIN із 4 цифр
+Enter the new PIN again	Повторіть новий PIN
+Enter the PIN to turn the lock off	Введіть PIN для зняття блокування
+Electric flap (MG1 / V8)	Електрозаслінка (MG1 / V8)
+Enter the PIN on the touchscreen	Введіть PIN на сенсорному екрані
+The transfer case reports the mode once read	Роздавальна коробка повідомить режим після зчитування
+Confirm xDrive on	Підтвердьте ввімкнення xDrive
+Ignition on	Запалювання ввімкнено
+Engine running or READY	Двигун працює або READY
+Press again to switch xDrive back on	Натисніть знову для відновлення xDrive
+Press again to switch xDrive off	Натисніть знову для вимкнення xDrive
+Accepted by the DSC	DSC прийняв
+Bottom right corner	Нижній правий кут
+None	Немає
+Auto (learns from your shifts)	Авто (навчання за перемиканнями)
+Centre	Центр
+iDrive 7 custom apps	Застосунки iDrive 7
+Sequence not started:	Послідовність не запущено:
+Sequence: the body controller refused the diagnostic session	Послідовність: блок кузова відхилив діагностичний сеанс
+Stealth: the headlights refused the diagnostic session	Stealth: фари відхилили діагностичний сеанс
+Stealth: no channel reading from the headlight	Stealth: немає даних каналу фари
+FLM02 headlights give a channel back after 2 s and take one channel a request, so they cannot be held dark	Фари FLM02 повертають канал за 2 с і приймають один канал на запит, тому їх не можна тримати вимкненими
+B-pillar driver	Середня стійка з боку водія
+B-pillar passenger	Середня стійка з боку пасажира
+Footwells, door pockets and handles	Зони ніг, кишені й ручки дверей
+It shows whenever	Відображається щоразу, коли
+Any colour needs the body module, which did not answer.	Для зміни кольору потрібен блок кузова. Він не відповів.
+Colours: on the Colour tab	Кольори: вкладка «Колір»
+Police: flashes a burst · flash · order (tap to change)	Поліція: спалахів у серії · спалах · порядок (торкніться для зміни)
+The headlights flash fully on and dark, left and right in	Фари повністю вмикаються й гаснуть, ліва й права в
+Every lamp output flashes for 15 s, run by the body controller	Блок кузова вмикає блимання кожної лампи на 15 с
+Tap a cell to switch that light in that beat. Saved by itself.	Торкніться комірки, щоб змінити світло в цьому такті. Збереження автоматичне.
+Stealth: headlights dark while parked	Stealth: вимкнення фар на стоянці
+Headlight units:	Блоки фар:
+The front headlights: low beam, daytime lights and side lights inside them.	Передні фари: ближнє, денні ходові й габаритні вогні.
+Stop, after	Зупинити через
+Only for use on private property, parked. Driving without headlights is illegal and dangerous.	Лише на стоянці на приватній території. Рух без фар незаконний і небезпечний.
+Strobe: no channel reading from the headlight	Стробоскоп: немає даних каналу фари
+Strobe: the headlights refused the diagnostic session	Стробоскоп: фари відхилили діагностичний сеанс
+Strobe: refused (	Стробоскоп: відмова (
+Strobe: the body controller refused the diagnostic session	Стробоскоп: блок кузова відхилив діагностичний сеанс
+Light show: no channel reading from the headlight	Світлове шоу: немає даних каналу фари
+Learning: switch the high beam on with the stalk now (	Навчання: увімкніть дальнє світло важелем зараз (
+High beam learned: channel	Дальнє світло розпізнано: канал
+Learn: no channel reading from the headlight	Навчання: немає даних каналу фари
+Learn: no high beam seen (was it on already?)	Навчання: дальнє світло не виявлено. Воно вже було ввімкнене?
+High-voltage system	Високовольтна система
+Other unit type:	Інший тип блока:
+Gone since the scan of	Зникло після сканування від
+Service: not sent yet	ТО: даних ще немає
+Faults, battery, engine and service, for a phone camera	Помилки, АКБ, двигун і ТО для камери телефона
+A car report to share: open the	Звіт про авто для поширення: відкрийте
+Units, engine values and faults, for developers	Блоки, дані двигуна й помилки для розробників
+A photo of every page, then	Сфотографуйте кожну сторінку, потім
+Busy with a scan: open it again when the scan is done	Триває сканування. Відкрийте після завершення
+Could not read it:	Не вдалося зчитати:
+Fault details: the next fault.  Next page: back	Подробиці помилки: наступна помилка. Наступна сторінка: назад
+Status, in words	Стан словами
+Bar: the average answer time. White tick: the slowest. "wait": the unit said it needs longer (NRC 78).	Смуга: середній час відповіді. Біла риска: найдовший. «Зачекайте»: блоку потрібно більше часу (NRC 78).
+G against speed change	Прискорення й швидкість
+Jumped from	Стрибок із
+Learning the gears:	Навчання передач:
+12 V: in use again (driving)	12 В: роботу відновлено (рух)
+12 V: parked, reads paused, the car can sleep	12 В: стоянка, зчитування призупинено для сну авто
+48 V battery answers: mild hybrid	Відповідає батарея 48 В: м’який гібрид
+12 V: this drive reset	12 В: дані поїздки скинуто
+12 V from	12 В із
+Voltage & current	Напруга і струм
+Press Mark before, then do one thing in the car	Натисніть «Позначити початок» і виконайте одну дію в авто
+Nothing has changed yet. Do it now: open a door, press a button.	Змін ще немає. Відкрийте двері або натисніть кнопку.
+Busiest, last 30 s	Найактивніші за 30 с
+On What changed, pick the row that moved when you did	У «Що змінилося» виберіть рядок, який змінився після дії
+A saved window plays here, change by change.	Збережений інтервал відтворюється тут зміна за зміною.
+Previous / Next: one change. Play: at	Назад / Далі: одна зміна. Відтворити зі швидкістю
+Open a door, switch the A/C, press a button: What changed lists every value that moved since, before and now.	Відкрийте двері, перемкніть кондиціонер чи натисніть кнопку. У «Що змінилося» буде видно значення до й після.
+Label what you found, save a window to replay it.	Додайте мітки та збережіть інтервал для повтору.
+Label it keeps a name for a value (and writes it to the log for the QR log). Save window keeps the moment,	«Додати мітку» зберігає назву показника в журналі QR. «Зберегти інтервал» фіксує момент,
+48 V battery: scan required; absence is inconclusive	Батарея 48 В: потрібне сканування. Відсутність відповіді не є доказом відсутності батареї
+48 V converter: scan required	Перетворювач 48 В: потрібне сканування
+22 F1 50 to all units: no answer - asking each address	22 F1 50 до всіх блоків: відповіді немає, опитування за адресами
+This trip  ·  since	Ця поїздка · від
+Refuellings, medium quality	Заправки, середня якість
+Battery current (negative = charging)	Струм батареї (від’ємний = заряджання)
+5656 of both engine units	5656 обох блоків двигуна
+5656 of both engine units, OBD 5E	5656 обох блоків двигуна, OBD 5E
+PERFECT SHIFT	ІДЕАЛЬНЕ ПЕРЕМИКАННЯ
+HUD position and size	Положення й розмір проєкції
+HUD: cluster-render not running · install Cluster renderer from the MGU Store	Проєкція: cluster-render не запущено · установіть Cluster renderer з MGU Store
+Could not read	Не вдалося зчитати
+No cluster-render log here (not installed, or an older Cluster renderer)	Журналу cluster-render немає (модуль відсутній або застарів)
+Apps may not read	Застосунки не можуть читати
+BMW's own HUD shows instead. Pick Same as Sport or Its own to bring it back	Зараз показано штатну проєкцію BMW. Виберіть «Як у Sport» або «Окремий»
+The HUD needs cluster-render: install Cluster renderer from the MGU Store	Проєкція потребує cluster-render. Установіть Cluster renderer з MGU Store
+Colours, gear font, labels and how the rpm reads	Кольори, шрифт передачі, підписи й формат обертів
+The shift lights and their colours (the screen uses them too); tap a part to show or hide it	Індикатори перемикання та кольори також діють на екрані. Торкніться елемента, щоб показати або приховати його
+Up to four show, in this order; a cold or hot one keeps its place. Units: Settings	До чотирьох показників у цьому порядку. Холодні й гарячі лишаються видимими. Одиниці — у налаштуваннях
+After an upshift, on knock, after a standing start; Shake: on the limiter. And the downshift arrows	Після підвищення передачі, при детонації, після старту з місця. Тремтіння на обмежувачі та стрілки зниження
+Where the directions go, when they have no turn; it moves with them. Shown big here	У місці навігації, коли немає повороту. Переміщується разом із нею. Тут показано збільшено
+Where the HUD of this setup sits on the glass	Розташування цієї проєкції на склі
+Nothing yet: full-throttle pulls, a few from low rpm, fill it in	Даних ще немає. Потрібні розгони з повним газом, зокрема з низьких обертів
+Shift points need full-throttle pulls up to the redline (	Для визначення точок перемикання потрібен розгін із повним газом до червоної зони (
+1 of 2 limiter hits seen (	Зафіксовано 1 із 2 спрацювань обмежувача (
+Counted: upshifts under load (over	Ураховано підвищення передачі під навантаженням (понад
+Pull through the gears under load: one line per gear appears	При розгоні під навантаженням з’явиться рядок для кожної передачі
+Revs up: kick (torque jump) to the revs rising. New gear: kick to the lower gear engaged.	Ріст обертів: від стрибка моменту до росту обертів. Нова передача: до ввімкнення нижчої.
+Control source = Simulated	Джерело керування = симуляція
+Close paused above	Закриття призупинено понад
+MGU diagnostic transport unavailable	Діагностичне з’єднання MGU недоступне
+BM3 profile unavailable	Профіль BM3 недоступний
+BM3 burble profile unavailable	Профіль прострілів BM3 недоступний
+Accepted by the VIP · the front-axle torque shows the effect	VIP прийняв · результат видно за моментом передньої осі
+Sent through the VIP · the front-axle torque shows the effect	Надіслано через VIP · результат видно за моментом передньої осі
+Read only · wheel slip compared between the wheels, above 5 km/h	Лише читання · ковзання коліс порівнюється на швидкості понад 5 км/год
+LMV function unavailable	Функція LMV недоступна
+Accepted by the VIP · drive without switching off and watch the front-axle torque	VIP прийняв · під час руху без вимкнення дивіться момент передньої осі
+Accepted by the DSC · drive without switching the ignition off	DSC прийняв · продовжуйте рух, не вимикаючи запалювання
+5 fps	5 кадр/с
+60 fps	60 кадр/с
+8000 rpm	8000 об/хв
+2 fps	2 кадр/с
+0 rpm	0 об/хв
+2000 rpm	2000 об/хв
+200 rpm	200 об/хв
+10 fps	10 кадр/с
+800 rpm	800 об/хв
+7000 rpm	7000 об/хв
+500 rpm	500 об/хв
+100 rpm	100 об/хв
+8 fps	8 кадр/с
+1500 rpm	1500 об/хв
+15 fps	15 кадр/с
+1000 rpm	1000 об/хв
+300 rpm	300 об/хв
+4 fps	4 кадр/с
+Misfires, all cylinders	Пропуски запалювання в усіх циліндрах
+From the shift point to the redline	Від точки перемикання до червоної зони
+500 rpm before the shift point	За 500 об/хв до перемикання
+1000 rpm before the shift point	За 1000 об/хв до перемикання
+1500 rpm before the shift point	За 1500 об/хв до перемикання
+Lever start: flash the high beam	Запуск важелем: блимніть дальнім світлом
+xDrive control	Керування xDrive
+xDrive on	xDrive увімкнено
+Cancel gesture off (Settings)	Жест Cancel вимкнено в налаштуваннях
+Cancel learned · hold Cancel 4 s: xDrive off / on	Cancel розпізнано · тримайте 4 с для вимкнення / увімкнення xDrive
+Cancel not learned yet · Settings > xDrive: Cancel hold 4 s > Learn	Cancel не розпізнано · Налаштування > xDrive: утримувати Cancel 4 с > Навчання
+Cancel hold waits for: ignition on, car stationary	Для утримання Cancel потрібні ввімкнене запалювання й нерухоме авто
+Got it · now release Cancel	Розпізнано · відпустіть Cancel
+Hold Cancel 4 s: xDrive off / back on	Тримайте Cancel 4 с: вимкнути / відновити xDrive
+Hold Cancel about 3 s, then release	Тримайте Cancel близько 3 с і відпустіть
+Learn: hold Cancel about 3 s, then release	Навчання: тримайте Cancel близько 3 с і відпустіть
+Not learned: that value stays after release · try again	Не розпізнано: значення не змінилося після відпускання · повторіть
+Looking for the steering-wheel buttons in the BDC...	Пошук кнопок керма в BDC...
+This BDC does not report the steering-wheel buttons (NRC	BDC не передає дані кнопок керма (NRC
+Selector in P or D	Селектор у P або D
+xDrive on is not offered on this DSC · it returns after an ignition cycle	Цей DSC не підтримує ввімкнення xDrive · відновлення після циклу запалювання
+Misfires, cylinder	Пропуски запалювання, циліндр
+total  ·	усього ·
+standing	з місця
+top speed	макс. швидкість
+Gear (display data)	Передача (дані дисплея)
+Indicators	Індикатори
+With map	З картою
+Map on a route	Карта на маршруті
+Lever: start / stop	Важіль: запуск / зупинка
+HUD: indicators	Проєкція: індикатори
+Other arrow	Інша стрілка
+Gap	Проміжок
+A sample: the left turn signal and Auto Hold holding	Приклад: лівий поворотник і активне утримання Auto Hold
+Off: not shown on the HUD (Show: On)	Вимкнено: на проєкції не видно (Показати: увімк.)
+The turn signals and Auto Hold, under the tach unless moved; Left / Right, Up / Down from there	Поворотники й Auto Hold під тахометром. Зміщення від цієї точки вліво / вправо та вгору / вниз
+Middle	Середина
+Frost	Ожеледиця
+Show on HUD	Показувати на проєкції
+12 h clock	12-годинний формат
+24 h clock	24-годинний формат
+Off: not shown on the HUD	Вимкнено: на проєкції не видно
+LAST	ОСТАННІЙ
+answered	відповіли
+messages	повідомлень
+record	запис
+ELECTRIC	ЕЛЕКТРОТЯГА
+over	понад
+battery	батарея
+climate	клімат
+blower	вентилятор
+seats	сидіння
+wheel	кермо
+cells	комірки
+heating	обігрів
+compressor	компресор
+charging	заряджання
+charge	заряд
+charges	заряджань
+climate boost	посилення клімату
+seat bars	поділки сидінь
+no link	немає зв’язку
+use learning	використати навчання
+using	витрата
+with engine	з двигуном
+cold: less range, slower charging	холод: менший запас ходу й повільніше заряджання
+from your last	за останні
+lasts ~	вистачить на ~
+a typical	типове
+there	там
+at	за
+cell	комірка
+pace	темп
+learned	вивчено
+in	за
+by	на
+or	або
+of	з
+Scan	Сканування
+Reading	Зчитування
+Fault	Помилка
+Info memory	Інформаційна пам’ять
+minimum	мінімум
+maximum	максимум
+ACTIVE	АКТИВНА
+WARNING LAMP	Індикатор
+PENDING	Збій у циклі
+STORED	ЗБЕРЕЖЕНА
+HISTORY	ІСТОРІЯ
+general reject	загальна відмова
+service not supported	сервіс не підтримується
+sub-function not supported	підфункція не підтримується
+bad length	хибна довжина
+busy	зайнято
+conditions not correct	не виконано умови
+out of range	поза діапазоном
+security access denied	відмовлено в захищеному доступі
+programming failure	збій програмування
+pending	очікування
+not supported in session	не підтримується в цьому сеансі
+Debug mode active (SSH open)	Активний режим налагодження (SSH відкрито)
+HU-H: Reset	HU-H: скидання
+Check engine oil level	Перевірте рівень моторної оливи
+FA-CAN message missing: fuel tank level / range (0x373)	Немає повідомлення FA-CAN про рівень пального / запас ходу (0x373)
+Message (driver assistance, comfort, safety) missing, receiver ACC/FRSF, transmitter DSC/SAS	ACC/FRSF не отримав від DSC/SAS повідомлення про допомогу водію, комфорт і безпеку
+Message (chassis, acceleration data) missing, receiver ACC/FRSF, transmitter DSC/VIP	ACC/FRSF не отримав від DSC/VIP дані шасі та прискорення
+ZGM: Test operation is active	ZGM: активний тестовий режим
+ZGM: Ethernet: Communication ended unexpectedly	ZGM: неочікуваний обрив зв’язку Ethernet
+Message (system time, 0x328) faulty, receiver ZGM, transmitter KOMBI	ZGM отримав хибне повідомлення про системний час (0x328) від KOMBI
+Power window regulator, driver's side: LIN slave not present	Склопідіймач водія: немає підлеглого вузла LIN
+Power window regulator on passenger's side: LIN slave	Склопідіймач пасажира: підлеглий вузол LIN
+Rear driver's side power window regulator: LIN slave missing	Задній склопідіймач за водієм: немає підлеглого вузла LIN
+Power window, passenger's side, rear: LIN slave missing	Задній склопідіймач за пасажиром: немає підлеглого вузла LIN
+Steering column switch cluster (SZL): LIN slave missing	Підкермові перемикачі (SZL): немає підлеглого вузла LIN
+Multifunction steering wheel: LIN slave absent	Багатофункціональне кермо: немає підлеглого вузла LIN
+Steering wheel module: LIN slave missing	Модуль керма: немає підлеглого вузла LIN
+ELSV (LIN): LIN slave absent	ELSV (LIN): немає підлеглого вузла
+Brake light switch (BLS): wire break or short circuit to battery voltage	Вимикач стоп-сигналів (BLS): обрив або замикання на плюс АКБ
+IBS wakeup: line disconnected or short circuit to battery voltage	Пробудження IBS: обрив або замикання на плюс АКБ
+Centre lock rocker switch in the front passenger door: Line fault or malfunctioning	Кнопка центрального замка передніх пасажирських дверей: несправність проводки або кнопки
+Central locking drive for tailgate or split door, right: line break or short circuit to battery voltage	Привод замка багажника або правої стулки: обрив або замикання на плюс АКБ
+Rocker switch of central locking system in driver's door: Wiring fault or defective	Кнопка центрального замка дверей водія: несправність проводки або кнопки
+Engine compartment lid contact switch: Line fault or defective	Кінцевик капота: несправність проводки або вимикача
+Front passenger door contact Wiring broken or defective	Контакт передніх пасажирських дверей: обрив або несправність
+Front passenger door door contact, rear / bottom: Wiring broken or defective	Задній нижній контакт передніх пасажирських дверей: обрив або несправність
+Driver's door contact: Line break or faulty	Контакт дверей водія: обрив або несправність
+Door contact, driver's door rear / bottom: Line break or faulty	Задній нижній контакт дверей водія: обрив або несправність
+Headlight beam throw adjustment (LWR): System failure	Коректор фар (LWR): відмова системи
+Rain-light-solar-condensation sensor: Implausible signal from rain sensor or driving light sensor	Комбінований датчик: недостовірний сигнал датчика дощу або світла
+Washer jet heating: Wiring break or short circuit to B+	Обігрів форсунок омивача: обрив або замикання на B+
+Auxiliary coolant pump: Short circuit to positive terminal or open line	Допоміжний насос охолодження: замикання на плюс або обрив
+compressor clutch: Open line or short circuit to B+	Муфта компресора: обрив або замикання на B+
+control valve : Short circuit to positive terminal or circuit open	Регулювальний клапан: замикання на плюс або обрив
+Automatic air recirculation control (AUC) sensor: short circuit, interruption or defective pulse-width modulated signal	Датчик автоматичної рециркуляції (AUC): замикання, обрив або хибний ШІМ-сигнал
+Fanfare: B+ short circuit or line break or relay stuck	Звуковий сигнал: замикання на B+, обрив або залипання реле
+Shifting paddles: B+ short circuit or cable break	Пелюстки перемикання: замикання на B+ або обрив
+Light sources on the LIN bus system for interior light: Incorrect number of light sources	Освітлення салону на шині LIN: хибна кількість джерел світла
+LIN master FAT-LIN: Communication absent	Головний вузол FAT-LIN: немає зв’язку
+LIN master K-LIN_1: Communication not present	Головний вузол K-LIN_1: немає зв’язку
+LIN master K-LIN_16: Communication not present	Головний вузол K-LIN_16: немає зв’язку
+LIN master K-LIN_21: Communication not present	Головний вузол K-LIN_21: немає зв’язку
+LIN master K-LIN_15: Communication not present	Головний вузол K-LIN_15: немає зв’язку
+LIN master BFT-LIN: Communication absent	Головний вузол BFT-LIN: немає зв’язку
+LIN master FI-LIN: Communication not present	Головний вузол FI-LIN: немає зв’язку
+LIN master SV-LIN: Communication not present	Головний вузол SV-LIN: немає зв’язку
+LIN master SV-LIN: Faulty communication	Головний вузол SV-LIN: помилка зв’язку
+Door switch centre operating facility (SZT), (LIN): No LIN slave present	Панель перемикачів дверей (SZT): немає підлеглого вузла LIN
+Exterior mirror, left (LIN): No LIN slave present	Ліве зовнішнє дзеркало: немає підлеглого вузла LIN
+Exterior mirror, right (LIN): No LIN slave present	Праве зовнішнє дзеркало: немає підлеглого вузла LIN
+Evaluation electronics, non-contact tailgate opening (LIN): LIN components absent or communication not possible	Безконтактне відкриття багажника: немає вузлів LIN або зв’язку
+Windscreen wiper (LIN): No LIN-slave present	Склоочисник: немає підлеглого вузла LIN
+Drivers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Підігрів заднього сидіння за водієм: немає компонентів LIN або зв’язку
+Passengers side rear seat-heating electronics (LIN): LIN components missing or communication not possible	Підігрів заднього сидіння за пасажиром: немає компонентів LIN або зв’язку
+Switch block, seat functions driver's door (LIN): LIN components missing or communication not possible	Блок кнопок сидіння у дверях водія: немає компонентів LIN або зв’язку
+Switch block, seat functions front passenger door (LIN): LIN components missing or communication not possible	Блок кнопок сидіння у дверях пасажира: немає компонентів LIN або зв’язку
+Centre console control panel: LIN slave missing	Центральна консоль: немає підлеглого вузла LIN
+LIN power distribution box: LIN slave absent	Розподільник живлення LIN: немає підлеглого вузла
+Message not received (torque crankshaft 1, 0xA5), receiver BDC, transmitter DME/DDE	BDC не отримав від DME/DDE момент колінвала 1 (0xA5)
+Message missing (status of DSC stabilisation, 0x173), recipient BDC, sender DSC	BDC не отримав від DSC стан стабілізації (0x173)
+Missing message (centre of gravity longitudinal acceleration, 0x199), BDC is receiver, DSC is transmitter	BDC не отримав від DSC поздовжнє прискорення центра мас (0x199)
+Message not received (vehicle yaw rate, 0x19F), recipient BDC, sender DSC	BDC не отримав від DSC кутову швидкість рискання (0x19F)
+Missing message (vehicle speed, 0x1A1), BDC is receiver, DSC is transmitter	BDC не отримав від DSC швидкість авто (0x1A1)
+Message missing (status, assistance system display, 0x1C0), BDC receiver, KOMBI transmitter	BDC не отримав від KOMBI стан індикації асистентів (0x1C0)
+Message missing (vehicle electrical system voltage value, 0x281), BDC receiver, DME/DDE transmitter	BDC не отримав від DME/DDE напругу бортмережі (0x281)
+Message not received (Seat occupancy seat belt buckle contact status, 0x297), receiver is BDC, transmitter is ACSM	BDC не отримав від ACSM стан зайнятості сидінь і замків ременів (0x297)
+Message absent (actual driver steering angle, 0x301), receiver BDC, transmitter DSC	BDC не отримав від DSC фактичний кут повороту керма (0x301)
+Missing message (steering angle, front axle, effective, 0x302), BDC receiver, DSC transmitter	BDC не отримав від DSC ефективний кут повороту передніх коліс (0x302)
+Message absent (relative time, 0x328), BDC receiver, KOMBI transmitter	BDC не отримав від KOMBI відносний час (0x328)
+Message absent (data, drive train 2, 0x3F9), receiver is BDC, transmitter is DME/DDE	BDC не отримав від DME/DDE дані привода 2 (0x3F9)
+Missing message (vehicle ride height, 0x83) receiver BDC, transmitter VDP	BDC не отримав від VDP висоту кузова (0x83)
+Message not received (control, water valves, 0x2BF), receiver BDC, transmitter IHKA	BDC не отримав від IHKA керування водяними клапанами (0x2BF)
+Missing message (exterior lighting front electronics 1 left status, 0x1E0), BDC is receiver, FLEL is transmitter	BDC не отримав від FLEL стан лівого переднього освітлення 1 (0x1E0)
+Absent message (exterior light front electronics 1 right status, 0x1E6), BDC is receiver, FLER is transmitter	BDC не отримав від FLER стан правого переднього освітлення 1 (0x1E6)
+Missing message (exterior lighting front electronics 2 left status, 0x1FB), BDC is receiver, FLEL is transmitter	BDC не отримав від FLEL стан лівого переднього освітлення 2 (0x1FB)
+Absent message (exterior light front electronics 2 right status, 0x1FD), BDC is receiver, FLER is transmitter	BDC не отримав від FLER стан правого переднього освітлення 2 (0x1FD)
+Message absent (target display, vibration, lane change warning, 0x1FC), receiver SAS, sender SWW	SAS не отримав від SWW команду вібрації при зміні смуги (0x1FC)
+Message absent (nominal haptics warning, lane departure, 0x23F), BDC receiver, KAFAS transmitter	BDC не отримав від KAFAS команду тактильного попередження про виїзд зі смуги (0x23F)
+Message absent (target answer-back warning of lateral control assistance, 0x240), receiver BDC, sender SAS	BDC не отримав від SAS команду попередження асистента бокового керування (0x240)
+Missing message (front climate control panel status, 0x246), receiver BDC, transmitter IHKA	BDC не отримав від IHKA стан передньої панелі клімату (0x246)
+Message absent (data, drive train 2, 230.0.2), receiver is BDC, transmitter is DME/DDE	BDC не отримав від DME/DDE дані привода 2 (230.0.2)
+FM/AM aerial: Line open between aerial amplifier and control unit	Антена FM/AM: обрив між підсилювачем антени й блоком керування
+FM2 aerial: Disconnection of line between aerial amplifier and control unit	Антена FM2: обрив між підсилювачем антени й блоком керування
+RAM: Microphone 1: Wire break	RAM: мікрофон 1, обрив
+RAM: Microphone 2. Wire break in line	RAM: мікрофон 2, обрив
+RAM, K-CAN4: Fault in line	RAM, K-CAN4: несправність лінії
+HU-H: Fault in secure ethernet communication occurred	HU-H: помилка захищеного зв’язку Ethernet
+Bluetooth aerial: Disconnected line	Антена Bluetooth: обрив
+WLAN aerial: Disconnected line	Антена WLAN: обрив
+HU-H: Theft-proofing initialisation was not started	HU-H: ініціалізацію захисту від викрадення не запущено
+FAULTS	ПОМИЛКИ
+CHARGES	ЗАРЯДЖАННЯ
+Hot film air mass meter: Intake air temp too high	Термоплівковий витратомір: зависока температура повітря на впуску
+Intake air temperature sensor: Short to B+	Датчик температури повітря на впуску: замикання на B+
+BDC: LED GEN2: Headlight temperature too high	BDC: LED GEN2: перегрів фари
+Head unit: Bluetooth/Wi-Fi aerial 1: Disconnected line	Головний пристрій: обрив антени Bluetooth/Wi-Fi 1
+KAFAS: camera calibration missing	KAFAS: камеру не відкалібровано
+EDrive	eDrive
+Battery power now	Поточна потужність батареї
+Battery unit	Блок батареї
+Battery unit (UDS)	Блок батареї (UDS)
+Battery unit (SME)	Блок батареї (SME)
+Power gauge up to (until the car reports its limits)	Межа шкали потужності до отримання даних авто
+Read power every (0.1 = as fast as the car answers)	Інтервал зчитування потужності (0,1 = за швидкістю відповіді)
+Reset drive totals	Скинути підсумки поїздки
+CELLS	КОМІРКИ
+Cells	Комірки
+Drive	Рух
+THIS DRIVE	ЦЯ ПОЇЗДКА
+This drive	Ця поїздка
+CHARGE	ЗАРЯД
+DRIVING	РУХ
+DRAWING	СПОЖИВАННЯ
+REGEN	РЕКУПЕРАЦІЯ
+IDLE	ПРОСТІЙ
+ENGINE ON	ДВИГУН УВІМКНЕНО
+ENGINE RUNNING	ДВИГУН ПРАЦЮЄ
+READING	ЗЧИТУВАННЯ
+NO DIAGNOSTIC LINK	НЕМАЄ ДІАГНОСТИЧНОГО ЗВ’ЯЗКУ
+NO REPLY	НЕМАЄ ВІДПОВІДІ
+NO REPLY - SEE DIAGNOSTICS	НЕМАЄ ВІДПОВІДІ — ДИВ. ДІАГНОСТИКУ
+BATTERY MAX	МАКС. БАТАРЕЇ
+REGEN MAX	МАКС. РЕКУПЕРАЦІЇ
+NET	БАЛАНС
+USED	ВИТРАЧЕНО
+CAR SHOWS	ПОКАЗУЄ АВТО
+CHANGED SINCE RESET	ЗМІНЕНО ПІСЛЯ СКИДАННЯ
+CLIMATE	КЛІМАТ
+CLIMATE OFF	КЛІМАТ ВИМКНЕНО
+ON-BOARD	БОРТМЕРЕЖА
+HYBRID	ГІБРИД
+HIGHEST	НАЙВИЩЕ
+LOWEST	НАЙНИЖЧЕ
+SPREAD	РОЗКИД
+TEMPERATURE	ТЕМПЕРАТУРА
+SCANNING	СКАНУВАННЯ
+DONE	ГОТОВО
+ALL THAT ANSWER (identifier: bytes)	УСІ ВІДПОВІДІ (ідентифікатор: байти)
+LIVE COMPARISON: starts when the scan is done	ПОРІВНЯННЯ НАЖИВО: після сканування
+LOOK LIKE CELL VOLTAGES (V)	СХОЖІ НА НАПРУГУ КОМІРОК (В)
+LOOK LIKE PACK VOLTAGE (V)	СХОЖІ НА НАПРУГУ БАТАРЕЇ (В)
+ENGINE ON: charges = the engine fills the battery, uses = the battery still helps	ДВИГУН ПРАЦЮЄ: заряджає = поповнює батарею, споживає = батарея допомагає
+Climate OFF, press Reset drive totals, then set HI (heater) or LO with A/C: the values that follow it show up here.	Вимкніть клімат, скиньте підсумки поїздки й виберіть HI (обігрів) або LO з кондиціонером. Тут з’являться пов’язані значення.
+the engine charges the battery	двигун заряджає батарею
+the battery still helps	батарея досі допомагає
+from the battery	від батареї
+battery unit (SME)	блок батареї (SME)
+climate unit (IHKA)	блок клімату (IHKA)
+cell core (battery unit)	ядро комірки (блок батареї)
+the car's battery temperature	температура батареї за даними авто
+no reading - see Diagnostics	немає даних — див. діагностику
+no diagnostic link yet	діагностичного зв’язку ще немає
+well balanced	добре збалансовано
+out of balance	розбалансовано
+high (normal under load)	високе (норма під навантаженням)
+just now	щойно
+current pace	поточний темп
+range at 20 °C	запас ходу за 20 °C
+range when full, 20 °C	запас ходу за повного заряду, 20 °C
+last measured	останній замір
+measured before	попередній замір
+per km	на км
+learning what the battery does meanwhile	вивчення поведінки батареї за цей час
+(unit not answering)	(блок не відповідає)
+on (est.)	увімкнено (оцінка)
+electric	електричний
+charged	заряджено
+uses	споживає
+peak	пік
+ambient	довкілля
+power distribution	розподіл потужності
+s (cell core), else the car	с (ядро комірки), інакше дані авто
+Disarmed — simulated (safe)	Неактивно — симуляція (безпечно)
+Armed — actuates the real valve	Активно — керує реальною заслінкою
+Off — nothing is sent to the car (safe)	Вимкнено — без команд автомобілю (безпечно)
+BM3 — engine map, burbles, ASD	BM3 — карта двигуна, простріли, ASD
+MHD — engine map, Max Cooling	MHD — карта двигуна, макс. охолодження
+Live battery usage	Поточне споживання батареї
+Learns while driving	Навчання під час руху
+Low battery: electric up to	Низький заряд: електротяга до
+RANGE AT THIS RATE	ЗАПАС ХОДУ ЗА ЦЬОГО ТЕМПУ
+IN BATTERY	У БАТАРЕЇ
+IN IT NOW	ЗАРАЗ У НІЙ
+HOLDS	ВМІЩУЄ
+TOTAL	УСЬОГО
+Reset	Скинути
+Scan:	Сканування:
+% per	% на
+- see Diagnostics page	- див. діагностику
+Diagnostic	Діагностика
+battery held at 5-	заряд підтримується на 5-
+battery helps -	батарея допомагає -
+charge read	заряд зчитано
+charging +	заряджання +
+climate unit	блок клімату
+engine started while driving at	двигун запустився в русі за
+hybrid battery unit answers	блок гібридної батареї відповідає
+identifiers answer	ідентифікаторів відповідають
+identifiers known for this car	відомих ідентифікаторів для цього авто
+Reset = new baseline	Скидання = нова база
+learned from	вивчено за
+live, at	наживо, за
+ms avg /	мс у середньому /
+ms each	мс кожен
+ms each, queued	мс кожен, у черзі
+ms max, poll	мс макс., опитування
+pack --	батарея --
+power reads:	зчитування потужності:
+scan done:	сканування завершено:
+scan: no replies, stopped	сканування зупинено: немає відповідей
+SEATS	СИДІННЯ
+baseline	база
+missed	пропущено
+power missed	пропущено потужність
+power read	потужність зчитано
+power sign	знак потужності
+Air charge: requested vs actual	Наповнення повітрям: запит і факт
+Boost: target vs actual	Наддув: ціль і факт
+REQUESTED	ЗАПИТ
+TARGET	ЦІЛЬ
+FES boost	Наддув FES
+FES g [lat, long]	FES g [попер., поздовж.]
+gear programme	програма КПП
+gear selection	вибір передачі
+gearbox oil	олива КПП
+lateral acceleration	поперечне прискорення
+longitudinal acceleration	поздовжнє прискорення
+on target	у нормі
+over target	вище цілі
+under target	нижче цілі
+target only: the actual value does not answer	лише ціль: фактичне значення недоступне
+target tyre pressure	цільовий тиск у шині
+tyre pressure	тиск у шині
+tyre temperature	температура шини
+temperature	температура
+- not a real value	- недійсне значення
+- waiting for it to change	- очікування зміни
+Accepted	Прийнято
+Active Sound	Активний звук
+Active Sound Design — the last setting the DME accepted	Active Sound Design — останнє прийняте DME значення
+Active map — read from the DME	Активна карта — зчитано з DME
+Aggression	Інтенсивність
+Aggression 0.0 – 12.0	Інтенсивність 0,0 – 12,0
+overdue	прострочено
+Gauges	Прилади
+Gauge	Прилад
+New screen	Новий екран
+Trips	Поїздки
+Stop browsing	Завершити огляд
+Dial + 2 numbers	Шкала + 2 числа
+Dial + 3 numbers	Шкала + 3 числа
+2 dials	2 шкали
+3 dials	3 шкали
+2 bars	2 смуги
+Bar + 3 numbers	Смуга + 3 числа
+4 numbers	4 числа
+Fuel consumption (car signal)	Витрата пального (сигнал авто)
+Consumption, this trip	Витрата за поїздку
+Distance, this trip	Відстань за поїздку
+Cost, this trip	Вартість поїздки
+no trip yet	поїздок ще немає
+Trip computer	Бортовий комп’ютер
+The first trip starts with the engine: every drive is counted, also while this screen is closed	Відлік починається із запуском двигуна. Записуються всі поїздки, навіть коли цей екран закрито.
+The trip computer is off (Settings)	Бортовий комп’ютер вимкнено в налаштуваннях
+Last 5 trips	Останні 5 поїздок
+Started	Початок
+Distance	Відстань
+Fuel	Пальне
+Cost	Вартість
+max speed	макс. швидкість
+Tank	Бак
+No completed trip yet	Завершених поїздок ще немає
+This trip	Ця поїздка
+Last 7 days	Останні 7 днів
+Last 30 days	Останні 30 днів
+All recorded	Усі записи
+Fuel price	Ціна пального
+Set the fuel price	Укажіть ціну пального
+not set	не задано
+a litre	за літр
+Change	Змінити
+Change it with the knob or the buttons.	Змініть контролером або кнопками.
+The Fuel price button, then the knob.	Натисніть «Ціна пального» й поверніть контролер.
+This trip, and trips that had no price, follow it; the others keep theirs.	Нова ціна діє для цієї поїздки та поїздок без ціни. Решта цін зберігається.
+Fuel: the car's own fuel signal	Пальне: штатний сигнал автомобіля
+A trip runs from the engine start until the engine has been off for 10 minutes. Currency: Settings.	Поїздка триває від запуску двигуна до 10 хв після його зупинки. Валюта — у налаштуваннях.
+Names	Назви
+English	Англійська
+German (BMW)	Німецька (BMW)
+BMW identifiers	Ідентифікатори BMW
+Scan units	Сканувати блоки
+Read all	Зчитати все
+Stop reading	Зупинити зчитування
+Engine power (torque x speed)	Потужність двигуна (момент × оберти)
+Power, % of maximum (sport display)	Потужність, % максимуму (спортприлади)
+Torque, % of maximum (sport display)	Момент, % максимуму (спортприлади)
+Maximum power (sport display)	Макс. потужність (спортприлади)
+Maximum torque (sport display)	Макс. момент (спортприлади)
+Boost peak (sport display)	Пік наддуву (спортприлади)
+Accelerator pedal	Педаль газу
+Engine oil (fuel signal)	Моторна олива (сигнал пального)
+running	працює
+starting	запуск
+on	увімкнено
+Auto start-stop	Автоматичний старт-стоп
+Fuel in the tank	Пальне в баку
+Fuel tank, left half	Ліва половина бака
+Fuel tank, right half	Права половина бака
+Odometer	Одометр
+Fuel consumption per 100 km	Витрата пального на 100 км
+Fuel injection signal (raw)	Сигнал упорскування (вихідний)
+Average consumption, trip 1	Середня витрата, поїздка 1
+Average speed, trip 1	Середня швидкість, поїздка 1
+Average consumption, trip 2	Середня витрата, поїздка 2
+Average speed, trip 2	Середня швидкість, поїздка 2
+Driving time	Час у русі
+Distance driven	Пройдена відстань
+Fuel used, this trip	Витрачено пального за поїздку
+Cost of this trip	Вартість цієї поїздки
+Time, this trip	Час поїздки
+Driving mode	Режим руху
+Acceleration, forward	Прискорення вперед
+Acceleration, sideways	Бічне прискорення
+Yaw rate	Кутова швидкість рискання
+Roll rate	Швидкість крену
+Pitch rate	Швидкість тангажу
+Steering wheel angle	Кут повороту керма
+Parking brake	Стоянкове гальмо
+Outside temperature	Зовнішня температура
+12 V battery charge	Заряд АКБ 12 В
+Engine oil level	Рівень моторної оливи
+Tyre pressure, front left	Тиск: передня ліва шина
+Tyre pressure, front right	Тиск: передня права шина
+Tyre pressure, rear left	Тиск: задня ліва шина
+Tyre pressure, rear right	Тиск: задня права шина
+Tyre temperature, front left	Температура: передня ліва шина
+Tyre temperature, front right	Температура: передня права шина
+Tyre temperature, rear left	Температура: задня ліва шина
+Tyre temperature, rear right	Температура: задня права шина
+Tyre pressure target, front left	Норма тиску: передня ліва
+Tyre pressure target, front right	Норма тиску: передня права
+Tyre pressure target, rear left	Норма тиску: задня ліва
+Tyre pressure target, rear right	Норма тиску: задня права
+Chassis (raw numbers)	Шасі (вихідні значення)
+Wheel speed, front left	Швидкість переднього лівого колеса
+Wheel speed, front right	Швидкість переднього правого колеса
+Wheel speed, rear left	Швидкість заднього лівого колеса
+Wheel speed, rear right	Швидкість заднього правого колеса
+Road gradient, along	Поздовжній ухил дороги
+Road gradient, across	Поперечний ухил дороги
+Vehicle mass	Маса авто
+ABS status	Стан ABS
+Traction control (ASC) status	Стан антипробуксовувальної системи (ASC)
+Stability control (DSC) status	Стан системи стабілізації (DSC)
+Driver braking	Гальмування водієм
+Fuel and trip	Пальне й поїздка
+No finished trip yet	Немає завершених поїздок
+Last trip	Остання поїздка
+Last trips	Останні поїздки
+Fuel used	Витрачено пального
+Consumption	Витрата
+Average speed	Середня швидкість
+Fuel: from the car's own fuel signal	Пальне: зі штатного сигналу авто
+Fuel: from the engine unit until the car's fuel signal has learned its scaling	Пальне: дані блока двигуна до калібрування штатного сигналу
+A trip runs from the engine start until the engine has been off for 10 minutes.  Currency: Settings.	Поїздка триває від запуску двигуна до 10 хв після його зупинки. Валюта — у налаштуваннях.
+Tap or press here to choose its value	Торкніться або натисніть, щоб вибрати показник
+page	сторінка
+with a value	зі значенням
+Engine load	Навантаження двигуна
+Throttle	Дросель
+Engine power (engine unit)	Потужність двигуна (дані ЕБУ)
+Vehicle speed	Швидкість авто
+Time since engine start	Час від запуску двигуна
+Temperatures	Температури
+Coolant, radiator outlet	Охол. рідина на виході радіатора
+Engine oil (after filter)	Моторна олива після фільтра
+Engine oil in the sump	Моторна олива в піддоні
+Intake air	Повітря на впуску
+Charge air before throttle	Наддувне повітря перед дроселем
+Engine unit	Блок двигуна
+Exhaust after catalyst (model)	Вихлоп після каталізатора (модель)
+Particulate filter	Сажовий фільтр
+Catalyst, bank 1 sensor 1	Каталізатор, ряд 1 датчик 1
+Oil pressure	Тиск оливи
+Oil pressure (absolute)	Абсолютний тиск оливи
+Oil level above minimum	Рівень оливи понад мінімум
+Oil level	Рівень оливи
+Oil life left (by engine hours)	Ресурс оливи за мотогодинами
+Oil life left (by fuel used)	Ресурс оливи за витратою пального
+Engine hours on this oil	Мотогодини після заміни оливи
+Distance on this oil	Пробіг після заміни оливи
+Fuel in the oil	Пальне в оливі
+Oil pump duty cycle	Коефіцієнт заповнення сигналу насоса оливи
+Fuel tank level	Рівень пального в баку
+Time since refuelling	Час від заправки
+High pressure fuel (rail)	Високий тиск пального (рампа)
+High pressure fuel target	Цільовий високий тиск пального
+Fuel consumption	Витрата пального
+Fuel mass flow	Масова витрата пального
+Ethanol in the fuel	Етанол у пальному
+Fuel quality (adapted)	Якість пального (адаптована)
+Boost and air	Наддув і повітря
+Charge pressure (absolute)	Тиск наддуву (абсолютний)
+Boost target (absolute)	Цільовий наддув (абсолютний)
+Boost control deviation	Відхилення регулювання наддуву
+Intake manifold pressure	Тиск у впускному колекторі
+Ambient pressure	Атмосферний тиск
+Air mass flow	Масова витрата повітря
+Air charge (relative)	Відносне наповнення повітрям
+Wastegate position (0 = closed)	Перепускний клапан (0 = закрито)
+Wastegate actuator duty cycle	Заповнення сигналу привода перепускного клапана
+Ignition and knock	Запалювання й детонація
+Ignition angle	Кут запалювання
+Knock detected	Виявлено детонацію
+Knock control retard (mean)	Середня корекція кута через детонацію
+Knock control adaptation	Адаптація контролю детонації
+VANOS and Valvetronic	VANOS і Valvetronic
+Intake camshaft (VANOS)	Впускний розподільний вал (VANOS)
+Intake camshaft target	Цільове положення впускного вала
+Exhaust camshaft (VANOS)	Випускний розподільний вал (VANOS)
+Exhaust camshaft target	Цільове положення випускного вала
+Intake valve lift (Valvetronic)	Підйом впускного клапана (Valvetronic)
+Intake valve lift target	Цільовий підйом впускного клапана
+Mixture and injectors	Суміш і форсунки
+Lambda	Лямбда
+Lambda target	Цільова лямбда
+Short term fuel trim	Короткострокова паливна корекція
+Long term fuel trim	Довгострокова паливна корекція
+Mixture adaptation (factor)	Коефіцієнт адаптації суміші
+Injector flow adaptation (mean)	Середня адаптація подачі форсунок
+Battery and charging	Акумулятор і заряджання
+Battery voltage	Напруга акумулятора
+Battery current	Струм акумулятора
+Battery temperature	Температура акумулятора
+Battery charge	Заряд акумулятора
+Alternator current	Струм генератора
+Wear and service	Знос і обслуговування
+Spark plugs: remaining distance	Свічки: залишок пробігу
+Spark plugs: distance driven	Свічки: пробіг
+Spark plug wear (normalised)	Знос свічок (нормований)
+Particulate filter: soot	Сажовий фільтр: сажа
+Particulate filter: load (adapted)	Сажовий фільтр: заповнення (адаптоване)
+Particulate filter: ash (adapted)	Сажовий фільтр: зола (адаптована)
+Catalyst oxygen storage	Запас кисню в каталізаторі
+Engine operating hours	Мотогодини двигуна
+Check engine lamp (MIL) on	Індикатор двигуна (MIL) увімкнено
+Stored emission faults	Збережені помилки системи викидів
+The engine unit isn't answering (ignition on?)	Блок двигуна не відповідає. Запалювання ввімкнено?
+The engine unit has no values to show	Блок двигуна не має даних для показу
+values read	значень зчитано
+Applied elements	Залучені елементи
+Controller	Контролер
+Scan units to see the car's control units (ignition on)	Увімкніть запалювання та проскануйте блоки автомобіля
+Only reads: identification and live values, nothing is written or changed in the car.	Лише зчитування ідентифікації та поточних показників. Дані авто не змінюються.
+Reading the DME - press again in a moment	Зчитування DME — натисніть знову за мить
+Take a photo when it says DONE. Settings > Scan unit picks the unit. Replies are saved in the app's data folder (scan_07.json).	Сфотографуйте екран після появи «ГОТОВО». Виберіть блок у налаштуваннях сканування. Відповіді збережено в папці даних (scan_07.json).
+Accelerator pedal (relative)	Педаль газу (відносно)
+Accelerator pedal angle (normalised)	Кут педалі газу (нормований)
+Accelerator pedal position D	Положення педалі газу D
+Accelerator pedal position E	Положення педалі газу E
+Active diagnostic session	Активний діагностичний сеанс
+Adapted fuel quality factor (0 = RON 98, 1 = RON 91)	Адаптований коефіцієнт якості пального (0 = RON 98, 1 = RON 91)
+Air mass flow (filtered)	Масова витрата повітря (фільтрована)
+Air mass flow taking part in combustion	Масова витрата повітря для згоряння
+Air mass flow through throttle, bank 1	Масова витрата повітря через дросель, ряд 1
+Air mass meter flow (16 bit)	Дані витратоміра повітря (16 біт)
+Alcohol in the fuel	Спирт у пальному
+Ash mass in particulate filter (adapted)	Маса золи в сажовому фільтрі (адаптована)
+BMW coding	Кодування BMW
+Barometric pressure	Барометричний тиск
+Battery sensor (IBS) battery current	Струм АКБ за IBS
+Battery sensor (IBS) battery temperature	Температура АКБ за IBS
+Battery sensor (IBS) battery voltage	Напруга АКБ за IBS
+Battery state of charge now	Поточний заряд АКБ
+Boost actuator output duty cycle	Заповнення сигналу привода наддуву
+Boost pressure control deviation, bank 1	Відхилення тиску наддуву, ряд 1
+Boost pressure target	Цільовий тиск наддуву
+Catalyst 1 oxygen storage capacity, bank 1	Киснева ємність каталізатора 1, ряд 1
+Catalyst temperature, bank 1 sensor 1	Температура каталізатора, ряд 1 датчик 1
+Catalyst temperature, bank 1 sensor 2	Температура каталізатора, ряд 1 датчик 2
+Catalyst temperature, bank 2 sensor 1	Температура каталізатора, ряд 2 датчик 1
+Catalyst temperature, bank 2 sensor 2	Температура каталізатора, ряд 2 датчик 2
+Closed loop	Замкнений контур
+Closed loop (sensor fault)	Замкнений контур (помилка датчика)
+Clutch engine torque actual	Фактичний момент двигуна на зчепленні
+Control module voltage	Напруга блока керування
+Current gear, internal (incl. neutral and reverse)	Поточна передача (включно з нейтраллю й заднім ходом)
+Default	Типово
+Dipstick fault	Несправність щупа
+Distance since faults cleared	Пробіг після очищення помилок
+Distance with check engine lamp on	Пробіг з увімкненим MIL
+Effective engine power	Ефективна потужність двигуна
+Electric wastegate actual position (0 = closed, 100 = open)	Положення електроклапана турбіни (0 = закрито, 100 = відкрито)
+Engine friction torque	Момент тертя двигуна
+Engine load (absolute)	Навантаження двигуна (абсолютне)
+Engine load (calculated)	Навантаження двигуна (розраховане)
+Engine oil level above minimum (cl)	Рівень оливи понад мінімум (сл)
+Engine torque without anti-jerk (clutch torque)	Момент двигуна без гасіння ривків (момент зчеплення)
+Ethanol	Етанол
+Evaporative purge (commanded)	Продування адсорбера (команда)
+Exhaust VANOS spread actual	Випуск VANOS: фактичний кут
+Exhaust VANOS spread target	Випуск VANOS: цільовий кут
+Exhaust temperature after catalyst (model)	Температура вихлопу після каталізатора (модель)
+Exhaust temperature after main catalyst (model)	Температура після основного каталізатора (модель)
+Extended	Розширений
+Fuel level, left tank half	Рівень пального, ліва половина бака
+Fuel level, right tank half	Рівень пального, права половина бака
+Fuel rail pressure	Тиск у паливній рампі
+Fuel rail pressure (to manifold)	Тиск у рампі відносно колектора
+Fuel rate	Витрата пального
+Fuel system	Паливна система
+Fuel type	Тип пального
+Fuel volume flow (ml/s)	Об’ємна витрата пального (мл/с)
+Generator output current	Вихідний струм генератора
+Hardware number	Номер обладнання
+Hybrid diesel	Дизельний гібрид
+Hybrid petrol	Бензиновий гібрид
+Ignition angle, cylinder 1	Кут запалювання, циліндр 1
+Ignition angle, cylinder 2	Кут запалювання, циліндр 2
+Ignition angle, cylinder 3	Кут запалювання, циліндр 3
+Ignition angle, cylinder 4	Кут запалювання, циліндр 4
+Ignition angle, cylinder 5	Кут запалювання, циліндр 5
+Ignition angle, cylinder 6	Кут запалювання, циліндр 6
+Ignition timing advance	Випередження запалювання
+Injector flow adaptation, mean of all cylinders	Середня адаптація подачі форсунок усіх циліндрів
+Injector flow correction (limited), cylinder 1	Корекція подачі форсунки (обмежена), циліндр 1
+Injector flow correction (limited), cylinder 2	Корекція подачі форсунки (обмежена), циліндр 2
+Injector flow correction (limited), cylinder 3	Корекція подачі форсунки (обмежена), циліндр 3
+Injector flow correction (limited), cylinder 4	Корекція подачі форсунки (обмежена), циліндр 4
+Injector flow correction (limited), cylinder 5	Корекція подачі форсунки (обмежена), циліндр 5
+Injector flow correction (limited), cylinder 6	Корекція подачі форсунки (обмежена), циліндр 6
+Intake VANOS spread actual	Впуск VANOS: фактичний кут
+Intake VANOS spread target	Впуск VANOS: цільовий кут
+Intake air temperature before throttle (measured)	Температура повітря перед дроселем (виміряна)
+Intake manifold absolute pressure (measured)	Абсолютний тиск у впускному колекторі (виміряний)
+Intake valve lift (Valvetronic, with adaptation and prediction)	Підйом клапана Valvetronic з адаптацією та прогнозом
+Intake valve lift target (filtered)	Цільовий підйом впускного клапана (фільтрований)
+Lambda (commanded)	Лямбда за командою
+Lambda actual (from sensor)	Фактична лямбда з датчика
+Lambda sensor current, bank 1 sensor 1	Струм лямбда-зонда, ряд 1 датчик 1
+Lambda target at the lambda sensor	Цільова лямбда на зонді
+Lambda, bank 1 sensor 1	Лямбда, ряд 1 датчик 1
+Lambda, bank 2 sensor 1	Лямбда, ряд 2 датчик 1
+Long term fuel trim, bank 1	Довгострокова корекція пального, ряд 1
+Long term fuel trim, bank 2	Довгострокова корекція пального, ряд 2
+Low fuel pressure raw value (unfiltered)	Низький тиск пального (нефільтрований)
+Low pressure fuel sensor: fuel pressure raw value	Датчик низького тиску пального: вихідне значення
+Manufacturing date	Дата виробництва
+Mass flow at the intake valve (without correction factor)	Масова витрата на впускному клапані без поправки
+Mean ignition retard by knock control (all cylinders)	Середня корекція запалювання через детонацію (усі циліндри)
+Methanol	Метанол
+Misfire counter, cylinder 1	Пропуски запалювання, циліндр 1
+Misfire counter, cylinder 2	Пропуски запалювання, циліндр 2
+Misfire counter, cylinder 3	Пропуски запалювання, циліндр 3
+Misfire counter, cylinder 4	Пропуски запалювання, циліндр 4
+Misfire counter, cylinder 5	Пропуски запалювання, циліндр 5
+Misfire counter, cylinder 6	Пропуски запалювання, циліндр 6
+Mixture adaptation multiplicative correction	Мультиплікативна корекція суміші
+Oil availability from fuel used	Ресурс оливи за витратою пального
+Oil availability from operating hours	Ресурс оливи за мотогодинами
+Oil level (unfiltered) in mm	Рівень оливи без фільтрації, мм
+Oil operating hours	Мотогодини оливи
+Oil pressure PWM duty cycle	Заповнення ШІМ тиску оливи
+Oil pressure actual (absolute)	Фактичний тиск оливи (абсолютний)
+Oil remaining distance (dipstick)	Залишок пробігу оливи (щуп)
+Oil temperature	Температура оливи
+Oil temperature (unfiltered)	Температура оливи без фільтрації
+Oil temperature after filter	Температура оливи після фільтра
+Oil temperature in the sump	Температура оливи в піддоні
+Oil wear function	Функція зносу оливи
+Open loop (cold)	Розімкнений контур (холодний)
+Open loop (fault)	Розімкнений контур (помилка)
+Open loop (load)	Розімкнений контур (навантаження)
+Operating hours counter	Лічильник мотогодин
+Outside air temperature	Температура зовнішнього повітря
+Particulate filter temperature, bank 1	Температура сажового фільтра, ряд 1
+Particulate filter total load (adapted)	Загальне заповнення сажового фільтра (адаптоване)
+Petrol + alcohol in the oil (total mass)	Бензин і спирт в оливі (загальна маса)
+Pressure before throttle (0...5120 hPa)	Тиск перед дроселем (0...5120 гПа)
+Programming	Програмування
+Radiator outlet coolant temperature	Температура охолоджувальної рідини на виході радіатора
+Rail pressure actual (filtered, absolute)	Фактичний тиск у рампі (фільтрований, абсолютний)
+Rail pressure control target	Ціль регулювання тиску в рампі
+Relative air charge	Відносне наповнення повітрям
+Rough running, cylinder 1	Нерівномірність роботи, циліндр 1
+Rough running, cylinder 2	Нерівномірність роботи, циліндр 2
+Rough running, cylinder 3	Нерівномірність роботи, циліндр 3
+Rough running, cylinder 4	Нерівномірність роботи, циліндр 4
+Rough running, cylinder 5	Нерівномірність роботи, циліндр 5
+Rough running, cylinder 6	Нерівномірність роботи, циліндр 6
+SGBD index (control unit type)	Індекс SGBD (тип блока)
+Serial number	Серійний номер
+Short term fuel trim, bank 1	Короткострокова корекція пального, ряд 1
+Short term fuel trim, bank 2	Короткострокова корекція пального, ряд 2
+Soot mass in particulate filter, bank 1	Маса сажі у фільтрі, ряд 1
+Soot mass in the particulate filter	Маса сажі в сажовому фільтрі
+Spare part number	Номер запчастини
+Spark plug distance	Пробіг свічок
+Spark plug wear model, current values	Модель зносу свічок, поточні дані
+Spark plug wear, current set (accumulated, normalised)	Знос установлених свічок (накопичений, нормований)
+Spark plugs: estimated remaining distance	Свічки: прогноз залишку пробігу
+State of health	Стан здоров’я батареї
+Supplier software version	Версія ПЗ постачальника
+System name	Назва системи
+System supplier	Постачальник системи
+Throttle actuator (commanded)	Привод дроселя (команда)
+Throttle angle above lower stop	Кут дроселя від нижнього упора
+Throttle position	Положення дроселя
+Throttle position (relative)	Відносне положення дроселя
+Throttle position B	Положення дроселя B
+Time since faults cleared	Час після очищення помилок
+Time since last refuelling	Час після останньої заправки
+Time with check engine lamp on	Час роботи з увімкненим MIL
+Torque demanded by the driver	Запит моменту від водія
+Vehicle identification number (VIN)	Ідентифікаційний номер авто (VIN)
+Warm-ups since faults cleared	Прогріви після очищення помилок
+CLOSE	ЗАКРИТИ
+ON	УВІМК.
+RECORDS	ЗАПИСИ
+ELECTRONICS	ЕЛЕКТРОНІКА
+ALL UNITS	УСІ БЛОКИ
+Back	Назад
+Done	Готово
+Engine off	Двигун вимкнено
+None (an empty gauge)	Немає (порожній прилад)
+Boost (sport display)	Наддув (спортприлади)
+All	Усі
+days	днів
+dial	шкала
+number	число
+gauge	прилад
+read	зчитано
+battery held at	заряд підтримується на
+speed	швидкість
+off	вимкнено
+Engine off, not READY	Двигун вимкнено, без READY
+Needs: engine off, not READY	Потрібно: двигун вимкнено, без READY
+Needs: stationary	Потрібно: авто нерухоме
+Needs: selector in p	Потрібно: селектор у P
+Needs: parking brake on	Потрібно: увімкнути стоянкове гальмо
+DSC refused the extended diagnostic session	DSC відхилив розширений діагностичний сеанс
+48 V system	Система 48 В
+48 V battery	Батарея 48 В
+DC/DC converter	Перетворювач DC/DC
+12 V details	Дані 12 В
+12 V SIDE	БІК 12 В
+48 V SIDE	БІК 48 В
+SUPPLYING	ЖИВЛЕННЯ
+VOLTAGE	НАПРУГА
+HEALTH	СТАН
+CURRENT	СТРУМ
+ALTERNATOR	ГЕНЕРАТОР
+CURRENT · CHARGE	СТРУМ · ЗАРЯД
+No hybrid system answered.	Гібридна система не відповіла.
+Hybrid car? Settings > Hybrid system	Гібрид? Налаштування > Гібридна система
+no current reading	немає показників струму
+Standby	Очікування
+Error	Помилка
+Precharge	Попередній заряд
+Charging 12 V	Заряджання 12 В
+Charging 48 V	Заряджання 48 В
+Emergency mode	Аварійний режим
+Crash	Зіткнення
+since reset	після скидання
+Tiles	Плитки
+Over its life	За весь строк служби
+Capacity and resistance	Ємність і опір
+ENERGY THROUGHPUT	ПРОПУЩЕНА ЕНЕРГІЯ
+CHARGED IN TOTAL	УСЬОГО ЗАРЯДЖЕНО
+DISCHARGED IN TOTAL	УСЬОГО ВІДДАНО
+PACK VOLTAGE	НАПРУГА БАТАРЕЇ
+NOMINAL CAPACITY	НОМІНАЛЬНА ЄМНІСТЬ
+MEASURED CAPACITY	ВИМІРЯНА ЄМНІСТЬ
+CURRENT CAPACITY	ПОТОЧНА ЄМНІСТЬ
+RESISTANCE NOW	ПОТОЧНИЙ ОПІР
+RESISTANCE WHEN NEW	ОПІР НОВОЇ БАТАРЕЇ
+CHARGE · HEALTH ESTIMATE QUALITY	ЗАРЯД · ЯКІСТЬ ОЦІНКИ СТАНУ
+Spark plugs and engine	Свічки й двигун
+LIFE BY ENGINE HOURS	РЕСУРС ЗА МОТОГОДИНАМИ
+LIFE BY FUEL USED	РЕСУРС ЗА ВИТРАТОЮ ПАЛЬНОГО
+ENGINE HOURS ON IT	МОТОГОДИНИ ПІСЛЯ ЗАМІНИ
+DISTANCE ON IT	ПРОБІГ ПІСЛЯ ЗАМІНИ
+SPARK PLUGS: LEFT	СВІЧКИ: ЗАЛИШОК
+SPARK PLUGS: DRIVEN	СВІЧКИ: ПРОБІГ
+ENGINE HOURS	МОТОГОДИНИ
+SOOT	САЖА
+LOAD (ADAPTED)	ЗАПОВНЕННЯ (АДАПТ.)
+ASH (ADAPTED)	ЗОЛА (АДАПТ.)
+Reading the engine unit...	Зчитування блока двигуна...
+orig.	початк.
+collecting...	збір даних...
+the car's signal	сигнал автомобіля
+Confirm	Підтвердити
+EARLIER	РАНІШЕ
+low	низький
+resting	у спокої
+VOLTAGE, LAST 2 MIN	НАПРУГА ЗА 2 ХВ
+voltage says: alternator charging	за напругою: генератор заряджає
+CAPACITY	ЄМНІСТЬ
+STATE OF CHARGE  (%, FROM THE DME)	РІВЕНЬ ЗАРЯДУ (%, З DME)
+STATE OF CHARGE, LAST 5	ЗАРЯД, ОСТАННІ 5
+older	давніші
+TIME SPENT PER CHARGE BAND	ЧАС У КОЖНОМУ ДІАПАЗОНІ ЗАРЯДУ
+GOOD	ДОБРЕ
+engine off, car awake: well charged	двигун вимкнено, авто активне: заряд добрий
+no voltage readings yet	показників напруги ще немає
+lowish - a longer drive helps	заряд знижений — допоможе триваліша поїздка
+engine off, car awake: about half charged or more	двигун вимкнено, авто активне: близько половини заряду або більше
+low - use a battery charger	низький заряд — підключіть зарядний пристрій
+LOW	НИЗЬКИЙ
+engine off, car awake: low - drive or charge soon	двигун вимкнено, авто активне: низький заряд — час поїздки або заряджання
+VERY LOW	ДУЖЕ НИЗЬКИЙ
+engine off, car awake: charge the battery	двигун вимкнено, авто активне: зарядіть АКБ
+alternator resting, battery feeds the car (normal)	генератор у спокої, авто живиться від АКБ (норма)
+into the battery	у батарею
+the alternator charges the battery	генератор заряджає АКБ
+out of the battery	з батареї
+DISCHARGING	РОЗРЯДЖАННЯ
+engine off: the battery feeds the car	двигун вимкнено: АКБ живить авто
+RESTING	У СПОКОЇ
+little current	малий струм
+hardly any current	струму майже немає
+resting, but low: charge or drive soon	у спокої, заряд низький: час заряджання або поїздки
+well charged	добрий заряд
+strong charge after a start or a deep drain	інтенсивне заряджання після запуску або глибокого розряду
+waiting for the engine unit	очікування блока двигуна
+not available	недоступно
+PAUSED	ПАУЗА
+parked: reads stopped so the car can sleep	на стоянці: зчитування зупинено для переходу авто в сон
+slowing down: braking energy charges the battery	сповільнення: енергія гальмування заряджає АКБ
+charge low: charged all the time until it recovers	низький заряд: постійне заряджання до відновлення
+State of charge	Рівень заряду
+Last hour	Остання година
+Recorded by the car	Записано автомобілем
+CURRENT  (A, + = INTO THE BATTERY)	СТРУМ (А, + = У БАТАРЕЮ)
+HEALTH (SOH)	СТАН (SOH)
+RPM signal lost · OEM requested · select CLOSE again	Немає сигналу обертів · запитано штатний режим · повторно виберіть «Закрити»
+RPM signal lost · Close paused · the car has the flap	Немає сигналу обертів · закриття призупинено · заслінкою керує авто
+Close paused above {rpm} rpm · the car has the flap	Закриття призупинено понад {rpm} об/хв · заслінкою керує авто
+Waiting for the driving mode	Очікування режиму руху
+holding	утримання
+Sport+	Sport+
+Comfort	Comfort
+Comfort+	Comfort+
+Comfort Individual	Comfort Individual
+Eco Pro	Eco Pro
+Eco Pro+	Eco Pro+
+Eco Pro Individual	Eco Pro Individual
+Adaptive	Adaptive
+ENGINE	ДВИГУН
+VOLTAGE FROM	ДЖЕРЕЛО НАПРУГИ
+Colour by driving mode	Колір за режимом руху
+Leave as is	Залишити як є
+Leave as is gives my own colour back	«Залишити як є» повертає мій колір
+By driving mode	За режимом руху
+Following driving mode	Відповідно до режиму руху
+Not following	Незалежно від режиму
+Hybrid Eco Pro	Hybrid Eco Pro
+Hybrid	Hybrid
+Electric	Electric
+Hybrid Eco	Hybrid Eco
+Hybrid Comfort	Hybrid Comfort
+Electric Individual	Electric Individual
+Sport Boost	Sport Boost
+Real range	Реальний запас ходу
+down to	до
+cell charge	заряд комірки
+lowest to highest cell	від мінімуму до максимуму комірок
+Cell voltage spread	Розкид напруг комірок
+Cell charge spread	Розкид заряду комірок
+Cell voltages	Напруги комірок
+no reading	немає показників
+Hybrid or electric car? Settings > Drive system	Гібрид або електромобіль? Налаштування > Тип привода
+Bank 2	Ряд 2
+SOOT, BANK 1	САЖА, РЯД 1
+SOOT, BANK 2	САЖА, РЯД 2
+Bank 1	Ряд 1
+Standing launch	Старт із місця
+Rolling start	Старт із ходу
+Standing launch (rollout)	Старт із місця (з викочуванням)
+STANDING LAUNCH (rollout)	СТАРТ ІЗ МІСЦЯ (з викочуванням)
+Rolling windows	Інтервали з ходу
+TRAP	НА ФІНІШІ
+SLOPE	УХИЛ
+RUN	ЗАЇЗД
+ACCELERATE PAST	РОЗЖЕНІТЬСЯ ПОНАД
+SLOW DOWN TO ARM	СПОВІЛЬНІТЬСЯ ДЛЯ ПІДГОТОВКИ
+Accelerate through a window	Розженіться через заданий діапазон
+WHEELSPIN	ПРОБУКСОВУВАННЯ
+SPIN	БУКС.
+DOWNHILL	СПУСК
+CUSTOM: "TO" MUST BE ABOVE "FROM"	ВЛАСНИЙ ІНТЕРВАЛ: «ДО» МАЄ БУТИ БІЛЬШЕ ЗА «ВІД»
+No runs yet - launch from a stop or accelerate through a rolling window.	Поки немає заїздів. Стартуйте з місця або пройдіть інтервал швидкості з ходу.
+STANDING LAUNCH	СТАРТ ІЗ МІСЦЯ
+ROLLING START	СТАРТ ІЗ ХОДУ
+VALID RUN	ЗАЇЗД ЗАРАХОВАНО
+INVALID RUN	ЗАЇЗД НЕ ЗАРАХОВАНО
+ROLLOUT	ВИКОЧУВАННЯ
+NO SLOPE	НЕМАЄ ДАНИХ УХИЛУ
+ELEVATION	ВИСОТА
+NO AIR DATA	НЕМАЄ ДАНИХ ПОВІТРЯ
+DA	DA
+Strobe flashes a second	Спалахів за секунду
+Police flashes a burst	Поліція: спалахів у серії
+Strobe flash length	Тривалість спалаху
+HUD: look	Проєкція: вигляд
+HUD: readouts	Проєкція: показники
+HUD: alerts	Проєкція: попередження
+HUD: place	Проєкція: положення
+Sequence starting...	Запуск послідовності...
+Sequence on	Послідовність активна
+Sequence done (	Послідовність завершено (
+Sequence stopped: refused (	Послідовність зупинено: відмова (
+Sequence stopped	Послідовність зупинено
+Sequence done	Послідовність завершено
+Stealth starting...	Запуск Stealth...
+Stealth stopped: refused (	Stealth зупинено: відмова (
+Stealth on: headlights dark	Stealth увімкнено: фари не світять
+Stealth done (	Stealth завершено (
+Stealth stopped	Stealth зупинено
+Look again	Перевірити знову
+Footwell driver front	Ноги водія
+Footwell driver rear	Ноги за водієм
+Footwell passenger front	Ноги переднього пасажира
+Footwell passenger rear	Ноги за пасажиром
+Driver front door line	Смуга дверей водія
+Driver front door decor	Декор дверей водія
+Driver front door handle	Ручка дверей водія
+Driver front door pocket	Кишеня дверей водія
+Driver rear door line	Смуга дверей за водієм
+Driver rear door decor	Декор дверей за водієм
+Driver rear door pocket	Кишеня дверей за водієм
+Passenger front door line	Смуга дверей переднього пасажира
+Passenger front door decor	Декор дверей переднього пасажира
+Passenger front door handle	Ручка дверей переднього пасажира
+Passenger front door pocket	Кишеня дверей переднього пасажира
+Passenger rear door line	Смуга дверей за пасажиром
+Passenger rear door decor	Декор дверей за пасажиром
+Passenger rear door pocket	Кишеня дверей за пасажиром
+Dash line driver	Смуга панелі водія
+Dash decor driver	Декор панелі водія
+Dash line centre	Центральна смуга панелі
+Dash decor centre	Центральний декор панелі
+Dash line passenger	Смуга панелі пасажира
+Dash decor passenger	Декор панелі пасажира
+Driver seat back	Спинка сидіння водія
+Passenger seat back	Спинка сидіння пасажира
+Centre stack tray	Лоток центральної панелі
+Console tray	Лоток консолі
+Gear selector left	Селектор ліворуч
+Gear selector right	Селектор праворуч
+Driver rear door handle	Ручка дверей за водієм
+Passenger rear door handle	Ручка дверей за пасажиром
+Console line driver front	Смуга консолі спереду з боку водія
+Console line driver rear	Смуга консолі ззаду з боку водія
+Console line passenger front	Смуга консолі спереду з боку пасажира
+Console line passenger rear	Смуга консолі ззаду з боку пасажира
+Console decor driver front	Декор консолі спереду з боку водія
+Console decor driver rear	Декор консолі ззаду з боку водія
+Console decor passenger front	Декор консолі спереду з боку пасажира
+Console decor passenger rear	Декор консолі ззаду з боку пасажира
+Driver seat back, 2nd row	Спинка 2-го ряду з боку водія
+Passenger seat back, 2nd row	Спинка 2-го ряду з боку пасажира
+Sunroof front left	Люк спереду ліворуч
+Sunroof front left rear	Люк спереду ліворуч, задня частина
+Sunroof front right	Люк спереду праворуч
+Sunroof front right rear	Люк спереду праворуч, задня частина
+Sunroof rear left	Люк ззаду ліворуч
+Sunroof rear left rear	Люк ззаду ліворуч, задня частина
+Sunroof rear right	Люк ззаду праворуч
+Sunroof rear right rear	Люк ззаду праворуч, задня частина
+Light blade left	Ліва світлова планка
+Light blade right	Права світлова планка
+Cupholder front	Передній підсклянник
+Cupholder rear	Задній підсклянник
+Driver front door line 2	Смуга 2 дверей водія
+Driver rear door line 2	Смуга 2 дверей за водієм
+Passenger front door line 2	Смуга 2 дверей переднього пасажира
+Passenger rear door line 2	Смуга 2 дверей за пасажиром
+Driver	Водій
+Passenger	Пасажир
+Console backlit decor	Декор консолі з підсвічуванням
+Driver front door top	Верх дверей водія
+Driver front door middle	Середина дверей водія
+Driver front door bottom	Низ дверей водія
+Driver rear door top	Верх дверей за водієм
+Driver rear door bottom	Низ дверей за водієм
+Passenger front door top	Верх дверей переднього пасажира
+Passenger front door middle	Середина дверей переднього пасажира
+Passenger front door bottom	Низ дверей переднього пасажира
+Passenger rear door top	Верх дверей за пасажиром
+Passenger rear door bottom	Низ дверей за пасажиром
+Dash top driver	Верх панелі з боку водія
+Dash bottom driver	Низ панелі з боку водія
+Dash top centre	Верх панелі по центру
+Dash bottom centre	Низ панелі по центру
+Dash top passenger	Верх панелі з боку пасажира
+Dash bottom passenger	Низ панелі з боку пасажира
+Animations	Анімації
+Driving modes	Режими руху
+Favourites	Улюблені
+Violet	Фіолетовий
+Blind	Наосліп
+Stopped by Stop all	Зупинено командою «Зупинити все»
+Sequencer	Секвенсор
+Stealth	Stealth
+Another ambient app is running	Працює інша програма підсвічування
+Another ambient app	Інша програма підсвічування
+On in the car: one colour on all lights	В авто: один колір для всіх ламп
+Whole car	Усе авто
+Lower lights	Нижнє світло
+Colouring	Забарвлення
+Brightness	Яскравість
+In the car	В автомобілі
+Original colour	Початковий колір
+Save favourite	До улюблених
+Upper	Верх
+Dash and door lines	Смуги панелі й дверей
+Lower	Низ
+Animation	Анімація
+No animation, a steady colour	Без анімації, сталий колір
+Slowly brighter and dimmer	Повільна зміна яскравості
+Every colour in turn	Усі кольори по черзі
+Upper colour to lower colour and back	Від верхнього кольору до нижнього й назад
+Colour rolling from side to side	Перетікання кольору з боку в бік
+Turn glow	Підсвічування поворотів
+Door red	Червоне світло дверей
+Choose colour	Вибрати колір
+Empty	Порожньо
+Tap to save the look on now	Торкніться для збереження поточного вигляду
+Delete	Видалити
+Not available	Недоступно
+Only for use on private property.	Лише для використання на приватній території.
+Lever start: On	Запуск важелем: увімкнено
+Lever start: Off	Запуск важелем: вимкнено
+Lights	Освітлення
+Flash length (tap to change)	Тривалість спалаху (торкніться для зміни)
+Learn high beam	Розпізнати дальнє світло
+Pattern	Схема
+Flashes a second	Спалахів за секунду
+Start strobe	Запустити стробоскоп
+Light show	Світлове шоу
+Flashing headlights on public roads is illegal and dangerous	Блимання фарами на дорогах загального користування є незаконним і небезпечним
+Ambient animation paused while this tab is open.	Анімацію підсвічування призупинено, доки відкрито вкладку.
+Ambient light updates paused while this tab is open.	Оновлення підсвічування призупинено, доки відкрито вкладку.
+They carry on when you leave the Strobe tab.	Робота відновиться після виходу з вкладки «Стробоскоп».
+Start show	Запустити шоу
+Cornering left	Підсвічування повороту ліворуч
+Cornering right	Підсвічування повороту праворуч
+Front fog	Передні протитуманні
+Indicator left	Лівий поворотник
+Indicator right	Правий поворотник
+Parking left	Ліві габарити
+Parking right	Праві габарити
+Brake	Гальмо
+Reverse	Задній хід
+Rear fog	Задні протитуманні
+Welcome	Привітання
+Left right	Ліворуч і праворуч
+Pulse	Пульсація
+Rear only	Лише ззаду
+Hazard style	Як аварійна сигналізація
+Solid	Постійно
+Breathing	Дихання
+Rainbow	Веселка
+Smooth fade	Плавне згасання
+Colour wave	Кольорова хвиля
+Welcome sweep	Привітальна хвиля
+Playing on the car	Відтворення в авто
+Preview	Перегляд
+Parked only, 30 s at most a press.	Лише на стоянці, до 30 с за натискання.
+Stealth on	Stealth увімкнено
+Stealth preview	Перегляд Stealth
+Not possible on this car	Неможливо на цьому авто
+Possible on this car	Можливо на цьому авто
+What goes dark	Що гасне
+What stays on	Що залишається ввімкненим
+When it ends	Коли завершується
+Afterwards	Після завершення
+Start	Почати
+Strobe not started: the headlights are hot (	Стробоскоп не запущено: фари гарячі (
+Strobe stopped: the headlights got hot (	Стробоскоп зупинено: фари перегрілися (
+Strobe stopped: refused (	Стробоскоп зупинено: відмова (
+Strobe done (	Стробоскоп завершено (
+Strobe stopped	Стробоскоп зупинено
+Strobe starting...	Запуск стробоскопа...
+Strobe stopped: the high beams did not follow	Стробоскоп зупинено: дальнє світло не реагує
+Light show starting...	Запуск світлового шоу...
+Light show: the headlights refused the diagnostic session	Світлове шоу: фари відхилили діагностичний сеанс
+Light show not started: the headlights are hot (	Шоу не запущено: фари гарячі (
+Light show on	Світлове шоу ввімкнено
+Light show stopped: refused (	Шоу зупинено: відмова (
+Light show: the body controller refused the diagnostic session	Світлове шоу: блок кузова відхилив діагностичний сеанс
+The app	Програма
+The car has not sent any temperature yet.	Авто ще не передало температури.
+The chosen one is shown here: why it was saved, its top speed and g, as charts.	Тут показано причину збереження запису, його максимальну швидкість і перевантаження на графіках.
+The chosen recording	Вибраний запис
+The engine gave 85 % of the most power it has shown, for a second.	Двигун протягом секунди видавав 85 % зафіксованої максимальної потужності.
+The first starts show up here	Перші запуски з’являться тут
+The garage.	Гараж.
+The gears are learned from steady driving (kept between drives); oil and coolant are compared after 10 min with the coolant at 80 C; nothing while parked. It checks while the Fault Scanner is on screen.	Передачі вивчаються за сталого руху й зберігаються. Олива й рідина порівнюються після 10 хв за температури рідини 80 °C. Перевірка лише в русі з відкритою діагностикою.
+The instrument cluster allows no reset right now	Панель приладів зараз не дозволяє скидання
+The last	Останні
+The last 60 seconds, kept in memory	Останні 60 секунд у пам’яті
+The last scan, for a phone camera	Останнє сканування для камери телефона
+The last starts (	Останні запуски (
+The newest lines are on page 1.	Найновіші рядки на сторінці 1.
+The saved list, for a phone camera	Збережений список для камери телефона
+The speed line appears after the first minute	Графік швидкості з’явиться за хвилину
+The tank now	Бак зараз
+The unit does not give snapshots (	Блок не надає знімків (
+The values at the cursor show here while it plays.	Під час відтворення тут видно значення в точці курсора.
+This drive (	Ця поїздка (
+This is at the top now, so it can be undone.	Цей запис тепер угорі, його можна скасувати.
+This one could not be saved:	Не вдалося зберегти:
+This session (	Цей сеанс (
+This start is in the diary	Запуск у журналі
+Time interval*	Інтервал часу*
+Time left	Залишок часу
+Time per 10 km	Час на 10 км
+Timed from the jump in engine torque: an estimate	Оцінка від стрибка моменту двигуна
+To fill up	До повного бака
+To start	Для запуску
+Too hard to scan? Try Size: Large.	Важко сканувати? Виберіть великий розмір.
+Took	Минуло
+Torque gauge max (kgm only)	Межа шкали моменту (лише кгс·м)
+Track	Трек
+Try normal start again	Повторити звичайний запуск
+Two or more services of	Два або більше ТО для
+Two refuels are needed for the first number.	Для першого результату потрібні дві заправки.
+Two values disagree or one went quiet: look at the card for what and why.	Два значення не збігаються або сигнал зник. Подробиці на картці.
+Tyre repair kit	Ремкомплект шин
+UDS candidate fields - validate for this car	Попередні поля UDS — перевірте для цього авто
+UDS candidate:	Можливе поле UDS:
+UDS due date*	Строк за UDS*
+UDS only - not a native service requirement	Лише UDS — не штатна вимога ТО
+UNIT	БЛОК
+UTC	UTC
+Unexpected UDS reply	Неочікувана відповідь UDS
+Until then nothing is read or saved.	До цього нічого не зчитується й не зберігається.
+V on average.	В у середньому.
+VFD glow	Світіння VFD
+Values that change 3 times in the first 10 quiet seconds, and counters, checksums and clocks by name, are left out (Settings > Signal Hunter: show noisy values).	Приховано значення, що змінилися тричі за перші 10 с спокою, а також лічильники, контрольні суми й годинники. Див. «Показувати нестабільні значення».
+Vehicle	Автомобіль
+Visual inspection / vehicle check	Візуальний огляд / перевірка авто
+Voltage range	Діапазон напруги
+Voltage, last 2 min	Напруга за 2 хв
+WHAT	ЩО
+WHERE IT FAILED	ДЕ СТАВСЯ ЗБІЙ
+Waiting for forward g	Очікування поздовжнього g
+Waiting for oil and coolant	Очікування даних оливи й рідини
+Waiting for the odometer from the car	Очікування даних одометра
+Waiting for the outside temperature	Очікування зовнішньої температури
+Warming up: compared after 10 min with the coolant at 80 C or more (	Прогрів: порівняння після 10 хв за температури рідини від 80 °C (
+Warning lamp asked for	Запитано контрольну лампу
+Water filter	Фільтр води
+Wave	Хвиля
+Wear since	Знос від
+Went back	Повернення
+What it says	Що означає
+What this shows	Що показано
+Wheels and the 12 V battery.	Колеса й АКБ 12 В.
+When a check disagreed: the last 30 minutes	Коли виявлено розбіжність: останні 30 хв
+White tick: what counts as normal. An estimate from common maintenance guidance, not BMW data.	Біла риска: умовна норма за загальними порадами з обслуговування. Це оцінка, не дані BMW.
+Window from	Початок інтервалу
+Winter	Зима
+Yellow	Жовтий
+You	Ви
+You brake hard	Ви різко гальмуєте
+You braked harder than the hard stop setting for 0.2 s,	Гальмування перевищувало заданий поріг протягом 0,2 с,
+You look at it here or on your phone.	Перегляньте тут або на телефоні.
+You press the button	Ви натискаєте кнопку
+You pressed Save last 60 s.	Ви натиснули «Зберегти останні 60 с».
+a cold day, warming takes longer	холодний день, прогрів довший
+a full bar: quiet 5 times longer than usual (at least 2 s)	повна смуга: пауза вп’ятеро довша за звичайну (щонайменше 2 с)
+a hot day, watch the temperatures	спекотний день, стежте за температурами
+a little low:	трохи низький:
+about	близько
+about half charged or more	близько половини заряду або більше
+above	вище
+above full	вище повного
+active, in	активно, у
+after (	після (
+after the next one they are compared here side by side.	після наступної тут буде порівняння.
+after this mark yet: drive a few times and the change shows here.	після позначки: зміни з’являться за кілька поїздок.
+against	порівняно з
+all drives	усі поїздки
+alternator	генератор
+and the pressures between 50 and 100 km.	і тиск після 50-100 км.
+app start (until it can draw)	запуск програми (до готовності екрана)
+as a number, record by record	числом для кожного запису
+as measured on one car	за вимірами на одному авто
+at least once since the memory was cleared	принаймні раз після очищення пам’яті
+at minimum	щонайменше
+at real speed or four times faster.	у реальному часі або вчетверо швидше.
+at target, lowest:	у нормі, мінімум:
+availability	доступність
+back after an ignition cycle	повернеться після циклу запалювання
+before it	до цього
+before this mark to compare with.	до позначки для порівняння.
+before,	раніше,
+being read	зчитується
+below minimum	нижче мінімуму
+best (fastest 10 %)	найкращі (10 % найшвидших)
+better	краще
+between services	між ТО
+braking  /  accelerating	гальмування / розгін
+by itself; one tap saves it.	автоматично, один дотик для збереження.
+bytes	байтів
+card shown	картку показано
+centre	центр
+changed	змінено
+changed; the old ones are in Settings history). Now Try normal start again.	змінено, попередні є в історії налаштувань). Повторіть звичайний запуск.
+changes	змін
+changes a second, last minute	змін за секунду за останню хвилину
+changes kept	збережених змін
+changes, newest first. Going back is kept here too, so it can be undone.	змін, від найновіших. Відновлення також записується, його можна скасувати.
+charge is a little low	заряд трохи низький
+charge the battery	зарядіть АКБ
+charge the car reports	заряд за даними авто
+check the settings	перевірте налаштування
+chosen in Settings > Noted in Garage	вибрано в налаштуваннях гаража
+cluster-render started	cluster-render запущено
+control unit(s) - press again within 5 s	блоків — повторіть протягом 5 с
+control unit(s) - scanning again	блоків — повторне сканування
+corner	кут
+counter	лічильник
+dashed line: the trend	пунктир: тенденція
+demo data	демодані
+done today	виконано сьогодні
+dots: the last second	точки: остання секунда
+drawing its first screen	побудова першого екрана
+drive in Sport (or at full power,	рух у Sport (або на повній потужності,
+drives	поїздок
+drives it (bigger = shorter gear)	приводить у рух (більше = коротша передача)
+drives of a similar average speed	поїздки з подібною середньою швидкістю
+drives of a similar length	поїздки подібної довжини
+drops a gear in	знижує передачу за
+engine identifiers	ідентифікатори двигуна
+engine off, car awake:	двигун вимкнено, авто активне:
+engine unit	блок двигуна
+estimate from rpm and power	оцінка за обертами й потужністю
+every	кожні
+extended data	розширені дані
+failed to start	не вдалося запустити
+failed, not yet confirmed	збій у поточному або попередньому циклі перевірки
+faults in	помилок у
+few, clearer with more	замало даних, потрібно більше
+fill up soon	час заправитися
+forward g	поздовжнє g
+found so far: History (Plausibility again)	уже знайдено: історія (повторіть перевірку достовірності)
+frames a second	кадрів за секунду
+from the car, of	від авто, з
+from the moment one goes out until the unit	від зникнення сигналу до відповіді блока
+front left	спереду ліворуч
+front right	спереду праворуч
+full: average   faded: best (fastest 10 %)	яскраве: середнє, бліде: найкращі 10 %
+g for 0.2 s,	g за 0,2 с,
+g, braking	g, гальмування
+g, from the speed	g, за швидкістю
+g, left	g, ліворуч
+g, over 0.5 g for	g, понад 0,5 g протягом
+g, right	g, праворуч
+g, the speed change says	g, за зміною швидкості
+g, three times in a row (a steep hill does this too)	g тричі поспіль (можливо також на крутому схилі)
+gearbox oil now	олива КПП зараз
+gears learned; checked above 30 km/h	передач вивчено, перевірка понад 30 км/год
+give a chart here:	формують тут графік:
+gone	зникло
+gone since	зникло від
+graded	оцінено
+green line: average while moving,	зелена лінія: середнє в русі,
+green: calmer or cooler, red: harder on the car. Settings > Compare with	зелене: спокійніше або холодніше, червоне: більше навантаження. Налаштування > Порівняти з
+grey is within the normal variation of your drives. Speed, time and power only show as changed:	сіре — у межах норми. Швидкість, час і потужність показують лише зміни:
+h (not counted)	год (не враховано)
+h driving,	год руху,
+h standing, fuel from	год стоянки, пальне за
+hard stop saves here (	різке гальмування зберігається тут (
+hard stops per 100 km	різких гальмувань на 100 км
+harder than	сильніше за
+held	утримано
+held the gear	передачу збережено
+high beam channel	канал дальнього світла
+high beam not learned yet	дальнє світло ще не розпізнано
+hot: keep an eye on it	гаряче: стежте за температурою
+how far you drove between them, against your interval.	пробіг між ними порівняно з вашим інтервалом.
+in all	загалом
+in gear	на передачі
+in its background work	у фоновій роботі
+in the last minute	за останню хвилину
+in the tank	у баку
+interfaces	інтерфейсів
+interfaces, split into single values. Not raw CAN: the head unit never shows apps that.	інтерфейсів, розбитих на окремі значення. Не вихідні дані CAN: головний пристрій не надає їх програмам.
+interval	інтервал
+is running	працює
+it reads as plain text, no app needed.	читається як текст без окремої програми.
+jumped	стрибок
+kW, for a second	кВт за секунду
+keep this open, then Refresh.	залиште відкритим, потім оновіть.
+kickdowns,	кікдаунів,
+km a day	км на добу
+km ago	км тому
+km around	км навколо
+km next	км далі
+km recorded	км записано
+knob: choose  ·  press: open	обертання: вибір · натискання: відкрити
+knob: choose a gauge  ·  press: its value and the layout  ·  push up / down: page	обертання: прилад · натискання: значення й макет · вгору / вниз: сторінка
+knob: scroll  ·  push up / down: page	обертання: прокручування · вгору / вниз: сторінка
+l (Settings)	л (налаштування)
+l in the tank	л у баку
+l/100 km less than	л/100 км менше за
+last reading,	останній показник,
+last start	останній запуск
+learning	навчання
+learns after two hits of the limiter, each held half a second, oil warm	навчання після двох спрацювань обмежувача по пів секунди з прогрітою оливою
+log, so Settings > QR log carries your list too.	журнал, тож список також доступний у журналі QR.
+looking for the voltage	пошук напруги
+low - drive or charge soon	низький заряд — час поїздки або заряджання
+low charge: a long drive charges it	низький заряд: допоможе тривала поїздка
+low:	низький:
+lowest and highest of this drive	мінімум і максимум поїздки
+mV every 10 starts.	мВ на кожні 10 запусків.
+manual	вручну
+marked	позначено
+marked done at	позначено виконаним за
+min (a cold start)	хв (холодний запуск)
+min per 100 km above	хв на 100 км понад
+min with the coolant warm	хв із прогрітою рідиною
+min, or at once when the car moves or is locked and left.	хв або негайно після початку руху чи замикання залишеного авто.
+months ago	міс. тому
+more lines not shown)	рядків не показано)
+most units; which byte is which is	більшості блоків, призначення байтів
+ms a beat	мс на такт
+ms from the kick to the lower gear.	мс від стрибка моменту до нижчої передачі.
+ms on average,	мс у середньому,
+needs the odometer	потрібен одометр
+new and	нових і
+new,	нових,
+newest first	спершу найновіші
+newest first)	спершу найновіші)
+no answer from the body module	немає відповіді блока кузова
+no engine unit in the scan	у скануванні немає блока двигуна
+no fuel figure for	немає даних пального за
+no headlight unit answered (Stealth needs LED headlights with their own unit)	жодна фара не відповіла (для Stealth потрібні LED-фари з окремим блоком)
+no lamp control found yet	керування лампами ще не знайдено
+no odometer	немає одометра
+no scan yet	сканувань ще немає
+noise counted too	враховано також шум
+noisy hidden	шум приховано
+none was caught (it stopped or hung)	помилку не перехоплено (зупинка або зависання)
+normal	норма
+not BMW's own limits.	не штатні межі BMW.
+not a file	це не файл
+not available now	зараз недоступно
+not checked yet since the ignition was on	ще не перевірено після ввімкнення запалювання
+not checked yet.	ще не перевірено.
+not enough driving yet	замало поїздок
+not enough room: E85 only gets	замало місця: E85 дасть лише
+not in Sport now	зараз не Sport
+not in this unit	немає в цьому блоці
+not in this unit type	немає в цьому типі блока
+not in this version	немає в цій версії
+not known	невідомо
+not marked	не позначено
+not marked yet	ще не позначено
+not measured	не виміряно
+not recorded on both sides	немає записів з обох боків
+not sent by this car yet	авто ще не передало
+not sent yet	ще не надіслано
+not supported	не підтримується
+not visible to apps, so it is not shown here.	недоступно програмам, тому тут не показано.
+noted at	записано на
+nothing changed since	нічого не змінилося від
+now,	зараз,
+octane	октанове число
+odometer; short drives: speed added up	одометр, для коротких поїздок — за швидкістю
+of 100 km since the swap	зі 100 км після заміни
+of at least 2 so far	із потрібних щонайменше 2
+of target	від цілі
+oil warm	олива прогріта
+on since	увімкнено від
+on: the first	увімкнено: перші
+one more, held half a second, oil warm	потрібне ще одне на пів секунди з прогрітою оливою
+over 90 °C	понад 90 °C
+per driving mode, and when the gearbox kept the gear.	за режимами руху й коли КПП залишила передачу.
+pick it, Reset service	виберіть і скиньте сервісний інтервал
+power in	потужність у
+press to resume	натисніть для відновлення
+press: keep  ·  this trip, and trips that had no price, follow it; the others keep theirs	натисніть для збереження · ціна діє для поточної поїздки та поїздок без ціни
+pressures for these tyres. The note goes after 100 km.	тиск цих шин. Нагадування зникне через 100 км.
+profile	профіль
+quiet	тихо
+read(s) failed; see below	помилок зчитування, див. нижче
+ready at	готово за
+ready in ~	готово через ~
+rear left	ззаду ліворуч
+rear right	ззаду праворуч
+recording began	початок запису
+recordings, the oldest go first.	записів, найстаріші видаляються першими.
+refuels saved	заправок збережено
+refused (security access) · try diagnostic mode: press Start 3 times without the brake, then again	відмова в доступі · спробуйте діагностичний режим: тричі Start без гальма, потім повторіть
+refused:	відхилено:
+remaining	залишилося
+reset	скинуто
+revs start rising	оберти починають зростати
+rows)	рядків)
+rpm (red: hard, green: gentle), power in amber	об/хв (червоне — інтенсивно, зелене — спокійно), потужність бурштиновим
+rpm (up to	об/хв (до
+rpm per km/h	об/хв на км/год
+rpm per km/h is on no gear for	об/хв на км/год не відповідають жодній передачі протягом
+rpm, speed and g arrive many times a second while driving. One that goes quiet for five times its usual gap is LATE.	Оберти, швидкість і g надходять кілька разів на секунду. Пауза вп’ятеро довша за звичайну означає затримку.
+rpm, speed and g arrive on time	оберти, швидкість і g надходять вчасно
+s (usually every	с (зазвичай кожні
+s after	с після
+s after, to step through on Playback.	с після для покрокового відтворення.
+s at most)	с максимум)
+s before and	с до та
+s more	с додатково
+s of gentle driving before switching off	с спокійного руху перед вимкненням
+s: a slipping clutch or converter, or a wrong rpm or speed	с: ковзає зчеплення або гідротрансформатор, хибні оберти чи швидкість
+s: cooled, ok to switch off	с: охолонуло, можна вимкнути
+scan once and come back here.	проскануйте один раз і поверніться.
+security access · try diagnostic mode (Start 3 times, no brake); else this VIP needs an unlock	захищений доступ · спробуйте діагностичний режим (Start тричі без гальма), інакше потрібне розблокування VIP
+set by hand	встановлено вручну
+set by hand (the car sent none), of	введено вручну (авто не передало), із
+set the fuel price	укажіть ціну пального
+set to	задано
+sets "in it now" to	задає для «зараз у баку» значення
+setting	параметр
+sheet closed before the end: open it again to read the rest	вікно закрито завчасно, відкрийте його знову для решти даних
+shift timing: not saved	час перемикання не збережено
+shifts)	перемикань)
+since	від
+since Mark before at	від позначки початку о
+since the ignition was switched on	від увімкнення запалювання
+snapshot	знімок
+snapshot list	список знімків
+so far	дотепер
+so far)	дотепер)
+so the car has sent its values.	щоб авто встигло передати показники.
+something happens	відбувається подія
+something happens: it keeps	відбувається подія: зберігається
+something, choose its label in Settings (Signal Hunter: label),	щось, виберіть мітку в налаштуваннях пошуку сигналів,
+soon after starting	невдовзі після запуску
+status fields the apps here read, on	полів стану, які читають ці програми, у
+step	крок
+still cold. Keep it gentle: no full throttle, no high revs.	ще холодний. Уникайте повного газу й високих обертів.
+stopped answering (ignition on?)	перестав відповідати (запалювання ввімкнено?)
+stopped:	зупинено:
+stored as a fault	збережено як помилку
+stronger than 0.5 g	сильніше за 0,5 g
+taken, waiting for the start	прийнято, очікування старту
+tap it, Mark done	торкніться й позначте виконаним
+that have a value show	зі значеннями видно
+the 75 s become one file	75 с зберігаються в одному файлі
+the average of the	середнє за
+the body module refused	блок кузова відхилив
+the engine unit has none of these values	блок двигуна не має цих значень
+the label Label it uses now:	поточна мітка:
+the last 8 s, newest on top; a row lights up as it changes	останні 8 с, найновіші вгорі, зміни підсвічено
+the last test of it failed	остання перевірка не пройдена
+the mix you last filled	остання заправлена суміш
+the one before (	попередня (
+the photos to your issue on GitHub.	фото до звернення на GitHub.
+the plain interval is the whole story for it.	враховується лише звичайний інтервал.
+the recording shows up here.	запис з’явиться тут.
+the tank is full	бак повний
+the time from the kick to the lower gear shows here,	тут видно час від стрибка моменту до нижчої передачі,
+the unit asks for a warning light	блок запитує контрольну лампу
+the unit has not checked it yet	блок ще не перевірив
+the whole stretch, while Sport is on	увесь час дії Sport
+there is none before this one. Choose a newer one with Previous / Next.	попередньої немає. Виберіть новішу кнопками «Назад» і «Далі».
+they follow the traffic and the right foot more than the part that changed.	вони більше залежать від трафіку й педалі газу, ніж від заміненої деталі.
+this month	цього місяця
+this season	цього сезону
+this start	цей запуск
+this unit has no such value	у цьому блоці немає такого значення
+times UTC	час UTC
+times in a row, so it started with the basics only.	разів поспіль, тому запущено лише основні функції.
+to confirm (5 s)	для підтвердження (5 с)
+too hot. Drive gently until it comes down.	перегрів. Рухайтеся спокійно до охолодження.
+too hot: drive gently	перегрів: рухайтеся спокійно
+too much ethanol in the tank: pump fuel only gets	забагато етанолу в баку: звичайне пальне дасть лише
+torque in	момент у
+transport busy	канал зайнято
+under 1 km	менше 1 км
+under 150 km left	залишилося менше 150 км
+under 40 °C	нижче 40 °C
+upshifts take	підвищення передачі триває
+value moved	значення змінилося
+values moved	значень змінилося
+values on	значень на
+voltage says:	за напругою:
+vs shift point	відносно точки перемикання
+waiting for the odometer	очікування одометра
+warm, ready	прогріто, готово
+wears with time and km, not with how you drive:	знос за часом і пробігом незалежно від стилю їзди:
+wheels marked on at	колеса встановлено на
+wheels on the car today	колеса на авто сьогодні
+when that is on) or press Save last 60 s,	коли це ввімкнено) або натисніть «Зберегти останні 60 с»,
+while moving	під час руху
+while starting	під час запуску
+white line: average	біла лінія: середнє
+with "Next item", then "Reset service"	через «Наступний пункт», потім «Скинути сервісний інтервал»
+within normal variation	у межах звичних коливань
+worse	гірше
+writes a second	записів за секунду
+x (Settings > Signal Hunter: play speed). White line: where the playback is; red: the moment you saved.	× (Налаштування > Пошук сигналів: швидкість). Біла лінія: позиція, червона: збережена подія.
+x held	разів утримано
+x wait	разів очікування
+xDrive is back · the transfer case reports it on	xDrive відновлено · роздавальна коробка підтвердила
+xDrive on brings it back	увімкнення xDrive відновить його
+your interval	ваш інтервал
+°C breaks down faster.	°C руйнується швидше.
+Last done at	Востаннє виконано на
+Last minute	Остання хвилина
+Latest	Останні
+Latest runs	Останні заїзди
+Layout:	Макет:
+List	Список
+Litres put in against the km since the refuel before: right when you fill up the same way each time.	Залиті літри відносно пробігу після попередньої заправки. Точно, якщо заправлятися щоразу однаково.
+Log as QR	Журнал у QR
+Logs	Журнали
+Look	Вигляд
+Lots of high power heats and loads the oil and plugs.	Часта висока потужність нагріває оливу й підвищує навантаження на свічки.
+Low after standing: charge it or have it tested	Низький заряд після стоянки: зарядіть або перевірте АКБ
+Lowest g	Найменше g
+Lowest seen while starting	Мінімум під час запуску
+Lowest seen while starting:	Мінімум під час запуску:
+MOVE	ПЕРЕМІСТИТИ
+Manipulated data	Змінені дані
+Many short trips: the oil and plugs never get properly warm.	Часті короткі поїздки: олива й свічки не встигають прогрітися.
+Mark	Позначити
+Mark done	Позначити виконаним
+Mark the set that goes on, for km per set and the bolts reminder. With the Battery page open the 12 V voltage is read: resting, starting and charging.	Позначте встановлений комплект для обліку пробігу й нагадування про болти. На сторінці АКБ зчитується напруга 12 В у спокої, під час запуску й заряджання.
+Mark what was done with Mark done	Для обліку натисніть «Позначити виконаним»
+Mark what was done.	Позначте виконані роботи.
+Milestone	Рубіж пробігу
+Milestones	Рубежі пробігу
+Milestones are noted as the odometer passes them.	Рубежі фіксуються за одометром.
+Most g, and temperatures	Макс. g та температури
+Most power	Макс. потужність
+NOT YET	ЩЕ НІ
+NOT reset:	НЕ скинуто:
+NOx additive	Реагент NOx
+Needs two drives:	Потрібні дві поїздки:
+Needs two drives: after the next one they are compared here side by side.	Потрібні дві поїздки. Після наступної тут з’явиться порівняння.
+Next item chooses another item.	«Наступний пункт» вибирає інший елемент.
+Next item picks one.	Виберіть через «Наступний пункт».
+Next item picks the set, Done now twice marks it on the car today.	Виберіть комплект через «Наступний пункт» і двічі підтвердьте встановлення сьогодні.
+Next recording	Наступний запис
+Next recording (menu) picks another. Replay plays it back.	«Наступний запис» змінює вибір, «Повтор» запускає відтворення.
+Next:	Далі:
+No CBS records	Немає записів CBS
+No Gauges	Немає приладів
+No answer to the snapshot list	Немає відповіді на запит списку знімків
+No answers timed yet.	Час відповіді ще не виміряно.
+No changes yet. Every change to a setting is kept here, with what it was before.	Змін ще немає. Тут зберігаються всі зміни параметрів і попередні значення.
+No data yet	Даних ще немає
+No faults to show	Немає помилок для показу
+No interval set: choose them in Settings	Інтервали не задано. Виберіть їх у налаштуваннях
+No item with a driving factor is followed: Settings	Немає відстежуваних пунктів із поправкою на стиль їзди. Перевірте налаштування
+No log yet in	Поки немає журналу в
+No readings yet	Показників ще немає
+No refuel waiting.	Немає заправок для підтвердження.
+No refuel waiting: it shows by itself after filling up while parked	Заправка з’явиться автоматично після поповнення бака на стоянці
+No reply / timeout	Немає відповіді / час вичерпано
+No reset in demo mode	Скидання недоступне в деморежимі
+No scan yet: scan first, then open this again.	Спочатку проскануйте блоки й відкрийте знову.
+No snapshot list	Немає списку знімків
+No snapshot stored for this fault	Для цієї помилки знімків немає
+No swap marked yet	Заміни ще не позначено
+No text for this code in the database	У базі немає опису цього коду
+None yet: noted as the odometer passes them	Поки немає: фіксуються за одометром
+Not a refuel	Це не заправка
+Not charging: have the alternator checked	Немає заряджання: перевірте генератор
+Not enough driving recorded since the last service yet (	Після останнього ТО ще замало даних про рух (
+Not given (	Не вказано (
+Not now:	Зараз недоступно:
+Not read / unavailable	Не зчитано / недоступно
+Not tested since cleared	Не перевірено після очищення
+Not tested this drive	Не перевірено в цій поїздці
+Note a part or care	Записати деталь або догляд
+Note it	Записати
+Nothing better or worse beyond the normal variation. Changed:	Відхилення в межах норми. Зміни:
+Nothing changed beyond the normal variation of your drives.	Зміни не виходять за звичні межі ваших поїздок.
+Nothing found yet: every pair has agreed so far.	Розбіжностей не виявлено: усі пари узгоджуються.
+Nothing here sends anything by itself.	Автоматично нічого не надсилається.
+Nothing important in the last	Немає значущих подій за останні
+Nothing is sent to the car.  Tap here to resume	Нічого не надсилається до авто. Торкніться для відновлення
+Nothing is written to a file until one of the things on the right happens.	Запис у файл почнеться лише за однієї з подій праворуч.
+Nothing marked yet	Позначок ще немає
+Nothing marked yet: Mark done	Ще немає позначок: «Позначити виконаним»
+Nothing noted yet.	Записів ще немає.
+Nothing runs in the background now, and your saved settings are untouched until you choose.	Фонові процеси зупинено. Збережені налаштування не змінюються до вашого вибору.
+Nothing saved yet.	Ще нічого не збережено.
+Nothing to change: the settings are already like that.	Змін не потрібно: ці значення вже встановлено.
+Nothing to do. Cold weather lowers every number a little.	Дій не потрібно. У холодну погоду всі показники дещо нижчі.
+Nothing to mark here: this page only reads	Тут нічого позначати: сторінка лише зчитує дані
+Nothing to replay yet.	Немає записів для повтору.
+Nothing unusual: this driving is easy on it.	Нічого незвичного: щадний режим руху.
+ODD means two values disagree: one of the sensors, a wiring fault, a slipping clutch, a steep hill. Use it as a pointer for a closer look next to the faults, not as a verdict.	«РОЗБІЖНІСТЬ» означає, що показники не збігаються. Причини: датчик, проводка, пробуксовування зчеплення чи крутий схил. Це підказка для перевірки разом із помилками, не діагноз.
+OK (modular)	Гаразд (модульне)
+Off until you switch it on in Settings. Then nothing is written to a file until one of the things on the right happens.	Спочатку ввімкніть у налаштуваннях. Запис у файл відбудеться лише за однієї з подій праворуч.
+Oil above	Олива понад
+Oil against coolant	Олива й антифриз
+Oil that stays cold gathers water and fuel and ages faster.	У холодній оливі накопичуються вода й пальне, тому вона швидше старіє.
+Oil warm after	Олива прогріта через
+Oil warm-up from cold	Прогрів холодної оливи
+On gear	На передачі
+On in the car:	Увімкнено в авто:
+On the car now	Зараз на авто
+Only my changes	Лише мої зміни
+Orange	Помаранчевий
+Our requests a second	Наших запитів за секунду
+Overview	Огляд
+PARTS	ДЕТАЛІ
+PLACE	ПОЛОЖЕННЯ
+PLAYING	ВІДТВОРЕННЯ
+Part	Деталь
+Particulate filter (OPF/DPF)	Сажовий фільтр (OPF/DPF)
+Partly outside the windshield	Частково за межами лобового скла
+Parts and mods on the odometer	Деталі та зміни за пробігом
+Passed	Пройдено
+Peak g, any way	Пікове g у будь-якому напрямку
+Pedestrian-protection bonnet struts	Стійки капота для захисту пішоходів
+Pick the part or care in Settings > Noted in Garage, then Note it (twice) on this page.	Виберіть деталь або догляд у налаштуваннях гаража й двічі натисніть «Записати».
+Pick what it was in Settings > Change to mark. Then drive: this view shows what changed.	Виберіть тип зміни в налаштуваннях. Після поїздки тут з’являться відмінності.
+Pill	Капсула
+Pink	Рожевий
+Plausibility	Достовірність
+Play, Speed and Back to start: in the menu. Now at	Відтворення, швидкість і повернення на початок — у меню. Зараз
+Point the phone camera at the code:	Наведіть камеру телефона на код:
+Press	Натисніть
+Press Confirm done to mark it done today.	Підтвердьте виконання, щоб зазначити сьогоднішню дату.
+Press Mark a change again to mark it now	Ще раз натисніть «Позначити зміну»
+Press Next item again: it was not a refuel	Ще раз натисніть «Наступний пункт», якщо це не заправка
+Press Reset service again to note it	Ще раз натисніть «Скинути сервісний інтервал» для запису
+Press again to go back	Натисніть повторно для повернення
+Press again to mark	Натисніть повторно для позначки
+Press again to note:	Натисніть повторно для запису:
+Press again to stop every app	Натисніть знову, щоб зупинити всі програми
+Press again within 5 s to reset. Your settings now are kept in Settings history.	Для скидання натисніть повторно протягом 5 с. Поточні налаштування залишаться в історії.
+Press again:	Натисніть ще раз:
+Press again: reset all settings	Натисніть знову для скидання всіх налаштувань
+Previous / Next	Назад / Далі
+Previous / Next choose a drive	Виберіть поїздку кнопками «Назад» і «Далі»
+Previous / Next picks a row, Label it names it as "	Виберіть рядок кнопками «Назад» і «Далі». «Додати мітку» назве його «
+Pull	Розгін
+Put the E85 in first, it mixes as you fill the rest.	Спочатку залийте E85. Решта пального перемішає суміш.
+QR log	Журнал QR
+READOUTS	ПОКАЗНИКИ
+RESET	СКИНУТИ
+RPM readout	Показ обертів
+Race	Перегони
+Read CBS	Зчитати CBS
+Read all done:	Зчитування завершено:
+Read only: it uses what the car sends the head unit anyway and asks nothing of any control unit. Settings > Plausibility checks turns it off.	Лише читання штатних сигналів головного пристрою без запитів до блоків. Вимкнення: Налаштування > Перевірка достовірності.
+Read only: the odometer, tank, speed and engine signals the car sends anyway, and the 12 V voltage by UDS while the Battery page shows. Nothing is written to the car.	Зчитуються штатні дані пробігу, бака, швидкості й двигуна. Напруга 12 В зчитується через UDS на сторінці АКБ. Запису в авто немає.
+Reading CBS (read-only)...	Зчитування CBS без змін...
+Reading the file	Зчитування файла
+Reading...	Зчитування...
+Rear brake pads	Задні гальмівні колодки
+Record status*	Стан запису*
+Recorded before Warm-Up 1.12: temperatures only	Записано до версії «Прогрів» 1.12: лише температури
+Recorded from the next engine start	Запис із наступного запуску двигуна
+Recording is off	Запис вимкнено
+Recording is off until you switch it on	Запис вимкнено до активації
+Recording is off until you switch it on:	Запис вимкнено до активації:
+Recordings	Записи
+Recordings as QR	Записи у QR
+Recordings shows each one as charts, Replay plays it back in slow motion. Settings > Recordings as QR gives the list to a phone camera.	У «Записах» видно графіки, у «Повторі» — сповільнене відтворення. Налаштування > Записи у QR виводить список для камери телефона.
+Recordings:	Записи:
+Red	Червоний
+Red line: change below it (summer 3 mm, winter 4 mm, usual advice; the legal minimum is lower). Depth: Settings.	Червона лінія: нижче рекомендована заміна (літні 3 мм, зимові 4 мм). Глибина — у налаштуваннях.
+Regeneration	Регенерація
+Remaining*	Залишок*
+Replay	Повтор
+Replay tab: the chosen one in slow motion	Повтор: вибраний запис уповільнено
+Replay:	Повтор:
+Reset is limited to native brake fluid and vehicle check items	Скидання доступне лише для штатних пунктів гальмівної рідини й огляду авто
+Reset is off - turn on "Service reset" in Settings	Скидання вимкнено. Увімкніть «Скидання ТО» в налаштуваннях
+Reset not available:	Скидання недоступне:
+Reset service saves it. Next item twice: it was not a refuel.	«Скинути сервісний інтервал» зберігає запис. Двічі «Наступний пункт» — це не заправка.
+Reset service twice: note it	Двічі «Скинути сервісний інтервал»: записати
+Reset settings to defaults	Відновити типові налаштування
+Reset to defaults	Скинути до типових
+Resetting	Скидання
+Resting (after standing)	У спокої після стоянки
+Resting voltage	Напруга спокою
+Resting voltage steady over the starts.	Напруга спокою стабільна між запусками.
+Resting, after standing	У спокої після стоянки
+Resting, the last 5 starts:	У спокої, останні 5 запусків:
+Results as QR	Результати у QR
+Running-in check	Огляд після обкатки
+SIZE	РОЗМІР
+SOC estimate quality	Точність оцінки заряду
+Safe mode	Безпечний режим
+Safe mode reset	Скидання безпечного режиму
+Safe mode: Try normal start again	Безпечний режим: повторити звичайний запуск
+Save last 60 s	Зберегти останні 60 с
+Save last 60 s: any time, for anything	Зберегти останні 60 с можна будь-коли
+Save refuel	Зберегти заправку
+Saved as	Збережено як
+Saved recordings (	Збережені записи (
+Saved recordings play here: slowed down to 0.25x,	Збережені записи відтворюються тут зі швидкістю 0,25×,
+Saved: the 60 s before, and 15 s after	Збережено 60 с до й 15 с після
+Saving...	Збереження...
+Saving:	Збереження:
+Screen	Екран
+Select	Вибрати
+Sent	Надіслано
+Sequence stopped:	Послідовність зупинено:
+Sequence:	Послідовність:
+Service Inclusive	Service Inclusive
+Service counter*	Лічильник ТО*
+Service counts every drive in the background, also with this screen closed.	Сервіс враховує всі поїздки у фоні, навіть із закритим екраном.
+Service item	Пункт ТО
+Set them in Settings (engine oil every 7 000 km, brake fluid every 24 months; 0 is off). Once one is marked done it is also on the Service page, named "(own)".	Задайте інтервали в налаштуваннях (олива кожні 7000 км, рідина кожні 24 міс., 0 — вимкнено). Після позначки виконання пункт з’явиться в сервісі як «власне».
+Settings > Save the last minute.	Налаштування > Зберегти останню хвилину.
+Settings > Save the last minute. Then it records all the time: speed, rpm, g, torque and temperatures, ten times a second. Only the last minute is kept, in memory.	Налаштування > Зберегти останню хвилину. Швидкість, оберти, g, момент і температури записуються 10 разів на секунду. У пам’яті лишається остання хвилина.
+Settings > Save the last minute. Until then nothing is read or saved.	Налаштування > Зберегти останню хвилину. До цього дані не зчитуються й не зберігаються.
+Settings history	Історія налаштувань
+Settings reset to defaults (	Відновлено типові налаштування (
+Several pages: one photo each.	Кілька сторінок: по фото на кожну.
+Shift points need full-throttle pulls up to the redline	Для точок перемикання потрібен розгін із повним газом до червоної зони
+Shifting	Перемикання
+Shock absorbers	Амортизатори
+Short trips	Короткі поїздки
+Show all	Показати все
+Shown	Показано
+Signal Hunter	Пошук сигналів
+Signals on time	Сигнали вчасно
+Since	Від
+Since the last one	Від останнього
+Since the one before	Від попереднього
+Size:	Розмір:
+Small	Малий
+Small: more text per code, hold the phone steady.	Малий: більше тексту на код. Тримайте телефон нерухомо.
+Snapshot records	Записи знімків
+Source	Джерело
+Spark / glow plugs	Свічки запалювання / розжарювання
+Speed against rpm	Швидкість і оберти
+Speed and rpm must sit on one of your gears; oil and coolant must stay close once warm; the forward g the car sends must match how fast the speed changes; the outside temperature cannot jump.	Швидкість і оберти мають відповідати передачі, температури оливи й рідини після прогріву — бути близькими, поздовжнє g — відповідати зміні швидкості. Зовнішня температура не має стрибати.
+Speed over the drive	Швидкість у поїздці
+Sport individual	Sport Individual
+Sport is on now	Зараз увімкнено Sport
+Sport mode	Режим Sport
+Sport mode was on: the whole stretch, from 60 s before it.	Записано весь період Sport і 60 с до його початку.
+Starting normally ...	Звичайний запуск...
+Starting: watching the dip	Запуск: контроль падіння напруги
+Starts the engine without a deep dip	Запуск без глибокого падіння напруги
+State of Health	Стан батареї
+Status	Стан
+Statutory vehicle inspection (HU)	Обов’язковий техогляд (HU)
+Stealth not started:	Stealth не запущено:
+Stealth stopped:	Stealth зупинено:
+Stop	Зупинити
+Stop all	Зупинити все
+Stop and go	Рух із зупинками
+Stopped by Stop all: nothing is sent to the car until it ends	Зупинено командою «Зупинити все»: до відновлення авто не отримує команд
+Substitute value	Підставне значення
+Substitute value (modular)	Підставне значення (модульне)
+Summer	Літо
+TASU not available	TASU недоступна
+TEMPS	ТЕМПЕРАТУРИ
+TOO HOT	ПЕРЕГРІВ
+Take a photo of every page and add	Сфотографуйте кожну сторінку та додайте
+Tank now	Зараз у баку
+Tap a fault for its details	Торкніться помилки, щоб побачити подробиці
+Tap one to see why.	Торкніться, щоб побачити причину.
+Tap the card, then Mark done and Confirm done.	Торкніться картки, позначте виконаним і підтвердьте.
+Tap the set that is on the car now, then tap it again to confirm.	Торкніться встановленого комплекту й повторіть для підтвердження.
+The CSV files stay in the car.	Файли CSV залишаються в автомобілі.
+"Reset service" again	ще раз «Скинути сервісний інтервал»
+% ethanol	% етанолу
+% ethanol, pump fuel:	% етанолу, пальне на АЗС:
+% longer than warm.	% довше, ніж після прогріву.
+% of drives under	% поїздок коротші за
+% of drives with oil under	% поїздок із температурою оливи нижче
+% of it moving	% часу в русі
+% of moving time above 60 % power	% часу руху з потужністю понад 60 %
+% of moving time under 20 km/h	% часу руху зі швидкістю до 20 км/год
+(Settings > Signal Hunter: label).	(Налаштування > Пошук сигналів: мітка).
+(Settings: window length).	(Налаштування: тривалість інтервалу).
+(not valid)	(недійсне)
+(open a door, switch the A/C, press a button): what it changed shows here.	(відкрийте двері, перемкніть кондиціонер, натисніть кнопку): тут з’являться зміни.
+(own)	(власне)
+(station and octane: Settings)	(АЗС і октанове число: налаштування)
+(the first	(перший
+(traffic and driving, see below).	(трафік і стиль їзди, див. нижче).
+* Candidate decoding; see Diagnostics for all ECU records and raw bytes.	* Попереднє декодування. Усі записи ЕБУ та вихідні байти є в діагностиці.
++15 s after	+15 с після
+, the last	, останні
+- the list updates within a minute	- список оновиться протягом хвилини
+0 s: the moment it was saved for (red). The white line is where the replay is.	0 с: збережена подія (червоним). Біла лінія — позиція відтворення.
+0 s: the moment it was saved for. Left of it: the 60 s before	0 с: збережена подія. Ліворуч — попередні 60 с
+0 s: when Sport was chosen	0 с: вибрано Sport
+0 s: when Sport was chosen. The white line is where the replay is.	0 с: вибрано Sport. Біла лінія — позиція відтворення.
+1 of 2 limiter hits seen	Зафіксовано 1 із 2 спрацювань обмежувача
+12 V current	Струм 12 В
+12 V power	Потужність 12 В
+12 V side voltage	Напруга на боці 12 В
+12V Battery	АКБ 12 В
+40 to 70 °C	Від 40 до 70 °C
+48 V / 12 V converter	Перетворювач 48 В / 12 В
+48 V converter: PCU48_2	Перетворювач 48 В: PCU48_2
+48 V current	Струм 48 В
+48 V power	Потужність 48 В
+48 V side voltage	Напруга на боці 48 В
+6 numbers	6 чисел
+60 seconds always kept in memory, overwritten as you drive	У пам’яті завжди останні 60 с, дані оновлюються під час руху
+70 to 90 °C	Від 70 до 90 °C
+A CSV of each drive: Settings	CSV кожної поїздки: налаштування
+A SETTING IT NAMES	ЗАЗНАЧЕНИЙ ПАРАМЕТР
+A few starts with this page open give a first picture, ten a good one.	Кілька стартів із відкритою сторінкою дадуть першу оцінку, десять — точнішу.
+A hard stop, a Sport stretch, full power (each on or off in Settings; full power starts off) or the Save last 60 s button.	Різке гальмування, режим Sport, повна потужність (вмикаються окремо, останнє типово вимкнено) або кнопка збереження 60 с.
+A little low after standing	Трохи низький після стоянки
+A recording is saved when	Запис зберігається, коли
+A refuel is seen by itself (the tank level rising while parked) and saved with one tap. Parts and care from Settings, and every 10 000 km, keep their dates.	Заправка визначається за зростанням рівня на стоянці й зберігається одним дотиком. Дати робіт і догляду зберігаються.
+A sample	Зразок
+AFTER	ПІСЛЯ
+ARROWS	СТРІЛКИ
+ARROWS TO	СТРІЛКИ ДО
+Accelerating	Розгін
+Accelerating:	Розгін:
+Advanced	Розширені
+After a service, a new part, new tyres or a changed setting, press Mark a change twice.	Після ТО, заміни деталі, шин чи зміни параметрів двічі натисніть «Позначити зміну».
+After a swap, a reminder shows here	Після заміни тут буде нагадування
+After each swap you are reminded to check the wheel bolts	Після кожної заміни з’явиться нагадування перевірити колісні болти
+After filling up while parked it shows here	Після заправки на стоянці дані з’являться тут
+All-season	Всесезонні
+Apps	Програми
+Asking control unit	Запит до блока
+Asking the instrument cluster what can be reset...	Запит до панелі приладів про доступні скидання...
+At this moment	Зараз
+Availability*	Доступність*
+BATTERY	БАТАРЕЯ
+BEFORE	ДО
+BMW lets the battery rest while cruising: normal	Під час рівномірного руху BMW дає АКБ перепочинок — це нормально
+BMW's original colour	Штатний колір BMW
+Back in	Повернення за
+Back to G-force	До перевантажень
+Back to how it was before that change (	Відновити стан до цієї зміни (
+Background	Фоновий режим
+Bar: extra wear, up to +	Смуга: додатковий знос до +
+Before / After	До / після
+Before and after:	До й після:
+Before winter or a long trip, have the battery tested.	Перед зимою або довгою поїздкою перевірте АКБ у сервісі.
+Best stops	Найкращі гальмування
+Between services	Між ТО
+Bolts and pressures: nothing due	Болти й тиск: перевірка ще не потрібна
+Brake pads front	Передні колодки
+Brake pads rear	Задні колодки
+Braking:	Гальмування:
+Bus	Шина даних
+C below the coolant after	C нижче за температуру охол. рідини через
+C, no sudden jumps	C, без різких стрибків
+CAR	АВТО
+CBS details	Дані CBS
+CBS identifier	Ідентифікатор CBS
+CBS read complete	CBS зчитано
+CBS read failed:	Помилка зчитування CBS:
+CBS read in progress - wait before resetting	Триває зчитування CBS — зачекайте перед скиданням
+CBS read stopped (demo enabled)	Зчитування CBS зупинено (деморежим)
+COLOURS	КОЛЬОРИ
+CRUISE	РІВНОМІРНИЙ РУХ
+Calm stretches kept once a second, the busy moments in full (	Спокійні ділянки записуються щосекунди, інтенсивні — повністю (
+Car	Авто
+Care	Догляд
+Catalytic converter	Каталізатор
+Charge the car reported at the last start:	Заряд за даними авто під час останнього запуску:
+Charging voltage high: have it checked	Висока напруга заряджання: потрібна перевірка
+Checked while driving	Перевірено в русі
+Choose a drive with Previous / Next.	Виберіть поїздку кнопками «Назад» і «Далі».
+Choose another item on Overview.	Виберіть інший пункт на сторінці огляду.
+Clock	Годинник
+Cluster	Панель приладів
+Cluster Info	Дані панелі
+Clutch	Зчеплення
+Cold engine	Холодний двигун
+Cold starts	Холодні запуски
+Colours	Кольори
+Comfort individual	Comfort Individual
+Compare	Порівняти
+Compared above 20 km/h	Порівняння понад 20 км/год
+Confirm done	Підтвердити виконання
+Confirm reset	Підтвердити скидання
+Confirmed	Підтверджено
+Consumption per tank	Витрата на бак
+Could not read the file:	Не вдалося прочитати файл:
+Counters and mileage live here on	Лічильники й пробіг зберігаються тут на
+Crawling traffic: many starts, stops and shifts for few km.	Затори: багато стартів, зупинок і перемикань на малому пробігу.
+Custom	Власний
+Cyan	Блакитний
+DEMO: diagnostic requests disabled	ДЕМО: діагностичні запити вимкнено
+Delivery inspection	Передпродажний огляд
+Demo data: nothing was read from a car.	Демодані: з автомобіля нічого не зчитано.
+Details not available	Подробиці недоступні
+Developer report	Звіт для розробника
+Developer report as QR	Звіт розробнику у QR
+Diagnostics - read-only CBS	Діагностика CBS лише для читання
+Dips deep while starting: a weak battery or a cold one	Значне падіння при запуску: АКБ слабка або холодна
+Dips quite far while starting	Чимале падіння при запуску
+Distance interval*	Інтервал пробігу*
+Distance left	Залишок пробігу
+Don't show	Не показувати
+Drives	Поїздки
+Drives view:	Перегляд поїздок:
+Dropped: not a refuel	Відкинуто: це не заправка
+Due by	Строк до
+Dyno runs	Заміри на диностенді
+E85 at the pump:	E85 на АЗС:
+Each dot is an upshift under load; the line in each band is its average. Colder oil: thicker, slower shifts.	Кожна точка — підвищення передачі під навантаженням, лінія — середнє. Холодна олива густіша, перемикання повільніші.
+Each drive shows up here with its numbers, its speed over time and its temperatures.	Тут видно показники, графік швидкості та температури кожної поїздки.
+Each scan, fault detail or name lookup is timed:	Вимірюється час сканування, зчитування помилки й пошуку назви:
+Each tank: litres put in against the km since the refuel before.	Для кожного бака: заправлені літри та пробіг від попередньої заправки.
+Each value gets a bar: right of 0 more than before, left less. Green is better, red is worse,	Смуга праворуч від 0 означає збільшення, ліворуч — зменшення. Зелене краще, червоне гірше,
+Eco pro	Eco Pro
+Eco pro individual	Eco Pro Individual
+Electric range	Запас ходу на електротязі
+Emissions inspection (AU)	Перевірка викидів (AU)
+Ends at	Завершення за
+Engine off: resting voltage	Двигун вимкнено: напруга спокою
+Engine running: reading the charging voltage	Двигун працює: зчитування напруги заряджання
+Engine unit:	Блок двигуна:
+Engine: oil	Двигун: олива
+Environment	Умови
+Ethanol in it now	Етанол зараз
+Every	Кожні
+Every drive is counted in the background: short cold trips, stop and go, hot oil, hard braking, high load. Driving shows the extra wear: an estimate, not BMW data.	У фоні враховано короткі поїздки без прогріву, затори, гарячу оливу, різке гальмування й навантаження. Додатковий знос — оцінка програми, не дані BMW.
+Every pair of values that has to agree does.	Усі пов’язані показники узгоджуються.
+Every service marked (	Кожне позначене ТО (
+Everything the car sends is warm. It is ready for harder driving.	Усі температури, які передає авто, у робочому діапазоні. Авто готове до більшого навантаження.
+Exhaust emissions test	Перевірка вихлопу
+Extended data	Розширені дані
+Extra wear since each service	Додатковий знос від кожного ТО
+FLE headlights	Фари FLE
+FUEL	ПАЛЬНЕ
+Failed since cleared	Помилка після очищення
+Failed this drive	Помилка в цій поїздці
+Failing at this moment	Помилка наявна зараз
+Fault Scanner page for a minute first,	Спершу відкрийте діагностику на хвилину,
+Fault Scanner: no scan yet	Діагностика: сканувань ще немає
+Fault details: what a unit kept	Подробиці помилки: дані блока
+Faults as QR	Помилки у QR
+Faults: no scan yet	Помилки: сканувань ще немає
+Filled in	Заповнено
+Fine for now. Short trips and long standing drain it: a long drive or a charger helps.	Поки все гаразд. Короткі поїздки й тривалі стоянки розряджають АКБ. Допоможе довга поїздка або заряджання.
+First-aid kit	Аптечка
+For a phone camera, as plain text	Звичайний текст для камери телефона
+Found (	Знайдено (
+From the engine unit	Від блока двигуна
+From the engine unit (B58 / B48 / B38), read	З блока двигуна (B58 / B48 / B38), зчитано
+From the temperature before the filter	За температурою перед фільтром
+Front brake pads	Передні гальмівні колодки
+Fuel mix	Суміш пального
+Full power	Повна потужність
+GEAR	ПЕРЕДАЧА
+GEARBOX	КОРОБКА ПЕРЕДАЧ
+GRADE	ОЦІНКА
+GT3	GT3
+Garage	Гараж
+General guidance for a 12 V battery,	Загальні поради для АКБ 12 В,
+Go back to before this	Повернути попередній стан
+Green: done in time. Yellow: later than the interval. The last bar: since the last service.	Зелене: вчасно. Жовте: пізніше строку. Остання смуга: від останнього ТО.
+HUD looks	Вигляд проєкції
+HUD on	Проєкцію ввімкнено
+HUD: giving way to BMW	Проєкція: пріоритет BMW
+HUD: hidden in Comfort / Eco Pro	Проєкцію приховано в Comfort / Eco Pro
+HUD: off after display errors	Проєкцію вимкнено через помилки відображення
+HUD: off in the settings	Проєкцію вимкнено в налаштуваннях
+HUD: on	Проєкція: увімкнено
+HUD: waits for the car to be switched on	Проєкція: очікування ввімкнення авто
+HV VOLTS	НАПРУГА ВВБ
+Hard brakes	Різкі гальмування
+Hard brakes per 100 km	Різкі гальмування на 100 км
+Hard braking	Різке гальмування
+Hard stops take more off the pads each time.	Кожне різке гальмування сильніше зношує колодки.
+Hardest braking	Найсильніше гальмування
+Health report	Звіт про стан
+Health report as QR	Звіт про стан у QR
+High load	Високе навантаження
+Holds its charge well while parked	Добре тримає заряд на стоянці
+Hot oil	Гаряча олива
+Hottest coolant	Макс. температура охол. рідини
+Hottest oil	Макс. температура оливи
+How fast each unit answers us	Швидкість відповіді кожного блока
+How hard the driving was.	Інтенсивність їзди.
+How it was driven	Стиль їзди
+How it works	Як це працює
+How the Plausibility tab works	Як працює перевірка достовірності
+How the recordings work	Як працюють записи
+How your own pages work	Як працюють власні сторінки
+Intervals	Інтервали
+It cannot say which one is wrong.	Неможливо визначити, який саме показник помилковий.
+It compares values that have to agree.	Порівнюються показники, що мають узгоджуватися.
+It is off until you switch it on.	Функція вимкнена до вашого ввімкнення.
+It learns your car first.	Спочатку програма вивчає авто.
+It listens to what the car already sends the head unit.	Зчитуються сигнали, які авто вже надсилає головному пристрою.
+It only reads what the car sends anyway. Nothing is asked of or written to any control unit. Kept:	Зчитуються лише штатні сигнали. Немає запитів до блоків і запису даних у них. Зберігається:
+It only reads. Nothing is sent to the car, no control unit is asked anything, nothing is set.	Лише читання. Команди й запити до блоків не надсилаються, налаштування не змінюються.
+It saves only when it matters.	Запис зберігається лише за значущих подій.
+Item	Пункт
+Just drive: when you brake hard,	Просто їдьте: під час різкого гальмування,
+Kilometres and tread	Пробіг і протектор
+L Both R	Л обидва П
+L R Both	Л П обидва
+LABELS	ПІДПИСИ
+LIGHTS	СВІТЛО
+LOOK	ВИГЛЯД
+Lamps:	Лампи:
+Large	Великий
+Large: easiest to scan, more pages.	Великий: найпростіше сканувати, більше сторінок.
+xDrive live	xDrive наживо
+Front / rear	Передня / задня вісь
+Front axle torque	Момент спереду
+Front axle against rear	Різниця швидкості осей
+Lateral	Поперечне прискорення
+Longitudinal	Поздовжнє прискорення
+Read only · wheel slip compared between the wheels, above 5 km/h · front axle torque with the xDrive tab's setting	Лише читання · ковзання коліс понад 5 км/год · момент передньої осі — у вкладці xDrive
+Pending	Збій у циклі
+Values agree	Збіг
+Values differ	Розбіжність
+Signal late	Затримка
+No signal data	Немає даних
+Oil trace	Олива
+Coolant trace	Антифриз
+From sensor	Датчик
+From vehicle speed	За швидкістю
