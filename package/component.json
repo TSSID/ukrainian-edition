@@ -1,0 +1,71 @@
+{
+  "id": "ukrainian-edition",
+  "kind": "tool",
+  "version": "0.4.1",
+  "title": "Українізатор",
+  "description": "Українські ресурси для встановлених сумісних версій програм IterioDev/car-apps, idrive7-apps та System Monitor.",
+  "requires": {
+    "mgu-deploy": "0.8.42"
+  },
+  "mguHmi": [
+    "ID7"
+  ],
+  "uninstallable": true,
+  "activate": [
+    "node",
+    "change.js",
+    "apply"
+  ],
+  "deactivate": [
+    "node",
+    "change.js",
+    "remove"
+  ],
+  "files": [
+    {
+      "path": "change.js",
+      "mode": "0644",
+      "from": "change.js"
+    },
+    {
+      "path": "iterio.json",
+      "mode": "0644",
+      "from": "iterio.json"
+    },
+    {
+      "path": "targets.json",
+      "mode": "0644",
+      "from": "targets.json"
+    },
+    {
+      "path": "ua.json",
+      "mode": "0644",
+      "from": "ua.json"
+    },
+    {
+      "path": "renderer.js",
+      "mode": "0644",
+      "from": "renderer.js"
+    },
+    {
+      "path": "stage.js",
+      "mode": "0644",
+      "from": "stage.js"
+    },
+    {
+      "path": "LICENSE-Ubuntu.txt",
+      "from": "LICENSE-Ubuntu.txt",
+      "mode": "0644"
+    },
+    {
+      "path": "id7.js",
+      "mode": "0644",
+      "from": "id7.js"
+    },
+    {
+      "path": "id7.json.gz",
+      "mode": "0644",
+      "from": "id7.json.gz"
+    }
+  ]
+}
