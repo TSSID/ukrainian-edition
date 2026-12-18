@@ -5,7 +5,7 @@
       "id": "ukrainian-edition",
       "title": "Українізатор",
       "kind": "tool",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "description": "Українські ресурси для встановлених сумісних версій програм IterioDev/car-apps, idrive7-apps та System Monitor.",
       "requires": {
         "mgu-deploy": "0.8.42"
@@ -16,10 +16,10 @@
       "uninstallable": true,
       "optional": true,
       "artifact": {
-        "name": "ukrainian-edition@0.4.1.tgz",
-        "url": "https://github.com/TSSID/ukrainian-edition/releases/download/v0.4.1/ukrainian-edition@0.4.1.tgz",
-        "size": 1640932,
-        "sha256": "6a7831bca6e625a3a1428733cd8c24ca79d8a22b479d98815d2853d7ed8df15d"
+        "name": "ukrainian-edition@0.4.2.tgz",
+        "size": 3542027,
+        "sha256": "8006b280f199834b9c96717fbb263533447be3b0bffc2c79807584ad596a027f",
+        "url": "https://github.com/TSSID/ukrainian-edition/releases/download/v0.4.2/ukrainian-edition@0.4.2.tgz"
       }
     }
   ]

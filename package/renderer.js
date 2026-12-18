@@ -27,5 +27,7 @@ function readableFamily(text, family) {
     if (/^(?:0x)?[0-9A-F]{6}$/i.test(text)) return family;
     if (/[А-Яа-яІіЇїЄєҐґ]/.test(text)) return 'ua';
     if (/[A-Za-z]/.test(text) && /^(?:label|bold|light)$/.test(family)) return 'ua';
+    if (/^(?:label|bold|light|num)$/.test(family) && /[0-9]/.test(text)) return "ua";
+
     return family;
 }
